@@ -1,0 +1,12 @@
+{
+  "schema": "pdf_read_preflight/1",
+  "verdict": "PASS",
+  "file": "zero_sources\\TT0511117.pdf",
+  "sha256": "eb2b8c14e736221d51dfa5e32136b0672ecc1953832502939c91c504fb902528",
+  "declared_page_count": 33,
+  "enumerated_page_count": 33,
+  "reader_page_count": 33,
+  "warnings": [],
+  "generated_at": "2026-11-03T06:35:15.273803+00:00",
+  "tool": "pdf_read_preflight/1.0.0"
+}

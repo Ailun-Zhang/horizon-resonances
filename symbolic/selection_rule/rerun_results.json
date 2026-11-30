@@ -1,0 +1,14 @@
+[
+  {
+    "script": "document_qa.py",
+    "exit_code": 0,
+    "seconds": 0.046,
+    "log": "document_qa_rerun.log"
+  },
+  {
+    "script": "validate_results.py",
+    "exit_code": 0,
+    "seconds": 0.641,
+    "log": "validate_results_rerun.log"
+  }
+]

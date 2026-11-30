@@ -1,0 +1,8 @@
+(1) F_even = -4*kappa2**2*theta**3 + kappa2*theta**2 + theta**5*(-400*kappa2**4/3 - 16*kappa2*kappa4) + theta**4*(64*kappa2**3/3 + kappa4) - theta/2 + w
+    E5 = -16*kappa2*(25*kappa2**3 + 3*kappa4)/3
+    RN exact - formula through theta^5: 0
+(2) delta F / beta^5 at leading order = Lb*r + p   (-> (p + r log theta) theta^5)
+(3) F/theta contains -rr * theta^(2c) + Phi4c - 4*c**2*rr**2 - 4*c*rr**2 - rr**2 * theta^(4c)
+    check [theta^(4c+1)]F = Phi4c - s^2/4: True
+    S/S0 - 1 at fixed theta:  2*rr*(2*c + 1) theta^(2c) + [ -8*Phi4c*c - 2*Phi4c + 32*c**3*rr**2 + 40*c**2*rr**2 + 16*c*rr**2 + 2*rr**2 ] theta^(4c)
+    S/S0 - 1 at fixed beta :  rr*(4*c + 2) beta^(2c) + [ -2*Phi4c*(4*c + 1) + 2*rr**2*(2*c + 1)**2 ] beta^(4c)

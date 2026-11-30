@@ -1,0 +1,42 @@
+﻿[
+    {
+        "file":  "run_scan.py",
+        "sha256":  "5A3D6B35E7653403928FF6BAF9127B4D51B3E765B1B611B8DB9F05ADA58CC87A"
+    },
+    {
+        "file":  "thermal.py",
+        "sha256":  "CBBD931F1E67052B3EFD2DD5F3A4EC3ABC99139CF9C85C3B4C1E4C3BEF95FC76"
+    },
+    {
+        "file":  "extraction.py",
+        "sha256":  "40E9E469A5D1FBDBCDC22717B613BF0EAB58E36C368DE7FBFF5C054A2BB138B4"
+    },
+    {
+        "file":  "summarize.py",
+        "sha256":  "8577913E46921E559BE2708FFE65295BA1836999C5511B851D65A0E217544A24"
+    },
+    {
+        "file":  "data\\coefficients.csv",
+        "sha256":  "337A233D60E8B2B7068BB3D3C782EF20C95ADA2CD539C779439039DE28B7AF2C"
+    },
+    {
+        "file":  "data\\delayed_diagonal_0.05.jsonl",
+        "sha256":  "65860D9F2A082D043290B9F2BA61748C3E40F48DB11323A90AA24A7C819870CE"
+    },
+    {
+        "file":  "data\\delayed_diagonal_0.3.jsonl",
+        "sha256":  "3C62B159FAB34A66EE3F1C01743ED085CAFBBDA6BFEAB529FB25E9B2C2B6A642"
+    },
+    {
+        "file":  "data\\exp_axis_0.3.jsonl",
+        "sha256":  "5EC940FA66DC78930630883C06D0E7D454DA42259C5387BF392E1890919EDC56"
+    },
+    {
+        "file":  "data\\exp_generic_0.02.jsonl",
+        "sha256":  "C6DB1E8BCD41D68526F22DB3EA38B5669808CE95C1DF1C41512E913A189EB177"
+    },
+    {
+        "file":  "data\\t3_axis_0.3.jsonl",
+        "sha256":  "98AA34967FF642712DB4086708DC4F71308882E97D39C89E413BC9FCE1BB8D0E"
+    }
+]

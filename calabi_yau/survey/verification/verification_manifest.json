@@ -1,0 +1,107 @@
+[
+  {
+    "path": "INDEPENDENT_CHECK.md",
+    "sha256": "57c5f982c6c2339030b013c6efee92dc37844b75ce52f4b28d1d60ed1d85d4db",
+    "bytes": 13949
+  },
+  {
+    "path": "verification/christoffel_inputs.json",
+    "sha256": "7e2560f06699f8f9e29d27ecf8f7ab94d75e697f4fe71c2f39493a58696f9047",
+    "bytes": 15290
+  },
+  {
+    "path": "verification/final_cone_inventory.json",
+    "sha256": "3c74afa40dffa27378dd89b0d13656a7af8e687ff6f0216c6698a14ceb9717ea",
+    "bytes": 1476
+  },
+  {
+    "path": "verification/independent_christoffel.wl",
+    "sha256": "59b9778d9015671348fd053669d971bf35ed1f2b36a3cd9cfe7e83140457c267",
+    "bytes": 838
+  },
+  {
+    "path": "verification/independent_christoffel_results.json",
+    "sha256": "facd732dae323cb26b343882601c2786f569a9cf4fad6c2c3605a7c743e1c55b",
+    "bytes": 1389
+  },
+  {
+    "path": "verification/independent_fold.wl",
+    "sha256": "b2a2062b335ce6b3b10b062b5f5efd6b0c90b8a96ffc9d893e6dcc2f48fc22d5",
+    "bytes": 1658
+  },
+  {
+    "path": "verification/independent_fold_results.json",
+    "sha256": "520648a320ab5958c63dc84cff8ab3f53fdf02e4beaa01c8e7b84c5689347594",
+    "bytes": 2372
+  },
+  {
+    "path": "verification/independent_formula_identities.json",
+    "sha256": "fd2856a8b977d74e9652763fbb69579e170f45debd0884212eb474f88f5a08ca",
+    "bytes": 516
+  },
+  {
+    "path": "verification/independent_formula_identities.wl",
+    "sha256": "c9e7a7a6a3c772faf7d7184ed4b57d8b852f0ad0ffa5c44284fdac27721bb47c",
+    "bytes": 1079
+  },
+  {
+    "path": "verification/independent_inputs.json",
+    "sha256": "a7e5d000e212adbfb58ad96cf8171574365d67101bcde1995aa037d4a6c0b009",
+    "bytes": 12973
+  },
+  {
+    "path": "verification/independent_polish.wl",
+    "sha256": "6e48b1c5de8a487536cedfdbdedc7587489f5a02d2c69bb7254262c36f1792f1",
+    "bytes": 1630
+  },
+  {
+    "path": "verification/independent_polish_results.json",
+    "sha256": "84481f42f49821a84c2e68a0c1a891b9f73e195656bc7e3221888ea9d20aa839",
+    "bytes": 17673
+  },
+  {
+    "path": "verification/independent_reconstruction.wl",
+    "sha256": "bb54a1beca9bb7321100c4392b37901dd9f59593166b6414ed66cf93d6b6e573",
+    "bytes": 3363
+  },
+  {
+    "path": "verification/independent_reconstruction_results.json",
+    "sha256": "f7f003d2cd9df46c5983d4befdbc05aaa22f49b17fb24e77c71f628ea8f78234",
+    "bytes": 17552
+  },
+  {
+    "path": "verification/wolfram_receipts.json",
+    "sha256": "dc2db1e7bba9863f211b04c8b192cf9df37571ff0b9bd0b1dc530065108b77ee",
+    "bytes": 13788
+  },
+  {
+    "path": "verification/radial_checks.json",
+    "sha256": "d66597272a9ab67c1f82a8c7bdaa6e6182a664e52575d9f8d708897c6e57d757",
+    "bytes": 300
+  },
+  {
+    "path": "verification/radial_checks.wl",
+    "sha256": "427d26f12f1f1503e8c3d16a7b97a2c548c563eda4a633ae22488b7f6dee4011",
+    "bytes": 416
+  },
+  {
+    "path": "verification/report_aligned_representatives.json",
+    "sha256": "545d377e2c10efa75ee7eee334516073c9f61270cd12eb1db50fda8852c85772",
+    "bytes": 311
+  },
+  {
+    "path": "verification/report_aligned_representatives.wl",
+    "sha256": "73d87a647836cb78a69e309e50ddda5c1561aa95f89e14b3c000df5767158072",
+    "bytes": 655
+  },
+  {
+    "path": "verification/report_audit.json",
+    "sha256": "9d552ed634b488342f4321fa5219047070b052fd2001be94e7e5191350df1de5",
+    "bytes": 2310
+  },
+  {
+    "path": "verification/review_snapshot.json",
+    "sha256": "c67a9bc5baf7fcad0069c13f9f0b7e58b16884b86a71b71312e3407c8f4f154d",
+    "bytes": 2416
+  }
+]

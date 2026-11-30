@@ -1,0 +1,29 @@
+{
+	"checks":{
+		"normalform20":"0",
+		"normalformmasses":"{{0, 0}, {0, 0}}",
+		"Y_equation":"0",
+		"Y_boundary":"0",
+		"Y_moment_log":"0",
+		"inner_fast_core":"0",
+		"inner_slow_polynomial":"0",
+		"temperature_derivative":"0",
+		"all_exchange_entries":"{{{0, 0, 0}, {0, 0, 0}, {0, 0, 0}}, {{0, 0, 0}, {0, 0, 0}, {0, 0, 0}}}",
+		"gaunt_0_to_5":"{0}",
+		"tetra_sum":"{0, 0, 0}",
+		"tetra_gram":"{{0, 0, 0, 0}, {0, 0, 0, 0}, {0, 0, 0, 0}, {0, 0, 0, 0}}",
+		"marginal_tidal":"0",
+		"marginal_heat_capacity":"0"
+	},
+	"values":{
+		"Y_moment_log":"(-16*k^5)\/225",
+		"inner_fast_tail":"4\/45",
+		"pure_c2_F_log":"-16\/11025",
+		"exp_parameters":"{(2*Sqrt[3])\/5, 4\/3, 12, 8\/Sqrt[3], 0, 16\/45}",
+		"a3_and_F_coeffs":"{277\/750, -16\/75, 128\/(125*Sqrt[3]), -8864\/28125}",
+		"entropy_log":"(40*p2*Pi*Q^2*th^4)\/9",
+		"mass_log":"(16*p2*Q*th^5)\/9",
+		"quantum_prefactor_conditional":"1.018077820411586433356504390780530322913155895794196193999`30."
+	},
+	"assumptions":"Q>0; 0<k<1\/2; u>=k>0; t>1; real canonical fields; Gaunt indices 0..5; kap>0; Tstar>T>0; quantum prefactor drops log reference-scale ratio."
+}

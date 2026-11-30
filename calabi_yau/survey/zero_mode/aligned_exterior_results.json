@@ -1,0 +1,158 @@
+[
+  {
+    "status": 0,
+    "message": "The algorithm converged to the desired accuracy.",
+    "left": -12.0,
+    "right": 500.0,
+    "tol": 1e-08,
+    "node_count": 2306,
+    "max_rms_residual": 9.77352551880859e-09,
+    "max_abs_constraint": 2.516916675077141e-10,
+    "max_scaled_constraint": 2.3375124124294692e-08,
+    "f_inf": 0.2,
+    "Y_inf": 0.09531017980432493,
+    "left_solution": [
+      0.19999981987073204,
+      0.09530950986585461,
+      12.00000617702204,
+      -1.8012926796192762e-07,
+      -6.699384703173434e-07,
+      -0.9999938229970369
+    ],
+    "right_solution": [
+      0.03801810186685617,
+      -0.0009652166227710596,
+      3.4964716265837254e-07,
+      -3.663363643226463e-05,
+      1.8569884288469467e-06,
+      -1.3504734570637666e-09
+    ],
+    "M_over_Q_finite_radius": 1.005343038821593,
+    "fits": {
+      "20-100": {
+        "slope": 1.3045071519378282,
+        "stderr": 0.00020651645152643857,
+        "intercept": 31.290715611025988,
+        "expected": 1.3333333333333333
+      },
+      "100-300": {
+        "slope": 1.322423496610248,
+        "stderr": 4.715618774922793e-05,
+        "intercept": 29.447091641346844,
+        "expected": 1.3333333333333333
+      },
+      "200-400": {
+        "slope": 1.325954395803352,
+        "stderr": 2.1407450153674963e-05,
+        "intercept": 28.569406695692976,
+        "expected": 1.3333333333333333
+      }
+    },
+    "max_endpoint_boundary_residual": 3.3306690738754696e-16,
+    "full_exterior_note": "Asymptotically flat static extremal exterior in invariant sector; finite-endpoint conditions impose leading 1/r expansion at infinity and leading center law at horizon. Constraint and tolerance/cutoff comparisons quantify accuracy."
+  },
+  {
+    "status": 0,
+    "message": "The algorithm converged to the desired accuracy.",
+    "left": -14.0,
+    "right": 500.0,
+    "tol": 1e-10,
+    "node_count": 4170,
+    "max_rms_residual": 9.997593065174504e-11,
+    "max_abs_constraint": 3.496092304544618e-13,
+    "max_scaled_constraint": 2.283449683626845e-08,
+    "f_inf": 0.2,
+    "Y_inf": 0.09531017980432493,
+    "left_solution": [
+      0.19999997562189328,
+      0.09531008913709833,
+      14.000000835971303,
+      -2.437810671699195e-08,
+      -9.066722659948716e-08,
+      -0.9999991640290466
+    ],
+    "right_solution": [
+      0.03801810186684372,
+      -0.0009652166227704133,
+      3.496471626015776e-07,
+      -3.66336364322287e-05,
+      1.8569884288445174e-06,
+      -1.3504734570593046e-09
+    ],
+    "M_over_Q_finite_radius": 1.0053430905099958,
+    "fits": {
+      "20-100": {
+        "slope": 1.304507151937956,
+        "stderr": 0.0002065164515264588,
+        "intercept": 31.290715611459845,
+        "expected": 1.3333333333333333
+      },
+      "100-300": {
+        "slope": 1.3224234966102726,
+        "stderr": 4.715618773376957e-05,
+        "intercept": 29.447091641790564,
+        "expected": 1.3333333333333333
+      },
+      "200-400": {
+        "slope": 1.325954395803365,
+        "stderr": 2.1407450176498865e-05,
+        "intercept": 28.569406696139765,
+        "expected": 1.3333333333333333
+      }
+    },
+    "max_endpoint_boundary_residual": 2.220446049250313e-16,
+    "full_exterior_note": "Asymptotically flat static extremal exterior in invariant sector; finite-endpoint conditions impose leading 1/r expansion at infinity and leading center law at horizon. Constraint and tolerance/cutoff comparisons quantify accuracy."
+  },
+  {
+    "status": 0,
+    "message": "The algorithm converged to the desired accuracy.",
+    "left": -16.0,
+    "right": 500.0,
+    "tol": 1e-10,
+    "node_count": 4324,
+    "max_rms_residual": 9.989237479492355e-11,
+    "max_abs_constraint": 4.4020342926387457e-13,
+    "max_scaled_constraint": 2.981270057290503e-08,
+    "f_inf": 0.2,
+    "Y_inf": 0.09531017980432493,
+    "left_solution": [
+      0.19999999670077723,
+      0.0953101675338333,
+      16.000000113136455,
+      -3.299222791043887e-09,
+      -1.2270491641273563e-08,
+      -0.9999998868635507
+    ],
+    "right_solution": [
+      0.03801810186684368,
+      -0.0009652166227704147,
+      3.496471627125977e-07,
+      -3.663363643222857e-05,
+      1.8569884288445093e-06,
+      -1.3504734570592824e-09
+    ],
+    "M_over_Q_finite_radius": 1.0053431000560522,
+    "fits": {
+      "20-100": {
+        "slope": 1.3045071519379547,
+        "stderr": 0.0002065164515235907,
+        "intercept": 31.290715611461152,
+        "expected": 1.3333333333333333
+      },
+      "100-300": {
+        "slope": 1.3224234966102735,
+        "stderr": 4.715618774407576e-05,
+        "intercept": 29.44709164179187,
+        "expected": 1.3333333333333333
+      },
+      "200-400": {
+        "slope": 1.3259543958033662,
+        "stderr": 2.1407450187910727e-05,
+        "intercept": 28.56940669614096,
+        "expected": 1.3333333333333333
+      }
+    },
+    "max_endpoint_boundary_residual": 7.771561172376096e-16,
+    "full_exterior_note": "Asymptotically flat static extremal exterior in invariant sector; finite-endpoint conditions impose leading 1/r expansion at infinity and leading center law at horizon. Constraint and tolerance/cutoff comparisons quantify accuracy."
+  }
+]

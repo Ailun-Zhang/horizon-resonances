@@ -1,0 +1,30 @@
+Wolfram Language 15.0.0 for Microsoft Windows (64-bit) (May 19, 2026)
+cubic normalized integral, k^5: -4/45
+cubic k^5 with mass: -4/9
+cubic vertex, physical fifth power: 464/27
+pure-fast quadratic, physical fifth power: -100/9
+temperature conversion of k^2: 58
+temperature conversion of k^4: 8
+mixed cubic in the scheme B(eps,0)=O(eps^3): -346/27
+regular particular equation: 0
+fast t^-3: 4/45
+fast pairing: -4/9
+lower endpoint moment: 4/45
+upper logarithmic residue: 8/9
+slow log k after log t=log u-log k: 16/27
+mixed log: (16*gam^3)/9
+sixth log: (-16*a3*gam^2)/9
+static zero slope at two: 4/45
+extra t^-1 residue for inputs (1,b), divided by R(b): (1 + b)^2/(3 + 4*b*(2 + b))
+response ratio R(b+1)/R(b): (1 + b)^2/(3 + 4*b*(2 + b))
+half-integer residue: -1/16
+fractional Wronskian: 1 + 2*c
+scale-derivative inhomogeneity: 0
+focusing primitive derivative: 0
+half-integer resonant Frobenius cancellation: 0
+cubic check divided by Q b R: 2 + c^(-1)
+first-order extremal profile: 0
+focusing squared-log coefficient: -4
+electric squared-log coefficient: 20/3
+Passed: 27
+Failures: {}

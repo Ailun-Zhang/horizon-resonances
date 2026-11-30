@@ -1,0 +1,84 @@
+﻿SymPy 1.14.0 | t>1, k>0, ell=log(k), lt=log(t); exact coefficients
+PASS L4.1 connection, power
+PASS L4.1 connection, log
+PASS L4.1 inner degree j-2 for u^-2
+PASS L4.1 inner degree j-3 for u^-3
+PASS L4.2 H1 kernel
+PASS L4.2 H2 kernel
+PASS L4.2 slow particular
+PASS L4.2 fast particular
+PASS L4.2 fast matching
+PASS L4.2 fast horizon logarithm at degree two
+PASS L4.2 slow-fast tensor normalization
+PASS L4.2 fast-slow-slow normalization
+PASS L4 Taylor coefficient of half the gradient at potential order 3
+PASS L4 Taylor coefficient of half the gradient at potential order 4
+PASS L4 potential cubic ray from T(A,A)
+PASS L4.2 log product rule
+PASS L4.3 all monomial actions
+PASS L4.2 full force at degree two
+PASS L4.3 complete scalar forcing in both projections
+PASS L4.3 slow X2 and metric homogeneous logarithms enter only t^2
+PASS L4.3 provisional slow homogeneous a in the bilinear force
+PASS L4.3 provisional slow homogeneous a in the linear geometry force
+PASS L4 degree 0 focusing
+PASS L4 degree 0 full constraint including the intercept
+PASS L4 degree 1 focusing
+PASS L4 degree 1 full constraint including the intercept
+PASS L4 degree 2 focusing
+PASS L4 degree 2 full constraint including the intercept
+PASS L4 degree 3 focusing
+PASS L4 degree 3 full constraint including the intercept
+PASS L4.3 Riemann normal Christoffel contraction, arbitrary dimension
+PASS L4.3 inverse target metric contraction, H A=2A
+PASS L4.3 I1(t^0)
+PASS L4.3 I1(t^1)
+PASS L4.3 I1(t^2)
+PASS L4.3 I1(t^3)
+PASS L4.3 I1(tH2)
+PASS L4.3 I2(t^0)
+PASS L4.3 I2(t^1)
+PASS L4.3 I2(t^2)
+PASS L4.3 I2(t^3)
+PASS L4.3 I2(tH2)
+PASS L4.3 dilogarithm derivative
+PASS L4.3 dilogarithm operator
+PASS L4.3 resonant log forcing
+PASS L4.3 complete regular inverse I1(w)
+PASS L4.3 I1(w) finite at the regular horizon
+PASS L4.3 complete regular inverse I2(w)
+PASS L4.3 I2(w) finite at the regular horizon
+PASS L4.3 simplified fast degree-three inverse including polynomial terms
+PASS L4.4 fixed-energy indicial polynomial with one slow and one fast vector
+PASS L4.4 normalized RN stable boundary determinant
+PASS L4.5 explicit linear k term in the outer differential coefficient
+PASS L4.4 b_ne^2/Q^2=k^2/(1-k^2) is regular and even at k=0 k**2 + k**4 + k**6 + O(k**7)
+PASS L4.5 matched fast homogeneous degree-three coefficient
+PASS L5 fast negative-power coefficient
+PASS L5 resonant H1 projection
+PASS L5 slow polynomial tail for t
+PASS L5 slow polynomial tail for t**2
+PASS L5 slow polynomial tail for t**3
+PASS L5 slow polynomial tail for t*(t**2 - 1/3)
+PASS L5 B1 primitive
+PASS L5 B1 at one
+PASS L5 B1 remainder
+PASS L5 quotient
+PASS L5 primitive of the quotient
+PASS L5 full J integrand
+PASS L5 lower endpoint
+PASS L5 full reduction-of-order first integral versus closed inverse
+PASS L5 constant-power logarithms of J
+PASS L5 full t^-4 logarithmic integrand
+PASS L5 no even power from odd B1 times the even denominator
+PASS L5 only growing squared log from the t^-1 integrand
+PASS L5 t^-4 logarithmic primitive
+PASS L5 homogeneous half of slow logarithm
+PASS L5 restored thermal coefficient
+PASS L5 real dilogarithm inversion derivative
+PASS L5 real dilogarithm inversion at one
+PASS L4.5/L5 independent dilogarithm expansion including all log degrees
+Fast t^-3 = 4/45 P; slow t^-2 log polynomial = 8*(ell - lt)/27 times C
+Restored k^5 u^-2 logarithmic part = 16*ell/27 - 8*log_u/27 times C
+76 exact zero residuals
+PASS mpmath direct regular P,Q Green quadrature in both sectors, six cases, 85 decimal digits; max absolute error 7.721336e-85 < 1e-68

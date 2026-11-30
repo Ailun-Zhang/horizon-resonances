@@ -1,0 +1,61 @@
+{
+	"date":"2026-11-03",
+	"symbolic_results":{
+		"t3_mass_matrix":"{{2, 0}, {0, 6}}",
+		"t3_ordinary_resonance":"2\/(5*Sqrt[3])",
+		"t3_covariant_resonance":"0",
+		"t3_connection":"{{{0, -y^(-1)}, {-y^(-1), 0}}, {{y^(-1), 0}, {0, -y^(-1)}}}",
+		"exponential_resonance":"(2*Sqrt[3])\/5",
+		"delayed_resonance":"{ga, -ga}",
+		"delayed_leading_C":"-16*ga^2*la^2",
+		"entropy_log_derivative":"-2*cf*Pi*qcharge*theta^4 - 10*cf*Pi*qcharge*theta^4*Log[theta]",
+		"first_law_residual":"-((hp*k - h*k*q + h*qp - h*k^2*qp)\/(h*Sqrt[1 - k^2]))",
+		"first_law_qprime":"(k*(hp - h*q))\/(h*(-1 + k^2))",
+		"horizon_differentiated_equation_residual":"0",
+		"horizon_covariant_formula_residual":"0",
+		"constraint_flow_residual":"0",
+		"RN_first_law_residual":"0"
+	},
+	"comparisons":[
+		{
+			"name":"joint_65_38_20_vs_80_50_25",
+			"delta_F":"3.732092587977788895601725721320200275`25.942676575419515*^-41",
+			"delta_S":"1.54765610680037834737653843932200263`22.326570689533252*^-42",
+			"delta_theta":"2.01684528471767016518692865940823`22.15779623741072*^-44"
+		},
+		{
+			"name":"lowT_70_42_22_vs_85_52_26",
+			"delta_F":"3.574219412447390593595618449951019787670771125481735`27.35995664297451*^-45",
+			"delta_S":"3.560584757578164253361197857641153473977443210869`21.752034440161253*^-48",
+			"delta_theta":"1.12882284221508306566716479009737065747691575`21.57608797021039*^-51"
+		},
+		{
+			"name":"offset12_vs25",
+			"delta_F":"9.384826088404854683045548193321141270458640792444710104745406342`49.04212039936791*^-33",
+			"delta_S":"6.21293639877690632077885025115041626955605200255586845971464599`47.62916313596813*^-32",
+			"delta_theta":"8.0964572330151469146940030108392627887931659520466988312769664`47.460388683845586*^-34"
+		},
+		{
+			"name":"offset18_vs25",
+			"delta_F":"9.384826088395650062650560853551400930074364461476849`37.042120399367484*^-45",
+			"delta_S":"6.2129363987773554445992344308011997763171793743973623`35.629163135968156*^-44",
+			"delta_theta":"8.09645723301573219540036671032055396793511429442482`35.46038868384563*^-46"
+		},
+		{
+			"name":"goals40_vs50",
+			"delta_F":"3.78609322211402355563958823302057544136262613845159408`38.64788547337548*^-43",
+			"delta_S":"1.633557644996864972721851279515999843242295283288928`35.04900069263189*^-44",
+			"delta_theta":"2.12878883050947780376560916087988561317629884507411`34.880226240509366*^-46"
+		},
+		{
+			"name":"precision80_vs95",
+			"delta_F":"0``81.370724165975",
+			"delta_S":"0``79.13689622382644",
+			"delta_theta":"0``80.85312365331323"
+		}
+	],
+	"thermal_points":8,
+	"precision_warning":"NDSolve::precw reports cancellation in input Taylor coefficients; remaining input precision exceeds requested solver goals and convergence is explicitly checked.",
+	"dense_interpolation_warning":"Default interpolation is not accurate enough for arbitrary interior constraints; constraints are sampled at actual integration nodes.",
+	"aborted_attempt":"InterpolationOrder->All, WP80, goal50 exceeded evaluator time limit180s and did not produce a result."
+}

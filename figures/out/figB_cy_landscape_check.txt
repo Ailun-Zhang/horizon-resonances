@@ -1,0 +1,5 @@
+figure figB_cy_landscape: size [5.95 3.75] in
+data fill per axes: {'axes0': (0.943, 0.869), 'axes1': (0.762, 1.0), 'axes2': (0.0, 0.0), 'axes3': (0.963, 0.96)}
+outside canvas: '$\mathdefault{10^{0}}$'
+overlap: '$\mathdefault{10^{-5}}$' <-> '$\mathdefault{10^{-4}}$'
+axes2: data span only 0.00 x 0.00 of the plot box

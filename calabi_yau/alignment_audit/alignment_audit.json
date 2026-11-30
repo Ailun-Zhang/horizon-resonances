@@ -1,0 +1,16 @@
+{
+  "bicubic": {
+    "other spectrum/not aligned": 51,
+    "spectrum{0,2,2,6}/aligned": 72
+  },
+  "degree18": {
+    "other spectrum/not aligned": 250,
+    "spectrum{0,2,2,6}/aligned": 42
+  },
+  "degree8": {
+    "spectrum{0,2,2,6}/not aligned": 150
+  },
+  "degree12": {
+    "spectrum{0,2,2,6}/not aligned": 161
+  }
+}

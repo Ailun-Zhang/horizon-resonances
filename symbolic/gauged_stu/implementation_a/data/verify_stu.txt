@@ -1,0 +1,9 @@
+All 64 entries of the dyonic charge quadratic form equal the published mixed-frame Routhian.
+Entropy equations, Ricci components, four arbitrary-charge exterior, and double-root construction passed.
+General electric charge inverse, positivity identities and both arbitrary-charge scalar blocks passed.
+Unequal positive electric charges Q^2 = [5/8, 5/8, 37/16, 37/16] ; eigenvalues per block = {8/5: 1, 14/9: 1, 76/45: 1}
+Full dyonic metric/Hessian bound and App. D.3 potential and projected cubic passed.
+Equal-magnitude sign-flipped electric and one-field dyonic spectra = {-1/11: 2, 18/11: 3, 56/11: 1}
+Regular rotated example has eight nonzero charges and chi_1=9/13; charge matrix conjugacy passed.
+Quadratic radial forcing, resonant divisor, RN source equation and unequal-charge horizon Taylor coefficients passed.
+All exact checks passed (SymPy 1.14.0).

@@ -1,0 +1,21 @@
+{
+  "backend": "Wolfram Language 15.0 (local kernel)",
+  "execution_order": ["01_radial_and_active_sector.wl", "02_geometry_and_spectators.wl", "03_full_active_block_check.wl"],
+  "assumptions": "Real cubic coefficients; positive metric and D; 0<s<2; 0<a<1/2; u_theta^2+v_theta^2=1",
+  "checks": {
+    "radial_eigenvector_residual": [0, 0],
+    "canonical_T_residual": "3 by 3 zero matrix",
+    "P_at_2_residual": 0,
+    "determinant_strict_positivity": true,
+    "direct_n3_metric": ["3/4", "1/2", "1/2"],
+    "radial_DC_components": "all zero",
+    "DC_permutation_symmetry": true,
+    "transverse_DC_formula_residual": "all zero",
+    "spectator_free_active_DC_residual": 0,
+    "full_active_N_residual": "2 by 2 zero matrix",
+    "full_active_M0_residual": "2 by 2 zero matrix",
+    "full_active_DC_residual": "2 by 2 zero matrix",
+    "active_spectator_mixing": "all zero"
+  },
+  "status": "all listed exact checks passed"
+}

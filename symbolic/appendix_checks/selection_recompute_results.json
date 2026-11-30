@@ -1,0 +1,46 @@
+{
+	"assumptions":"Real charges and lambda, y>0, sigma>0; D0D4 sign=+\/-1; all square roots principal positive; corrected radial continuation mu,nu real with mu^2+nu^2>0.",
+	"EMCSGradientResidual":[
+		0,
+		0
+	],
+	"EMCSHessianResidual":[
+		[
+			0,
+			0
+		],
+		[
+			0,
+			0
+		]
+	],
+	"EMCSShiftResidual":0,
+	"EMCSScaleResidual":0,
+	"D0D4HessianResidual":[
+		[
+			0,
+			0
+		],
+		[
+			0,
+			0
+		]
+	],
+	"D0D6OrdinaryProjection":"2\/(5*Sqrt[3])",
+	"EMCSEliminationPolynomialRoots":"{{lam -> -3\/2}, {lam -> -1}, {lam -> 1}, {lam -> 3\/2}}",
+	"QuarticSubtractionResidual":0,
+	"QuinticGammaNormalizationResidual":0,
+	"CounterexampleCharacteristicResidual":0,
+	"CounterexampleGamma50Digits":"0.21702915689746475600995923545207137878531570280114717548667483529560661856951`50.",
+	"CounterexamplePositiveHessian":true,
+	"CounterexampleExponents40Digits":[
+		"1.`40.",
+		"1.`40.",
+		"2.`40.",
+		"0.3176057227176538747781063270308548003895052615052340174533`40.",
+		"0.0825431599570290221546145949192899678743605347099459788215`40.",
+		"2.1599807672800860908094285311283494726839561367295113421298`40."
+	],
+	"CounterexampleBelowOneCount":2,
+	"AlphaFastDerivativeStrictNegative":true
+}

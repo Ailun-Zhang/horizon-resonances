@@ -1,0 +1,1 @@
+<|"Metric" -> {{3/4, 0, 0}, {0, 1/2, 0}, {0, 0, 1/2}}, "RadialYukawa" -> {{2/Sqrt[3], 0, 0}, {0, -(1/Sqrt[3]), 0}, {0, 0, -(1/Sqrt[3])}}, "CovariantDerivativeFormulaResidual" -> {0}, "BinaryDeterminant" -> -768*GeneralNCheck`ap^3*(1 + GeneralNCheck`ap)*(1 + 2*GeneralNCheck`ap)*(-1 - 2*GeneralNCheck`ap + 2*GeneralNCheck`ap*GeneralNCheck`ct), "BinaryDeterminantResidual" -> 0|>

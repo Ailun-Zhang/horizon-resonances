@@ -1,0 +1,7 @@
+{
+  "assumptions": "b and all six charges real; x=0,y=(1,0),D=1,g positive; identities hold even off stationarity",
+  "gradient_residual": "Matrix([[0], [0]])",
+  "M_residual": "Matrix([[0, 0], [0, 0]])",
+  "N_residual": "Matrix([[0, 0], [0, 0]])",
+  "DC2222": "I*(4 - 27*b**2)/8"
+}

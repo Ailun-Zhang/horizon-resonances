@@ -1,0 +1,24 @@
+== quadratic and cubic orders (inputs) ==
+K20: odd coefficients k^1,k^3,k^5 = [0, 0, 0]
+K02: odd coefficients k^1,k^3,k^5 = [0, 0, 0]
+K30: odd coefficients k^1,k^3,k^5 = [0, 0, 0]
+K03: odd coefficients k^1,k^3,k^5 = [0, 0, 0]
+K21:
+   non-log : 217*gamma*k**6/1296 - 4*gamma*k**5/9 + 41*gamma*k**4/216 + 5*gamma*k**2/18 + gamma
+   log k   : 0
+   check K21 (two routes agree): True
+== quartic order eps^2 eta^2 ==
+   integrability (x-route == y-route, v30=0): True
+K22:
+   non-log : -2*gamma**2/7 - 3*gamma*v03/98 + k**6*(-30743*gamma**2/40824 - 43361*gamma*v03/635040 + 269*v22/18144 + 15/224) + k**5*(8*gamma**2/9 + gamma*v03/21) + k**4*(-12841*gamma**2/34020 - 20431*gamma*v03/529200 + 229*v22/15120 + 37/1008) + k**2*(-13*gamma**2/45 - 7*gamma*v03/300 + v22/60 - 1/12) + v22/14 - 1/14
+   log k   : 0
+   k^5 coefficient: gamma*(56*gamma + 3*v03)/63 | prediction (8/9) g^2 + g v03/21 : True
+   k^1, k^3 coefficients: 0 0 | k^5 log k coefficient: 0
+== quartic order eps^4 ==
+K40:
+   non-log : -gamma**2/10 + k**6*(311*gamma**2/7776 - 99*v30**2/2048 + v4/32 - 11/128) + k**5*(-4*gamma**2*log(2)/9 + 143*gamma**2/180 + 3*v30**2/80 - v4/10 + 1/15) + k**4*(-2023*gamma**2/6480 + 273*v30**2/5120 + 3*v4/80 + 91/960) + k**2*(-77*gamma**2/540 - 39*v30**2/1280 + v4/20 - 13/240) - 9*v30**2/640 + v4/10 - 1/40
+   log k   : -4*gamma**2*k**5/9
+   k^5 log k coefficient: -4*gamma**2/9 | prediction -(4/9) g^2 : True
+   k^1, k^3 coefficients: 0 0
+   k^5 non-log coefficient (= q4 - (4/9) g B_20 in the log k scheme): -(-572*gamma**2 + 320*gamma**2*log(2) - 27*v30**2 + 72*v4 - 48)/720
+ALL OK

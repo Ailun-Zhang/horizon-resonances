@@ -1,0 +1,22 @@
+run C: s0=50.0 s_end=-12.0 H=-0.25 GBS levels=10 amps=['0.0', '0.03', '0.015', '0.01'] B=1.0 Lam=2.6
+stable manifold: 84 monomials (weight <= 2.6), built in 15s
+initial data at s0: |dphi|_inf = 5.163e-13, w = 1.9284765e-22, w_s = -1.9284587e-22
+  constraint residual of series data C = -3.11e-61  (|phi_s|^2 = 1.8961e-27); truncation proxy (top band) = 7.84e-57
+  intended fast-mode amplitude at s0: a4 e^(-c4 s0) = 5.69e-41
+s =    49.75  |dphi|_inf = 5.898e-13  w = 2.47621e-22  GBS err = 1.28e-31
+  s= 45.0: |Y_int - Y_series|/|Y| : dphi 6.58e-38, w 3.26e-32; series tail 2.48e-51; C/|phi_s|^2 = 4.89e-28; t=24s
+  s= 40.0: |Y_int - Y_series|/|Y| : dphi 8.19e-37, w 6.59e-32; series tail 7.82e-46; C/|phi_s|^2 = 4.89e-28; t=34s
+s =    39.75  |dphi|_inf = 1.212e-10  w = 5.45349e-18  GBS err = 1.41e-31
+  s= 35.0: |Y_int - Y_series|/|Y| : dphi 5.13e-34, w 3.97e-32; series tail 2.47e-40; C/|phi_s|^2 = 4.89e-28; t=44s
+  s= 30.0: |Y_int - Y_series|/|Y| : dphi 6.44e-30, w 2.94e-27; series tail 7.8e-35; C/|phi_s|^2 = 4.89e-28; t=53s
+s =    29.75  |dphi|_inf = 2.492e-8  w = 1.20091e-13  GBS err = 1.67e-31
+  s= 25.0: |Y_int - Y_series|/|Y| : dphi 4.32e-25, w 6.43e-23; series tail 2.46e-29; C/|phi_s|^2 = 4.89e-28; t=63s
+  s= 20.0: |Y_int - Y_series|/|Y| : dphi 2.99e-20, w 1.41e-18; series tail 7.77e-24; C/|phi_s|^2 = 4.89e-28; t=72s
+s =    19.75  |dphi|_inf = 5.122e-6  w = 2.64388e-9  GBS err = 1.19e-30
+  s= 15.0: |Y_int - Y_series|/|Y| : dphi 2.07e-15, w 3.11e-14; series tail 2.45e-18; C/|phi_s|^2 = 4.89e-28; t=82s
+  s= 10.0: |Y_int - Y_series|/|Y| : dphi 1.46e-10, w 6.84e-10; series tail 7.75e-13; C/|phi_s|^2 = 4.88e-28; t=92s
+s =     9.75  |dphi|_inf = 0.001057  w = 5.81793e-5  GBS err = 2.32e-28
+s =    -0.25  |dphi|_inf = 0.1924  w = 0.823913  GBS err = 7.05e-28
+s =   -10.25  |dphi|_inf = 0.2967  w = 10.2462  GBS err = 1.76e-31
+end s = -12.0: phi = ['5.0256430554', '-5.56293713337', '5.20777790964', '3.36793470707'], w + s = -0.00380672208431, |phi_s| = 1.73e-7
+done C: 248 steps, 27528 rhs evals, max GBS rel. error estimate = 4.67e-26, wall 133s

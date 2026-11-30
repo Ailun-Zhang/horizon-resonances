@@ -1,0 +1,14 @@
+SymPy tensor polynomial, all six occupied blocks and zero blocks: {(1, 1, 1): 10, (0, 1, 2): 4, (0, 0, 2): 8, (0, 0, 1): 16, (1, 2, 2): 4, (1, 1, 2): 6}
+Flow cases 312 random coefficients 576 curve rows 3888 flat curve rows 11664
+Random fast max abs (measured-predicted) 2.0483614804334138e-14 max uncertainty 3.948985582979958e-11 max solver/start delta 2.7681468228735184e-12
+All fast max abs (measured-predicted) 2.3092638912203256e-14 max uncertainty 4.0987435667716454e-11 max solver/start delta 2.7681468228735184e-12
+All flat max abs (measured-predicted) 1.7530842461603183e-15 max uncertainty 2.293784965673091e-11 max solver/start delta 1.841980281371833e-13
+Flat z2 intercept maximum absolute error 3.397282455352979e-14 maximum scaled displacement 0.5981726638518993
+Unseeded diagnostic maximum abs slope difference 1.509903313490213e-14 Direct V error 4.440892098500626e-16 Direct gradient error 6.661338147750939e-16
+Shifted-B maximum slope change 3.375635974576145e-14 maximum intercept error 5.049571871751368e-13
+Largest absolute unscaled coefficient error 2.957703526540456e-16
+Pure-ray plot-ratio maximum normalized slope error 2.9976021664879227e-14
+y_m1 ray flat y_l 1 1 0.35355339059327295 0.3535533905932737
+y_m1 ray flat y_l 1 2 0.35355339059327395 0.35355339059327373
+y_m1 ray flat y_l 2 1 0.35355339059327334 0.3535533905932737
+y_m1 ray flat y_l 2 2 0.3535533905932739 0.35355339059327373

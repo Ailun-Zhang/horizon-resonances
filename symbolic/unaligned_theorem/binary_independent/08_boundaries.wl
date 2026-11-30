@@ -1,0 +1,1 @@
+{Expand[(3+10aa0+22aa0^2+48aa0^3+48aa0^4)/.aa0->xx-1/2],Factor[Coefficient[det0,uu]/(1+2aa0)],Factor[1+7aa0+24aa0^2+24aa0^3],Factor[poly3/.aa0->-1],Factor[poly3/.aa0->0],Factor[poly3/.aa0->-1/2],Factor[poly3/.aa0->1/2]}

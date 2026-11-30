@@ -1,0 +1,15 @@
+w - 1 through weight 4: v30*x**3/8 + x**4*(-gamma**2/10 - 9*v30**2/640 + v4/10 - 1/40) + x**2*(gamma*y + 1/2) + y**2
+free parameters in Y (scheme): [Y2_1]
+A (v30=0) through weight 3: epsilon**3*(7*gamma**2/10 - v4/5 + 3/10) + epsilon*(-eta*gamma + 1)
+  [eps eta]A = -gamma: True | [eps^3]A = a3 = (3-2v4+7g^2)/10: True | [eta^2]B = -3 v03/28: True
+kappa_2 obstructions (None = uniquely solvable): {1: 0}
+resonant (weight-3) residual of the kappa_4 equation: 0
+c3 (coefficient of X^3 in kappa_4) = -9*v30/64
+K22: recursion - direct at k^0, k^2, k^4: [0, 0, 0]
+K40: recursion - direct at k^0, k^2, k^4: [0, 0, 0]
+kappa_5 [x^2 y]   = -4*gamma/9  (direct: -4 gamma/9)
+kappa_5 [x^2 y^2] = gamma*(56*gamma + 3*v03)/63  (direct: gamma (56 gamma + 3 v03)/63)
+q4 (scheme delta = coefficient of x^2 in Y, log beta scheme) = 4*delta*gamma/9 + gamma**2*(143/180 - 4*log(2)/9) + 3*v30**2/80 - v4/10 + 1/15
+log coefficients: [eps^4] = -4*gamma**2/9 | [eps^4 eta] = 16*gamma**3/9 | [eps^6] = 8*gamma**2*(-7*gamma**2 + 2*v4 - 3)/45
+exponential model: -16/75 128*sqrt(3)/375 -8864/28125
+ALL OK

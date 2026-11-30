@@ -1,0 +1,7 @@
+{
+	"rawQuartic":"(6*a2^2 + 38*a2^2*v^2 + 3*g2*v^2 + 50*a2^2*v^4 - 6*g2*v^4 + 2*a2^2*v^6 + 3*g2*v^6)\/12",
+	"rawResidual":"0",
+	"reducedQuartic":"-1\/24*((4*a2^2 - 3*g2)*(-1 + v)^3*(1 + v)^3)",
+	"reducedResidual":"0",
+	"lowerCoefficients":"{2*(1 + v^2)^3, 0, 0, 0}"
+}

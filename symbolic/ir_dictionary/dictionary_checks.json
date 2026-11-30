@@ -1,0 +1,23 @@
+{
+  "backend": "Wolfram Language 15.0 (local kernel)",
+  "status": "exact symbolic",
+  "N": "Q^2/G4, with G4=1 in manuscript",
+  "normalizations": {
+    "b2": "2/Pi",
+    "b3": "8/(3*Pi)",
+    "K2_over_N": "6/Pi",
+    "K3_over_N": "40/(3*Pi)",
+    "D223": "4/(3*Pi)",
+    "raised_OPE": "-Gamma",
+    "unit_OPE": "-Gamma*Sqrt[10*Pi/3]/(3*Sqrt[N])"
+  },
+  "independent_integrals": {
+    "tau": "5*Pi/(16*a^(7/2))",
+    "eta": "8/(15*Sqrt[a])",
+    "unnormalized_D223": "Pi^2/8",
+    "normalized_D223": "4/(3*Pi)"
+  },
+  "resonant_operator": "L2[z^2*Log[z]]=5*z^2",
+  "assumptions": "a>0, z>0, N>0, standard quantization Delta>1/2, separated real boundary points",
+  "source": "https://arxiv.org/html/hep-th/9804058"
+}

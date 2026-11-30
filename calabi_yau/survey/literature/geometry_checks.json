@@ -1,0 +1,42 @@
+{
+  "date": "2026-11-03",
+  "backend": "Wolfram Language 15.0 (local kernel)",
+  "records": [
+    {
+      "code": "Clear[u,v,U,V,dd,met]; dd={3 u v(u+v)/2,u(3u^2+3u v+v^2)/2,4u^3/3+2u^2 v,2u^3/3+u^2 v}; met=Table[-D[Log[dd[[k]]],{{u,v},2}]/4,{k,4}]; {Factor /@ (Det /@ met), Factor[dd[[2]] /. v -> (Sqrt[3] V - 3u)/2], Simplify[{Zeta[3] (-162)/(16Pi^3), Zeta[3] (-540)/(16Pi^3)}] // N[#,50]&, FullSimplify[met[[1]],Assumptions->u>0&&v>0]}",
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "Out[1]= {{(u^2 + u*v + v^2)/(8*u^2*v^2*(u + v)^2), (v*(3*u + v))/(8*u^2*(3*u^2 + 3*u*v + v^2)^2), 9/(8*u^2*(2*u + 3*v)^2), 9/(8*u^2*(2*u + 3*v)^2)}, (3*u*(u^2 + V^2))/8, {-0.39252781847953258927883888947705164178812500140046986463415838952710453575275`50., -1.30842606159844196426279629825683880596041667133489954878052796509034845250914`50.}, {{(u^(-2) + (u + v)^(-2))/4, 1/(4*(u + v)^2)}, {1/(4*(u + v)^2), (v^(-2) + (u + v)^(-2))/4}}}"
+          }
+        ],
+        "isError": false
+      }
+    },
+    {
+      "code": "Clear[u,v,s,t,a,b,c,d,del,mt]; del[a_,b_,c_,d_]:=b^2 c^2-4a c^3-4b^3 d-27a^2 d^2+18a b c d; mt[dd_]:=Simplify[-D[Log[dd],{{u,v},2}]/4]; {del[0,3/2,3/2,0],del[3/2,3/2,1/2,0],Factor[Det[mt[u(u^2+v^2)]]], FullSimplify[mt[u(u^2+v^2)][[2,2]]], Expand[(4u^3/3+2u^2 v)/. {u->t,v->s-2t/3}],Expand[(2u^3/3+u^2 v)/. {u->t,v->s-2t/3}], Reduce[u>0&&Det[mt[u(u^2+v^2)]]>0&&mt[u(u^2+v^2)][[2,2]]>0,{u,v},Reals]}",
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "Out[2]= {81/16, -3/16, -1/8*(3*u^2 - v^2)/(u^2*(u^2 + v^2)^2), (-u^2 + v^2)/(2*(u^2 + v^2)^2), 2*s*t^2, s*t^2, u > 0 && (v < -(Sqrt[3]*Sqrt[u^2]) || v > Sqrt[3]*Sqrt[u^2])}"
+          }
+        ],
+        "isError": false
+      }
+    },
+    {
+      "code": "Clear[X0,X1,X2,x1,x2,y1,y2,eps,ff,xx,pvec]; xx={X0,X1,X2};ff=-(3/2)X1 X2(X1+X2)/X0+I eps X0^2;pvec=D[ff,#]&/@xx;FullSimplify[I(Conjugate[xx].pvec-xx.Conjugate[pvec])/.{X0->1,X1->x1+I y1,X2->x2+I y2},Assumptions->Element[{x1,x2,y1,y2,eps},Reals]&&y1>0&&y2>0]",
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "Out[3]= -4*(eps - 3*y1*y2*(y1 + y2))"
+          }
+        ],
+        "isError": false
+      }
+    }
+  ]
+}

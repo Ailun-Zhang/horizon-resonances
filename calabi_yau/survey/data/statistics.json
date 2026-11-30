@@ -1,0 +1,238 @@
+{
+  "bicubic": {
+    "N": 300,
+    "starts": 8,
+    "dps": 65,
+    "certified_roots": 185,
+    "failed_refinements": 0,
+    "groups": {
+      "any_root": {
+        "roots": 185,
+        "charges": 183,
+        "fraction": 0.61
+      },
+      "BPS": {
+        "roots": 62,
+        "charges": 62,
+        "fraction": 0.20666666666666667
+      },
+      "Z0": {
+        "roots": 0,
+        "charges": 0,
+        "fraction": 0.0
+      },
+      "aligned_all": {
+        "roots": 72,
+        "charges": 72,
+        "fraction": 0.24
+      },
+      "aligned_stable": {
+        "roots": 63,
+        "charges": 63,
+        "fraction": 0.21
+      },
+      "aligned_quartic_saddle": {
+        "roots": 9,
+        "charges": 9,
+        "fraction": 0.03
+      },
+      "unaligned_strict": {
+        "roots": 35,
+        "charges": 35,
+        "fraction": 0.11666666666666667
+      },
+      "unaligned_saddle": {
+        "roots": 16,
+        "charges": 16,
+        "fraction": 0.05333333333333334
+      }
+    },
+    "no_root_found": 117,
+    "unaligned_spectra": {
+      "number_roots": 35,
+      "number_noninteger_exponents": 105,
+      "number_cmin_lt1": 35,
+      "cmin_quantiles": {
+        "min": 0.0002343448088001971,
+        "q25": 0.1115572859688925,
+        "median": 0.40131046585806884,
+        "q75": 0.8516685350841653,
+        "max": 0.9854016955485205
+      },
+      "all_noninteger_range": [
+        0.0002343448088001971,
+        1.9776404623117605
+      ]
+    },
+    "max_relative_gradient_residual": 8.536977768755059e-53
+  },
+  "degree18": {
+    "N": 300,
+    "starts": 8,
+    "dps": 65,
+    "certified_roots": 309,
+    "failed_refinements": 0,
+    "groups": {
+      "any_root": {
+        "roots": 309,
+        "charges": 198,
+        "fraction": 0.66
+      },
+      "BPS": {
+        "roots": 17,
+        "charges": 17,
+        "fraction": 0.056666666666666664
+      },
+      "Z0": {
+        "roots": 0,
+        "charges": 0,
+        "fraction": 0.0
+      },
+      "aligned_all": {
+        "roots": 42,
+        "charges": 42,
+        "fraction": 0.14
+      },
+      "aligned_stable": {
+        "roots": 0,
+        "charges": 0,
+        "fraction": 0.0
+      },
+      "aligned_quartic_saddle": {
+        "roots": 42,
+        "charges": 42,
+        "fraction": 0.14
+      },
+      "unaligned_strict": {
+        "roots": 38,
+        "charges": 38,
+        "fraction": 0.12666666666666668
+      },
+      "unaligned_saddle": {
+        "roots": 212,
+        "charges": 164,
+        "fraction": 0.5466666666666666
+      }
+    },
+    "no_root_found": 102,
+    "unaligned_spectra": {
+      "number_roots": 38,
+      "number_noninteger_exponents": 114,
+      "number_cmin_lt1": 38,
+      "cmin_quantiles": {
+        "min": 0.0002829373746569503,
+        "q25": 0.3912847437798667,
+        "median": 0.6782850818018584,
+        "q75": 0.8319661368712292,
+        "max": 0.9846362751580606
+      },
+      "all_noninteger_range": [
+        0.0002829373746569503,
+        3.89187530574524
+      ]
+    },
+    "max_relative_gradient_residual": 9.899496323576221e-53
+  },
+  "degree8": {
+    "N": 300,
+    "starts": 8,
+    "dps": 65,
+    "certified_roots": 208,
+    "failed_refinements": 0,
+    "groups": {
+      "any_root": {
+        "roots": 208,
+        "charges": 208,
+        "fraction": 0.6933333333333334
+      },
+      "BPS": {
+        "roots": 40,
+        "charges": 40,
+        "fraction": 0.13333333333333333
+      },
+      "Z0": {
+        "roots": 18,
+        "charges": 18,
+        "fraction": 0.06
+      },
+      "aligned_all": {
+        "roots": 150,
+        "charges": 150,
+        "fraction": 0.5
+      },
+      "aligned_stable": {
+        "roots": 150,
+        "charges": 150,
+        "fraction": 0.5
+      },
+      "aligned_quartic_saddle": {
+        "roots": 0,
+        "charges": 0,
+        "fraction": 0.0
+      },
+      "unaligned_strict": {
+        "roots": 0,
+        "charges": 0,
+        "fraction": 0.0
+      },
+      "unaligned_saddle": {
+        "roots": 0,
+        "charges": 0,
+        "fraction": 0.0
+      }
+    },
+    "no_root_found": 92,
+    "max_relative_gradient_residual": 5.648744664686541e-53
+  },
+  "degree12": {
+    "N": 300,
+    "starts": 8,
+    "dps": 65,
+    "certified_roots": 208,
+    "failed_refinements": 0,
+    "groups": {
+      "any_root": {
+        "roots": 208,
+        "charges": 208,
+        "fraction": 0.6933333333333334
+      },
+      "BPS": {
+        "roots": 31,
+        "charges": 31,
+        "fraction": 0.10333333333333333
+      },
+      "Z0": {
+        "roots": 16,
+        "charges": 16,
+        "fraction": 0.05333333333333334
+      },
+      "aligned_all": {
+        "roots": 161,
+        "charges": 161,
+        "fraction": 0.5366666666666666
+      },
+      "aligned_stable": {
+        "roots": 161,
+        "charges": 161,
+        "fraction": 0.5366666666666666
+      },
+      "aligned_quartic_saddle": {
+        "roots": 0,
+        "charges": 0,
+        "fraction": 0.0
+      },
+      "unaligned_strict": {
+        "roots": 0,
+        "charges": 0,
+        "fraction": 0.0
+      },
+      "unaligned_saddle": {
+        "roots": 0,
+        "charges": 0,
+        "fraction": 0.0
+      }
+    },
+    "no_root_found": 92,
+    "max_relative_gradient_residual": 9.03057101254225e-53
+  }
+}

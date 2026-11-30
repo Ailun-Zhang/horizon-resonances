@@ -1,0 +1,12 @@
+{
+  "schema": "pdf_read_preflight/1",
+  "verdict": "PASS",
+  "file": "zero_sources\\NTT07054554.pdf",
+  "sha256": "22f6cde5afad76238ed6e53d5937bd7ea219a9c42af6523ce8dab4fe14c652d8",
+  "declared_page_count": 20,
+  "enumerated_page_count": 20,
+  "reader_page_count": 20,
+  "warnings": [],
+  "generated_at": "2026-11-03T06:35:15.272802+00:00",
+  "tool": "pdf_read_preflight/1.0.0"
+}

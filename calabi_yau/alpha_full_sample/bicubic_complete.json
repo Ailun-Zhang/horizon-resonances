@@ -1,0 +1,9 @@
+{
+  "model": "bicubic",
+  "cases": 70,
+  "expected_cases": 70,
+  "elapsed_seconds": 118.53099999998813,
+  "dps": 70,
+  "tolerance": "1e-55",
+  "max_step": "0.02"
+}

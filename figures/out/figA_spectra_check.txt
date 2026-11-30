@@ -1,0 +1,3 @@
+figure figA_spectra: size [5.95 2.6 ] in
+data fill per axes: {'axes0': (0.904, 1.0)}
+no automatic problems found

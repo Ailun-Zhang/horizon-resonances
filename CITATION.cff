@@ -1,0 +1,44 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the paper (preferred-citation) and this repository."
+type: software
+title: "Horizon resonances, near-extremal thermodynamics and singular non-BPS black holes in Calabi-Yau compactifications: code and data"
+abstract: >-
+  Reproducibility package for the paper "Horizon resonances, near-extremal
+  thermodynamics and singular non-BPS black holes in Calabi-Yau
+  compactifications": scripts, input parameters, final data and run logs that
+  regenerate every computed number, table and figure of the paper, with
+  independent re-implementations of the key results.
+version: 2.1.0
+date-released: "2026-11-28"
+license: MIT
+repository-code: "https://github.com/Ailun-Zhang/horizon-resonances"
+url: "https://github.com/Ailun-Zhang/horizon-resonances"
+# doi: 10.5281/zenodo.XXXXXXX   (placeholder: add the DOI minted by Zenodo for the first GitHub release)
+authors:
+  - family-names: Zhang
+    given-names: Alan
+    affiliation: "Department of Physics and Astronomy, McMaster University, and Perimeter Institute for Theoretical Physics"
+    orcid: "https://orcid.org/0009-0000-1187-0755"
+  - family-names: Zhou
+    given-names: Ye
+    affiliation: "Institute of Systems and Physical Biology, Shenzhen Bay Laboratory"
+    orcid: "https://orcid.org/0009-0004-7050-7736"
+keywords:
+  - extremal black holes
+  - near-horizon geometry
+  - attractor mechanism
+  - supergravity
+  - Calabi-Yau compactifications
+  - black hole thermodynamics
+preferred-citation:
+  type: article
+  title: "Horizon resonances, near-extremal thermodynamics and singular non-BPS black holes in Calabi-Yau compactifications"
+  authors:
+    - family-names: Zhang
+      given-names: Alan
+    - family-names: Zhou
+      given-names: Ye
+  year: 2026
+  # identifiers:
+  #   - type: other
+  #     value: "arXiv:XXXX.XXXXX"   (placeholder: add the arXiv identifier once assigned)

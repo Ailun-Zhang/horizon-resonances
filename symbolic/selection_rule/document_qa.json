@@ -1,0 +1,30 @@
+{
+  "PROOF.md": {
+    "inline_open": 248,
+    "inline_close": 248,
+    "display_open": 69,
+    "display_close": 69,
+    "words_whitespace": 3782
+  },
+  "REPORT.md": {
+    "inline_open": 84,
+    "inline_close": 84,
+    "display_open": 12,
+    "display_close": 12,
+    "words_whitespace": 1025
+  },
+  "ZERO_MODES.md": {
+    "inline_open": 94,
+    "inline_close": 94,
+    "display_open": 33,
+    "display_close": 33,
+    "words_whitespace": 1844
+  },
+  "BEYOND.md": {
+    "inline_open": 55,
+    "inline_close": 55,
+    "display_open": 29,
+    "display_close": 29,
+    "words_whitespace": 1259
+  }
+}

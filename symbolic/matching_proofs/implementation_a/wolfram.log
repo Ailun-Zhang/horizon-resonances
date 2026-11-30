@@ -1,0 +1,14 @@
+Wolfram Language 15.0.0 for Microsoft Windows (64-bit) (May 19, 2026)
+Real t>1, k>0; ell=log(k), lt=log(t).
+PASS fast equation residual = 0
+PASS fast decaying coefficient = 4/45
+PASS primitive at one and division remainder = {4/45, -4/45}
+PASS J derivative residual = 0
+PASS J constant-power logarithms = (-8*ell)/9 + (8*lt)/9
+PASS t^-4 integrand logarithms = (-8*ell)/9 + (8*lt)/9
+PASS restored u^-2 coefficient of log k = 16/27
+PASS dilogarithm operator residual = 0
+PASS horizon recursion residual = 0
+PASS infinity recursion residual = 0
+PASS half-degree obstruction = 1/8
+PASS type-3 Legendre P,Q Wronskians at ten points, 75 digits, tolerance 10^-65.

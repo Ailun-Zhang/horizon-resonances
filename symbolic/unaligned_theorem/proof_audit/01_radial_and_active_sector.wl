@@ -1,0 +1,20 @@
+(* Independent exact audit. Indices 1,2 here denote radial 0 and active transverse 1. *)
+ClearAll[aa, ss, uu, vv, cc, zz2, vp, cv, fvec, mm0, nn, dc11, beta0, hh, pr, target, amat, emat, betamat, kmat];
+$Assumptions = Element[{ss, aa, uu, vv, hh}, Reals] && 0 < ss < 2 && 0 < aa < 1/2 && uu^2 + vv^2 == 1;
+cc = (4 - ss)/(Sqrt[3] Sqrt[ss]);
+cv = Table[Switch[Count[{i,j,k},2],0,2/Sqrt[3],1,0,2,-1/Sqrt[3],3,cc],{i,2},{j,2},{k,2}];
+fvec = {1,Sqrt[ss]};
+zz2 = (2-ss)^2/12;
+vp = Together[zz2 + fvec.fvec];
+mm0 = FullSimplify[Table[2(2-ss)/Sqrt[3] Sum[cv[[i,j,k]] fvec[[k]],{k,2}],{i,2},{j,2}]];
+nn = FullSimplify[Table[2 KroneckerDelta[i,j] zz2 + 2 fvec[[i]] fvec[[j]] + 2 Sum[cv[[i,k,l]] cv[[j,k,m]] fvec[[l]] fvec[[m]],{k,2},{l,2},{m,2}],{i,2},{j,2}]];
+dc11 = FullSimplify[(2-3 cc^2)ss];
+beta0 = Together[dc11/vp];
+pr = FullSimplify[{{nn[[1,1]]+mm0[[1,1]],nn[[1,2]]+mm0[[1,2]],0}, {nn[[2,1]]+mm0[[2,1]],nn[[2,2]]+mm0[[2,2]]+dc11 uu,-dc11 vv},{0,-dc11 vv,nn[[2,2]]-mm0[[2,2]]-dc11 uu}}/vp];
+amat=2+16aa(1+aa)/3; emat=4aa(1+7aa)/3; betamat=-12aa(1+2aa); kmat=-8Sqrt[2]aa Sqrt[(1+aa)(1-2aa)]/3;
+target={{amat,kmat,0},{kmat,2+2emat+betamat uu,-betamat vv},{0,-betamat vv,2-betamat uu}};
+Print["V=",vp];
+Print["radial eigenvector residual=",FullSimplify[{nn[[1,1]]-mm0[[1,1]]-2vp,nn[[1,2]]-mm0[[1,2]]}]];
+Print["canonical T residual=",FullSimplify[(pr/.ss->(2-4aa)/(1+aa))-target]];
+Print["P(2) residual=",FullSimplify[Det[2 IdentityMatrix[3]-target]-768aa^3(1+aa)(1+2aa)(1+2aa(1-uu))]];
+Print["positive determinant assertion=",FullSimplify[768aa^3(1+aa)(1+2aa)(1+2aa(1-uu))>0,Assumptions->0<aa<1/2 && -1<=uu<=1]];

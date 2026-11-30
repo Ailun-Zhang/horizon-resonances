@@ -1,0 +1,36 @@
+App. B.8 moment: (k - 1)*(4*k**4 + 4*k**3 + 4*k**2 + 9*k + 9)/(15*(k**2 - 3))
+App. B.8 coefficient at fixed k: -4/9
+App. B.8 inverse RN temperature: 523*th**5/8 + 18*th**4 + 11*th**3/2 + 2*th**2 + th
+App. B.8 pure fast at fixed T: -100/9
+App. B.8 cubic vertex at fixed T: 464/27
+App. B.8 regular fast forcing: 5*t**2
+App. B.8 fast tail: 4/45
+App. B.8 primitive values at opposite endpoints: 8/45
+App. B.8 mixed residue: 16*gamma**3/9
+App. B.8 sixth residue: -16*a3*gamma**2/9
+App. A.4 potential cubic-power simple log: 0
+App. A.4 potential fourth-power squared log: 6*p**2
+App. A.4 focusing source squared log: 4*p**2
+App. A.4 normalized electric squared log: 20*p**2/3
+App. G.3 Legendre tests, decimal working precision 95
+c=.2 decaying/growing: 0.19677938686369346643   abs.error=7.64e-26   bound=1e-17
+c=.2 horizon normalization: 1.0914359016562214569   abs.error=3.404e-18   bound=1e-15
+c=.2 focusing identity residual: -1.4045029064076594981e-96   abs.error=1.405e-96   bound=1e-85
+c=.37 decaying/growing: 0.52539155404744926372   abs.error=2.279e-25   bound=1e-17
+c=.37 horizon normalization: 1.1148179249490823442   abs.error=7.716e-22   bound=1e-15
+c=.37 focusing identity residual: -6.554346896569077658e-96   abs.error=6.554e-96   bound=1e-85
+c=.7 decaying/growing: -0.21282527704460754177   abs.error=7.738e-21   bound=1e-17
+c=.7 horizon normalization: 1.0797486786786809916   abs.error=2.834e-25   bound=1e-15
+c=.7 focusing identity residual: 2.247204650252255197e-95   abs.error=2.247e-95   bound=1e-85
+half-integer logarithmic tail: 0.125   abs.error=7.408e-22   bound=1e-19
+App. G.3 independent cubic coefficient from radial action, c=1/4, b=Q=1
+A prediction: 1.5474604921439204745808
+k=1e-8 cubic physical coefficient: 1.513839943713920126551   asymptotic error=0.0336205
+k=1e-16 cubic physical coefficient: 1.547122636205482267807   asymptotic error=0.000337856
+k=1e-24 cubic physical coefficient: 1.547457113419536087872   asymptotic error=3.37872e-6
+k=1e-32 cubic physical coefficient: 1.547460458356660130714   asymptotic error=3.37873e-8
+eight-decade error ratio: 0.010049090636984688724   abs.error=4.909e-5   bound=.001
+eight-decade error ratio: 0.010000488373847753283   abs.error=4.884e-7   bound=.001
+eight-decade error ratio: 0.010000004883499842809   abs.error=4.883e-9   bound=.001
+finest-window coefficient: 1.5474604583566601307   abs.error=3.379e-8   bound=1e-7
+All assertions passed.

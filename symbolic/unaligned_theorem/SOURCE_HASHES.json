@@ -1,0 +1,31 @@
+{
+  "python": "3.12.13 | packaged by conda-forge | (main, Mar  5 2026, 16:36:12) [MSC v.1944 64 bit (AMD64)]",
+  "packages": {
+    "numpy": "2.5.1",
+    "scipy": "1.17.1",
+    "sympy": "1.14.0",
+    "mpmath": "1.4.1"
+  },
+  "sources": [
+    {
+      "path": "calabi_yau/survey/cy_core.py",
+      "sha256": "d4384a58995eab3f585ff1433357b0a8ee02b4fde4dc820f5310139540dbdce7",
+      "bytes": 11138
+    },
+    {
+      "path": "calabi_yau/survey/data/bicubic_certified.json",
+      "sha256": "f66a661432579d79448f67fdfce6f0cb49f80eb70a68eab0834ca24c7b2dcc7c",
+      "bytes": 628799
+    },
+    {
+      "path": "calabi_yau/survey/data/degree18_certified.json",
+      "sha256": "224850846e41e5acc1528f656bb61af36f6db734fab81cd7e1774a42c77a2469",
+      "bytes": 1106419
+    },
+    {
+      "path": "calabi_yau/survey/data/attractors_large_volume.csv",
+      "sha256": "3ddefe79213380e1ccd06207ec11091222cd49f266683ccd3437eb4c74ed1154",
+      "bytes": 670209
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+PASS scalar eq component 1, degree 0
+PASS scalar eq component 1, degree 1
+PASS scalar eq component 1, degree 2
+PASS scalar eq component 1, degree 3:  L q3 - Pi F3 (curvature kappa must drop out)
+PASS scalar eq component 2, degree 0
+PASS scalar eq component 2, degree 1
+PASS scalar eq component 2, degree 2
+PASS scalar eq component 2, degree 3:  L q3 - Pi F3 (curvature kappa must drop out)
+PASS F3 decomposition, component 1
+PASS F3 decomposition, component 2
+PASS Pi_1 K P = 10 Gamma_A^* P  (model: Gamma_A^* y = c21 A y/10)
+PASS focusing, degree 0
+PASS focusing, degree 1
+PASS focusing, degree 2
+PASS focusing, degree 3
+PASS constraint, degree 0
+PASS constraint, degree 1
+PASS constraint, degree 2
+PASS constraint, degree 3
+
+19/19 passed

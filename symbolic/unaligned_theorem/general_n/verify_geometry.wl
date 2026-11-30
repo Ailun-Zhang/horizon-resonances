@@ -1,0 +1,21 @@
+Begin["GeneralNCheck`"];
+ClearAll["GeneralNCheck`*"];
+yy={rr,zz,ww};
+vol=rr^3-rr(zz^2+ww^2)+(aa zz^3+3 bb zz^2 ww+3 cc zz ww^2+dd ww^3)/6;
+base={rr->1,zz->0,ww->0};
+metric=Table[-D[Log[vol],yy[[i]],yy[[j]]]/4,{i,3},{j,3}];
+gb=metric/.base;gi=Inverse[gb];
+dg=Table[D[metric[[j,k]],yy[[i]]]/.base,{i,3},{j,3},{k,3}];
+gam=Table[-I Sum[gi[[k,l]] dg[[i,j,l]],{l,3}]/2,{k,3},{i,3},{j,3}];
+cub=Table[D[vol,yy[[i]],yy[[j]],yy[[k]]]/8,{i,3},{j,3},{k,3}];
+ki=Table[I D[vol,yy[[i]]]/(2vol)/.base,{i,3}];
+dc=Table[2 ki[[i]] cub[[j,k,l]]-Sum[gam[[a,i,j]] cub[[a,k,l]]+gam[[a,i,k]] cub[[j,a,l]]+gam[[a,i,l]] cub[[j,k,a]],{a,3}],{i,3},{j,3},{k,3},{l,3}];
+sc={2/Sqrt[3],Sqrt[2],Sqrt[2]};
+whc=Table[sc[[i]]sc[[j]]sc[[k]]cub[[i,j,k]],{i,3},{j,3},{k,3}];
+whe=Table[-I sc[[i]]sc[[j]]sc[[k]]sc[[l]]dc[[i,j,k,l]],{i,3},{j,3},{k,3},{l,3}];
+expected=Table[If[Min[i,j,k,l]==1,0,(2/3)(KroneckerDelta[i,j]KroneckerDelta[k,l]+KroneckerDelta[i,k]KroneckerDelta[j,l]+KroneckerDelta[i,l]KroneckerDelta[j,k])-Sum[whc[[i,j,a]]whc[[k,l,a]]+whc[[i,k,a]]whc[[j,l,a]]+whc[[i,l,a]]whc[[j,k,a]],{a,2,3}]],{i,3},{j,3},{k,3},{l,3}];
+ss=2(1-2ap)/(1+ap);av=2(ss^2-8ss+48)/(ss+4)^2;bv2=256(ss-2)^2ss/(ss+4)^4;dv=2(9ss^2-32ss+64)/(ss+4)^2;ev=-12(ss-2)(ss-8)/(ss+4)^2;
+det=(2-av)(ev ct(2-dv)-ev^2)-bv2 ev ct;
+result=<|"Metric"->gb,"RadialYukawa"->whc[[1]],"CovariantDerivativeFormulaResidual"->Union[Flatten[Simplify[whe-expected]]],"BinaryDeterminant"->Factor[det],"BinaryDeterminantResidual"->Factor[det-768 ap^3(1+ap)(1+2ap)(1+2ap(1-ct))]|>;
+End[];
+GeneralNCheck`result

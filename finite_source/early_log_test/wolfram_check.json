@@ -1,0 +1,10 @@
+{
+  "backend": "Wolfram Language 15.0 (local kernel)",
+  "assumptions": "theta > 0; integer j >= 2; real full-column-rank regression matrix",
+  "derivative_command": "FullSimplify[D[t^j Log[t], t] == t^(j-1) (j Log[t]+1), Assumptions -> t>0 && Element[j,Integers] && j>=2]",
+  "derivative_result": true,
+  "entropy_log_factors_j2_to_j5": ["-4 Pi", "-6 Pi", "-8 Pi", "-10 Pi"],
+  "gain_command": "m={{1,0},{1,1},{1,3}}; w=PseudoInverse[m][[2]]; {w,Norm[w,1],w.Sign[w],Inverse[Transpose[m].m].Transpose[m]==PseudoInverse[m]}",
+  "gain_result": ["{-2/7,-1/14,5/14}", "5/7", "5/7", true],
+  "scope": "Symbolic entropy power shift and an exact example of the L1 worst-case sensitivity identity; no production data fit was done in Wolfram."
+}

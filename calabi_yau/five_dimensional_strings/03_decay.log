@@ -1,0 +1,83 @@
+self-test: 4000 random BPS charges Im(omega Pi(t1)); closed-form solver recovers t1 in 4000 cases, max |t - t1| = 2.29e-08
+==========================================================================================
+B-U charges [-5000.0, 600.0, -400.0, 6.0, 30.0, -20.0]  t* = [(5.007981592589827+4.911027702341324j), (-5.608326525983216+3.4253261782424778j)]  V* = 19012.696629753 grad residual 3.2e-31
+  c = [0.2367652143, 0.5325677192, 1.0, 1.761248062]
+  M = sqrt(V*) = 137.886535   |Z| = 45.479010   M/|Z| = 3.0319 (triangle-inequality upper bound on any R)
+  elementary branes: {'D0': 121.8861, 'D2_C1': 102.591, 'D2_C2': 64.0791, 'D6': 84.5225, 'D4_J1': 100.6463, 'D4_J2': 68.222}  sum = 541.947096   R_elem = 0.2544
+  regular BPS attractor of the full charge inside the cone: False
+==========================================================================================
+18-U charges [0.0, -252.0, -288.0, -4.0, 48.0, -42.0]  t* = [(-1.7798663034458362+3.5943518796659193j), (6.652279277317729+4.129434943729747j)]  V* = 30590.152479357 grad residual 2.1e-31
+  c = [0.1870464548, 1.0, 1.370175592, 3.076195688]
+  M = sqrt(V*) = 174.900407   |Z| = 145.798237   M/|Z| = 1.1996 (triangle-inequality upper bound on any R)
+  elementary branes: {'D0': 0.0, 'D2_C1': 26.6114, 'D2_C2': 59.37, 'D6': 22.2798, 'D4_L': 111.1632, 'D4_E': 38.7377}  sum = 258.162104   R_elem = 0.6775
+  regular BPS attractor of the full charge inside the cone: False
+------------------------------------------------------------------------------------------
+bicubic B-A aligned non-BPS (192,0,0;0,4,4)
+  eps=0.0: M = 19.595918 |Z| = 9.797959 ; min sum|Z_i| = 13.882012  R_2body >= 1.4116  (N ok: True; gradient flows from t* reach the BPS attractors: [True, False])
+     Gamma1 = [95.879, -36.0643, -36.0238, 0.4981, 2.0046, 1.997]  |Z1(t*)| = 6.9453, at its attractor 0.1108, min y/y* = 0.019
+     Gamma2 = [96.121, 36.0643, 36.0238, -0.4981, 1.9954, 2.003]  |Z2(t*)| = 6.9367, at its attractor(s) [0.0003, 0.0003], min y/y* = [0.0, 0.0]
+  eps=0.3: M = 19.595918 |Z| = 9.797959 ; min sum|Z_i| = 14.778159  R_2body >= 1.3260  (N ok: True; gradient flows from t* reach the BPS attractors: [True, True])
+     Gamma1 = [95.2975, 37.7386, 37.6526, -0.4415, 2.0062, 1.9999]  |Z1(t*)| = 7.4085, at its attractor 1.5394, min y/y* = 0.302
+     Gamma2 = [96.7025, -37.7386, -37.6526, 0.4415, 1.9938, 2.0001]  |Z2(t*)| = 7.3697, at its attractor(s) [1.4428, 1.4428], min y/y* = [0.3, 0.3]
+  eps=1.0: M = 19.595918 |Z| = 9.797959 ; min sum|Z_i| = 20.890173  R_2body >= 0.9380  (N ok: True; gradient flows from t* reach the BPS attractors: [True, True])
+     Gamma1 = [97.51, 51.0644, 51.0647, -0.2447, 1.9845, 1.9845]  |Z1(t*)| = 10.4004, at its attractor 5.2802, min y/y* = 1.000
+     Gamma2 = [94.49, -51.0644, -51.0647, 0.2447, 2.0155, 2.0155]  |Z2(t*)| = 10.4898, at its attractor(s) [5.5534, 5.5534], min y/y* = [1.0, 1.0]
+------------------------------------------------------------------------------------------
+bicubic D0-D4 psi=-18.435 s=+1 tau=0.7192 (R_D0D4=0.8931)
+  eps=0.0: M = 1.011849 |Z| = 0.071040 ; min sum|Z_i| = 0.993827  R_2body >= 1.0181  (N ok: True; gradient flows from t* reach the BPS attractors: [True, False])
+     Gamma1 = [0.6378, 0.228, 0.8862, 0.1478, 0.1868, -0.3013]  |Z1(t*)| = 0.5268, at its attractor 0.0129, min y/y* = 0.015
+     Gamma2 = [0.0777, -0.228, -0.8862, -0.1478, 0.7619, -0.0149]  |Z2(t*)| = 0.4670, at its attractor(s) [0.0, 0.0], min y/y* = [0.0, 0.0]
+  eps=0.3: M = 1.011849 |Z| = 0.071040 ; min sum|Z_i| = 1.250403  R_2body >= 0.8092  (N ok: True; gradient flows from t* reach the BPS attractors: [True, True])
+     Gamma1 = [0.3678, 0.8224, 1.2696, 0.3501, 0.4684, -0.1633]  |Z1(t*)| = 0.6259, at its attractor 0.3486, min y/y* = 0.300
+     Gamma2 = [0.3477, -0.8224, -1.2696, -0.3501, 0.4803, -0.1529]  |Z2(t*)| = 0.6245, at its attractor(s) [0.357, 0.357], min y/y* = [0.3, 0.3]
+  eps=1.0: M = 1.011849 |Z| = 0.071040 ; min sum|Z_i| = 1.891142  R_2body >= 0.5350  (N ok: True; gradient flows from t* reach the BPS attractors: [True, True])
+     Gamma1 = [0.629, 1.4314, 1.6535, 0.2901, 0.4133, -0.3198]  |Z1(t*)| = 0.9572, at its attractor 0.4663, min y/y* = 1.000
+     Gamma2 = [0.0864, -1.4314, -1.6535, -0.2901, 0.5354, 0.0035]  |Z2(t*)| = 0.9340, at its attractor(s) [0.7735, 0.7735], min y/y* = [1.0, 1.0]
+------------------------------------------------------------------------------------------
+deg18 D0-D4 psi=-85 s=+1 tau=-1.1118 (R_D0D4=1.1635)
+  eps=0.0: M = 0.443267 |Z| = 0.234027 ; min sum|Z_i| = 0.234027  R_2body >= 1.8941  (N ok: True; gradient flows from t* reach the BPS attractors: [False, True])
+     Gamma1 = [0.305, -0.2655, 0.0221, 0.0285, 0.0869, -0.1375]  |Z1(t*)| = 0.0017, at its attractor 0.0004, min y/y* = 0.041
+     Gamma2 = [0.0084, 0.2655, -0.0221, -0.0285, 0.0003, -0.8587]  |Z2(t*)| = 0.2323, at its attractor(s) [0.0257, 0.0257], min y/y* = [0.003, 0.003]
+  eps=0.3: M = 0.443267 |Z| = 0.234027 ; min sum|Z_i| = 0.365049  R_2body >= 1.2143  (N ok: True; gradient flows from t* reach the BPS attractors: [False, True])
+     Gamma1 = [0.2072, -0.2499, 0.0262, 0.0474, 0.1131, -0.1792]  |Z1(t*)| = 0.0659, at its attractor 0.0113, min y/y* = 0.300
+     Gamma2 = [0.1062, 0.2499, -0.0262, -0.0474, -0.0259, -0.817]  |Z2(t*)| = 0.2991, at its attractor(s) [0.2474, 0.2474], min y/y* = [0.3, 0.3]
+  eps=1.0: M = 0.443267 |Z| = 0.234027 ; min sum|Z_i| = 0.695080  R_2body >= 0.6377  (N ok: True; gradient flows from t* reach the BPS attractors: [False, True])
+     Gamma1 = [-0.0434, -0.2705, 0.0606, 0.0586, 0.172, -0.2635]  |Z1(t*)| = 0.2314, at its attractor 0.0830, min y/y* = 1.000
+     Gamma2 = [0.3568, 0.2705, -0.0606, -0.0586, -0.0849, -0.7327]  |Z2(t*)| = 0.4637, at its attractor(s) [0.4502, 0.4502], min y/y* = [1.0, 1.0]
+------------------------------------------------------------------------------------------
+bicubic B-U (-5000, 600, -400, 6, 30, -20)
+  eps=0.0: M = 137.886535 |Z| = 45.479010 ; min sum|Z_i| = 118.386203  R_2body >= 1.1647  (N ok: True; gradient flows from t* reach the BPS attractors: [True, False])
+     Gamma1 = [-2714.0335, -4.8057, -473.9201, -0.0042, -0.2758, 0.0245]  |Z1(t*)| = 39.6039, at its attractor 0.5345, min y/y* = 0.020
+     Gamma2 = [-2285.9665, 604.8057, 73.9201, 6.0042, 30.2758, -20.0245]  |Z2(t*)| = 78.7823, at its attractor(s) [0.0003, 0.0003], min y/y* = [0.0, 0.0]
+  eps=0.3: M = 137.886535 |Z| = 45.479010 ; min sum|Z_i| = 147.537859  R_2body >= 0.9346  (N ok: True; gradient flows from t* reach the BPS attractors: [True, True])
+     Gamma1 = [-3639.3304, 2.6908, -646.1023, -0.0054, 0.4377, 0.032]  |Z1(t*)| = 54.6286, at its attractor 2.7954, min y/y* = 0.300
+     Gamma2 = [-1360.6696, 597.3092, 246.1023, 6.0054, 29.5623, -20.032]  |Z2(t*)| = 92.9092, at its attractor(s) [76.1945, 76.1945], min y/y* = [0.3, 0.3]
+  eps=1.0: M = 137.886535 |Z| = 45.479010 ; min sum|Z_i| = 222.534198  R_2body >= 0.6196  (N ok: True; gradient flows from t* reach the BPS attractors: [True, True])
+     Gamma1 = [-6069.2813, 268.0434, -923.8491, 0.6973, 23.4757, -0.8054]  |Z1(t*)| = 100.3117, at its attractor 29.8930, min y/y* = 1.030
+     Gamma2 = [1069.2813, 331.9566, 523.8491, 5.3027, 6.5243, -19.1946]  |Z2(t*)| = 122.2225, at its attractor(s) [109.4247, 109.4247], min y/y* = [1.0, 1.0]
+------------------------------------------------------------------------------------------
+deg18 18-U (0, -252, -288, -4, 48, -42)
+self-test: 4000 random BPS charges Im(omega Pi(t1)); closed-form solver recovers t1 in 4000 cases, max |t - t1| = 2.29e-08
+==========================================================================================
+B-U charges [-5000.0, 600.0, -400.0, 6.0, 30.0, -20.0]  t* = [(5.007981592589827+4.911027702341324j), (-5.608326525983216+3.4253261782424778j)]  V* = 19012.696629753 grad residual 3.2e-31
+  c = [0.2367652143, 0.5325677192, 1.0, 1.761248062]
+  M = sqrt(V*) = 137.886535   |Z| = 45.479010   M/|Z| = 3.0319 (triangle-inequality upper bound on any R)
+  elementary branes: {'D0': 121.8861, 'D2_C1': 102.591, 'D2_C2': 64.0791, 'D6': 84.5225, 'D4_J1': 100.6463, 'D4_J2': 68.222}  sum = 541.947096   R_elem = 0.2544
+  regular BPS attractor of the full charge inside the cone: False
+==========================================================================================
+18-U charges [0.0, -252.0, -288.0, -4.0, 48.0, -42.0]  t* = [(-1.7798663034458362+3.5943518796659193j), (6.652279277317729+4.129434943729747j)]  V* = 30590.152479357 grad residual 2.1e-31
+  c = [0.1870464548, 1.0, 1.370175592, 3.076195688]
+  M = sqrt(V*) = 174.900407   |Z| = 145.798237   M/|Z| = 1.1996 (triangle-inequality upper bound on any R)
+  elementary branes: {'D0': 0.0, 'D2_C1': 26.6114, 'D2_C2': 59.37, 'D6': 22.2798, 'D4_L': 111.1632, 'D4_E': 38.7377}  sum = 258.162104   R_elem = 0.6775
+  regular BPS attractor of the full charge inside the cone: False
+------------------------------------------------------------------------------------------
+deg18 18-U (0, -252, -288, -4, 48, -42)
+  eps=0.0: M = 174.900407 |Z| = 145.798237 ; min sum|Z_i| = 145.798237  R_2body >= 1.1996  (N ok: True; gradient flows from t* reach the BPS attractors: [True, False])
+     Gamma1 = [-96.6588, -16.5319, -38.2741, -0.9113, 0.2589, 21.2969]  |Z1(t*)| = 35.5843, at its attractor 12.8593, min y/y* = 0.118
+     Gamma2 = [96.6588, -235.4681, -249.7259, -3.0887, 47.7411, -63.2969]  |Z2(t*)| = 110.2140, at its attractor(s) [80.7294, 80.7294], min y/y* = [0.484, 0.484]
+  eps=0.3: M = 174.900407 |Z| = 145.798237 ; min sum|Z_i| = 145.798237  R_2body >= 1.1996  (N ok: True; gradient flows from t* reach the BPS attractors: [False, True])
+     Gamma1 = [1534.6466, 59.1439, -266.2582, -4.2697, 44.4564, -86.5354]  |Z1(t*)| = 52.2607, at its attractor 41.2392, min y/y* = 0.598
+     Gamma2 = [-1534.6466, -311.1439, -21.7418, 0.2697, 3.5436, 44.5354]  |Z2(t*)| = 93.5375, at its attractor(s) [71.6428, 71.6428], min y/y* = [0.609, 0.609]
+  eps=1.0: M = 174.900407 |Z| = 145.798237 ; min sum|Z_i| = 145.798237  R_2body >= 1.1996  (N ok: True; gradient flows from t* reach the BPS attractors: [False, True])
+     Gamma1 = [1111.6277, 37.1494, -229.2775, -1.5988, 26.0339, -48.8518]  |Z1(t*)| = 39.3714, at its attractor 35.1286, min y/y* = 1.000
+     Gamma2 = [-1111.6277, -289.1494, -58.7225, -2.4012, 21.9661, 6.8518]  |Z2(t*)| = 106.4268, at its attractor(s) [106.0591, 106.0591], min y/y* = [1.014, 1.014]

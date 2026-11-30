@@ -1,0 +1,120 @@
+{
+  "charges": [
+    1440,
+    0,
+    0,
+    0,
+    8,
+    -6
+  ],
+  "metric": "g plus g; g = -Hess log(D)/4",
+  "source": 0.07,
+  "point": [
+    "0.0",
+    "0.0",
+    "10.3565882722253140816375078478",
+    "8.08617977379819142056261564972"
+  ],
+  "boundary": [
+    1.2878460311878657,
+    -0.25845893984642154,
+    10.356588272225315,
+    8.086179773798191
+  ],
+  "slow_eigenvector": [
+    "18.3978004455409378204729163",
+    "-3.69227056923459307175980297",
+    "0.0",
+    "0.0"
+  ],
+  "D": 2316.7409053751294,
+  "Q": 42.30958412379258,
+  "exponents": [
+    "0.142463593878686441415843909297",
+    "0.919007509211197032384890377841",
+    "1.0",
+    "1.4170553114966750241366425084"
+  ],
+  "norm_gradV_over_Vstar": 8.190557645442213e-72,
+  "period_potential_fractional_residual_attractor": 0.0,
+  "period_potential_fractional_residual_boundary": 2.039157646249539e-56,
+  "grids": {
+    "direct": {
+      "order": 14,
+      "width": 1.27,
+      "depth": 105,
+      "collocation_nodes": 1245,
+      "logu_amplitude_windows": [
+        [
+          -76.0,
+          -57.0
+        ],
+        [
+          -67.0,
+          -48.0
+        ],
+        [
+          -80.0,
+          -63.0
+        ]
+      ],
+      "amplitude_estimates": [
+        0.07017822219449209,
+        0.07017822219446637,
+        0.07017822219450104
+      ],
+      "amplitude": 0.07017822219449209,
+      "normalized_extremal_constraint": 7.131264660586944e-17,
+      "extremal_equation_residual": 3.3745142097307834e-14,
+      "s": 0.001114637839301175,
+      "N_c": 1.0736330535686773,
+      "J_c": 0.015267723365558018,
+      "H": 14.823637137888914,
+      "theta_entropy_upper_a1_eq_2": 2.8155263778587654e-05,
+      "theta_tide_lower_unit_probe": 4.9992019389827524e-05,
+      "theta_tide_lower_charge_x1e4": 1.082369848527281e-09,
+      "anomalous_over_linear_at_theta_1e_7": 56.44343972483669,
+      "R_ll_charge_x1e4_theta_1e_7": 0.00042541341358093895,
+      "runtime_s": 0.9711230999964755
+    },
+    "difference": {
+      "order": 18,
+      "width": 0.79,
+      "depth": 121,
+      "collocation_nodes": 2945,
+      "logu_amplitude_windows": [
+        [
+          -76.0,
+          -57.0
+        ],
+        [
+          -67.0,
+          -48.0
+        ],
+        [
+          -80.0,
+          -63.0
+        ]
+      ],
+      "amplitude_estimates": [
+        0.07017822219470805,
+        0.07017822219465378,
+        0.07017822219473158
+      ],
+      "amplitude": 0.07017822219470805,
+      "normalized_extremal_constraint": 1.2743441284851498e-16,
+      "extremal_equation_residual": 4.709756890042271e-13,
+      "s": 0.0011146378393080353,
+      "N_c": 1.0736330535686773,
+      "J_c": 0.015267723365558018,
+      "H": 14.823637137888914,
+      "theta_entropy_upper_a1_eq_2": 2.8155263778829993e-05,
+      "theta_tide_lower_unit_probe": 4.999201939000693e-05,
+      "theta_tide_lower_charge_x1e4": 1.0823698485311653e-09,
+      "anomalous_over_linear_at_theta_1e_7": 56.44343972518409,
+      "R_ll_charge_x1e4_theta_1e_7": 0.00042541341358355724,
+      "runtime_s": 2.3256970000220463
+    }
+  },
+  "runtime_s": 4.526431799982674
+}

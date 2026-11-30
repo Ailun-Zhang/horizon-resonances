@@ -1,0 +1,22 @@
+{
+  "working_digits": [
+    55,
+    85
+  ],
+  "max_absolute_55_vs_85_digits": {
+    "h": "2.759438023e-56",
+    "f2_over_h": "2.029381339e-38",
+    "barrier_over_h2": "5.0492265e-44"
+  },
+  "max_axial_grad_inf_at_85_digits": "1.6086117e-85",
+  "max_saddle_grad_inf_at_85_digits": "3.2686991e-83",
+  "max_saddle_grad_L2_at_85_digits": "3.2848106e-83",
+  "linear_extrapolation_in_h": {
+    "f2_over_h": "10.499999996590822486",
+    "barrier_over_h2": "5.2499999994676318652"
+  },
+  "extrapolation_t": [
+    "0.99999",
+    "0.999999"
+  ]
+}

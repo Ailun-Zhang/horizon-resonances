@@ -1,0 +1,62 @@
+[
+  {
+    "file": "BEYOND.md",
+    "sha256": "8b5f8ab77831953f72dfbeb7eb553762cda7acedd8bb9ef697e8d80f40fbb69f",
+    "bytes": 11335
+  },
+  {
+    "file": "beyond_alpha_and_jet.json",
+    "sha256": "5f001ecb4d68cc1f869a1b98d3a45ba9de84867a5da6a843eaae1a1f2802bf2f",
+    "bytes": 1484
+  },
+  {
+    "file": "beyond_alpha_and_jet.log",
+    "sha256": "634b38e4044e14bae3d9b1b5a6c9650441b48678a3d61f89553920f022a4e7d2",
+    "bytes": 3086
+  },
+  {
+    "file": "beyond_alpha_and_jet.py",
+    "sha256": "2cd252f651d0fbbd7b10da0786e12cf3f4d779965846d2072148e3e0115ed39a",
+    "bytes": 5287
+  },
+  {
+    "file": "beyond_alpha_tuned.json",
+    "sha256": "f4bc718ed123c01b56542f08ffcd18d4c7abb7e3815bf085e28e92b4a4e3665a",
+    "bytes": 1657
+  },
+  {
+    "file": "beyond_alpha_tuned.log",
+    "sha256": "ba83f0224b0ceeb71db235ca65146f92cb66f2141baaa108130729622b2c0503",
+    "bytes": 10760
+  },
+  {
+    "file": "beyond_alpha_tuned.py",
+    "sha256": "c94d3c03e22ec275ffc258f86a68d3e9bfcb756506375c81620b1dcbdd6a8eea",
+    "bytes": 3950
+  },
+  {
+    "file": "beyond_counterexample.json",
+    "sha256": "1404771c307cbbdc94551db621b445e1ca7171c9f070d8b5aaf8250ccc5874d7",
+    "bytes": 3722
+  },
+  {
+    "file": "beyond_counterexample.log",
+    "sha256": "94dd778c524b7296e8a81a565a37c30d765a3d97554307a31259bee7e2646e6a",
+    "bytes": 7446
+  },
+  {
+    "file": "beyond_counterexample.py",
+    "sha256": "60f585f463ce687c3c2e68535b5a2491d140f68bcfb28e47c4729b20f0c4ad74",
+    "bytes": 7519
+  },
+  {
+    "file": "beyond_exact.wl",
+    "sha256": "ecf44fd202f8aefeb87d23f07fbcb0dd46492250ab61ac84302bf19ebf3b24cb",
+    "bytes": 4752
+  },
+  {
+    "file": "beyond_wolfram.log",
+    "sha256": "aea13825b1f279e430cc5dfbf516a90e5caab5e07f49484d2c9bf38abd47eb73",
+    "bytes": 1525
+  }
+]

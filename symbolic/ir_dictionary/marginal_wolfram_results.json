@@ -1,0 +1,8 @@
+{
+	"backend":"Wolfram Language 15.0 (local kernel), TestReport[.wlt]",
+	"tests_succeeded":12,
+	"tests_failed":0,
+	"tests_failed_detail":"<|\"TestsFailedWrongResults\" -> <||>, \"TestsFailedWithMessages\" -> <||>, \"TestsFailedWithErrors\" -> <||>|>",
+	"assumptions":"Real canonical fields; Q>0,kappa>0; controlled center branch, positive-radius solution; ell>0",
+	"note":"A dedicated TestReport wrapper returned WriteString::strml; the identical .wlt suite ran successfully with a direct TestReport evaluation."
+}

@@ -1,0 +1,25 @@
+(* Dimension-independent quartic algebra.  a2=|a|^2, c3=C(a), g2=|grad C(a)|^2. *)
+Begin["ZeroInvariant`"];
+ClearAll["ZeroInvariant`*"];
+cc=(1-v^2)/(1+v^2); ss=2v/(1+v^2);
+q0=1+3v^2; q1=3v(1-v^2); p0=v(v^2+3); p1=1-v^2; qsq=2(1+v^2)^3;
+dd=1-ss^2 a2 tau^2-ss^3 c3 tau^3;
+ee0=q0-p1 cc^2 a2 tau^2-p0 cc^3 c3 tau^3;
+mm=3p1-(p1 ss^2+2p0 cc ss)a2 tau^2-3p0 cc ss^2 c3 tau^3;
+mam=6p1^2-(4p0 p1 cc ss+2p0^2 cc^2)a2 tau^2-6p0^2 cc^2 ss c3 tau^3;
+ey=q1+(p0 cc^2+2p1 cc ss)a2 tau^2+3p0 cc^2 ss c3 tau^3;
+alpha=p1 cc+q1 ss/6;
+gamma=p0 cc^2-2p1 cc ss-q1 ss^2/3;
+eeAee=q1^2/6+(q1 p0 cc^2/3-2alpha^2)a2 tau^2-6alpha(p0 cc^2-ss alpha)c3 tau^3+gamma^2(a2^2/6-g2/2)tau^4;
+numer=2ee0^2+2mm^2-2dd mam+ey^2+2dd^2 p0^2; denom=4dd;
+cs=Table[0,{5}];
+Do[cs[[j+1]]=Factor[(Coefficient[numer,tau,j]-Sum[Coefficient[denom,tau,l]cs[[j-l+1]],{l,1,j}])/Coefficient[denom,tau,0]],{j,0,4}];
+raw=Factor[cs[[5]]-Coefficient[eeAee,tau,4]/2];
+predraw=qsq((ss^2/2+cc^2/6+cc^3/12)a2^2+cc^2(1-cc)g2/16);
+exchange=qsq((ss^2/2+cc^2/6)a2^2+cc^2 g2/16);
+reduced=Factor[raw-exchange];
+pred=qsq cc^3(a2^2/12-g2/16);
+result=<|"rawQuartic"->raw,"rawResidual"->Factor[raw-predraw],"reducedQuartic"->reduced,"reducedResidual"->Factor[reduced-pred],"lowerCoefficients"->Table[Factor[cs[[j+1]]-Coefficient[eeAee,tau,j]/2],{j,0,3}]|>;
+Export[FileNameJoin[{DirectoryName[$InputFileName],"zero_invariant_results.json"}],Map[ToString[#,InputForm]&,result],"RawJSON"];
+Print[result];
+End[];

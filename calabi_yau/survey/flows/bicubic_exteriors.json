@@ -1,0 +1,161 @@
+{
+  "model": "bicubic",
+  "charge_index": 0,
+  "charges": [
+    -5.0,
+    6.0,
+    -4.0,
+    6.0,
+    3.0,
+    -2.0
+  ],
+  "attractor": [
+    0.5007981592589826,
+    -0.5608326525983216,
+    0.49110277023413235,
+    0.34253261782424776
+  ],
+  "c": [
+    0.23676521429544045,
+    0.5325677191524438,
+    1.0,
+    1.761248061965028
+  ],
+  "Vstar": 19.012696629753364,
+  "amplitudes_at_infinity_linear": [
+    0.025,
+    -0.012,
+    0.018,
+    0.009
+  ],
+  "infinity_moduli": [
+    0.5121384172175206,
+    -0.5632383757574124,
+    0.4922035261338848,
+    0.3623918469850552
+  ],
+  "results": [
+    {
+      "left": -12.0,
+      "right": 35.0,
+      "tol": 2e-08,
+      "success": true,
+      "nodes": 937,
+      "solver_max_relative_residual": 1.9941035989121316e-08,
+      "dense_absolute_equation_defect": 2.913692986883376e-08,
+      "constraint_max": 1.109973283115085e-10,
+      "infinity_moduli": [
+        0.5121384172175206,
+        -0.5632383757574124,
+        0.4922035261338848,
+        0.3623918469850552
+      ],
+      "minimum_y": 0.3425351309383859,
+      "minimum_volume": 0.21035132896542147,
+      "minimum_metric_eigenvalue": 1.2558877474077523,
+      "mass_over_Q": 1.000333293050062,
+      "slow_fit_c": 0.23684748200729838,
+      "slow_fit_stderr": 1.0419677803848494e-06,
+      "slow_fit_window": [
+        18,
+        27.0
+      ],
+      "predicted_slow_c": 0.23676521429544045,
+      "tidal_fit_power": -1.5261884588563155,
+      "tidal_fit_stderr": 3.608026479808929e-06,
+      "predicted_tidal_power": -1.5264695714091192,
+      "raw_rescaled_mode_projections_at_s20": [
+        0.0233607100461848,
+        -0.013298988306230266,
+        -4.203622331483472,
+        -32758175.505364362
+      ],
+      "projection_warning": "Only the slowest projection isolates a homogeneous amplitude. Faster projections include nonlinear forcing and must not be read as stable-mode amplitudes.",
+      "mass_endpoint_warning": "Cancellation-sensitive endpoint estimate; use fit_diagnostics.json asymptotic fit for the reported mass."
+    },
+    {
+      "left": -16.0,
+      "right": 50.0,
+      "tol": 2e-09,
+      "success": true,
+      "nodes": 1358,
+      "solver_max_relative_residual": 1.985014261541254e-09,
+      "dense_absolute_equation_defect": 2.935549470173271e-09,
+      "constraint_max": 1.2308562306972171e-11,
+      "infinity_moduli": [
+        0.5121384172175206,
+        -0.5632383757574124,
+        0.4922035261338848,
+        0.3623918469850552
+      ],
+      "minimum_y": 0.3425326899035977,
+      "minimum_volume": 0.21034966296919755,
+      "minimum_metric_eigenvalue": 1.255887447988404,
+      "mass_over_Q": 1.0003337226808071,
+      "slow_fit_c": 0.23679471102502098,
+      "slow_fit_stderr": 6.479155194573476e-07,
+      "slow_fit_window": [
+        18,
+        40
+      ],
+      "predicted_slow_c": 0.23676521429544045,
+      "tidal_fit_power": -1.5263691761666072,
+      "tidal_fit_stderr": 2.2182288639221825e-06,
+      "predicted_tidal_power": -1.5264695714091192,
+      "raw_rescaled_mode_projections_at_s20": [
+        0.0232525397813249,
+        -0.01316190332528836,
+        -4.165242013897544,
+        -32455184.376154322
+      ],
+      "projection_warning": "Only the slowest projection isolates a homogeneous amplitude. Faster projections include nonlinear forcing and must not be read as stable-mode amplitudes.",
+      "mass_endpoint_warning": "Cancellation-sensitive endpoint estimate; use fit_diagnostics.json asymptotic fit for the reported mass."
+    },
+    {
+      "left": -18.0,
+      "right": 65.0,
+      "tol": 3e-10,
+      "success": true,
+      "nodes": 2410,
+      "solver_max_relative_residual": 2.999935362032041e-10,
+      "dense_absolute_equation_defect": 4.3175857333821455e-10,
+      "constraint_max": 5.79597122240378e-13,
+      "infinity_moduli": [
+        0.5121384172175206,
+        -0.5632383757574124,
+        0.4922035261338848,
+        0.3623918469850552
+      ],
+      "minimum_y": 0.34253261989164135,
+      "minimum_volume": 0.21034961518502088,
+      "minimum_metric_eigenvalue": 1.2558874431579914,
+      "mass_over_Q": 1.000334456562996,
+      "slow_fit_c": 0.23679466097693977,
+      "slow_fit_stderr": 7.255243211851508e-07,
+      "slow_fit_window": [
+        18,
+        40
+      ],
+      "predicted_slow_c": 0.23676521429544045,
+      "tidal_fit_power": -1.5263693483723042,
+      "tidal_fit_stderr": 2.4838437928102424e-06,
+      "predicted_tidal_power": -1.5264695714091192,
+      "raw_rescaled_mode_projections_at_s20": [
+        0.023386099124030883,
+        -0.013331278352891576,
+        -4.212655361165957,
+        -32829496.54189993
+      ],
+      "projection_warning": "Only the slowest projection isolates a homogeneous amplitude. Faster projections include nonlinear forcing and must not be read as stable-mode amplitudes.",
+      "mass_endpoint_warning": "Cancellation-sensitive endpoint estimate; use fit_diagnostics.json asymptotic fit for the reported mass."
+    }
+  ],
+  "linear_map_rank": 4,
+  "linear_map_singular_values": [
+    0.8809200809637355,
+    0.8809200809637352,
+    0.6203906278243366,
+    0.6203906278243366
+  ],
+  "large_volume_dilation": 10
+}

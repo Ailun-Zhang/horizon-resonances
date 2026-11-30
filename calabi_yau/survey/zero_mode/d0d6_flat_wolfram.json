@@ -1,0 +1,9 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "Out[4]= {(q6^2 + p6^2*yy1^6 - 4*p6^2*yy1^4*yy2^2 + 2*bb*p6^2*yy1^3*yy2^3 + 4*p6^2*yy1^2*yy2^4 - 4*bb*p6^2*yy1*yy2^5 + bb^2*p6^2*yy2^6)/(2*(yy1^3 - 2*yy1*yy2^2 + bb*yy2^3)), 0, {0, 0}, {6, 2, 2, 0}}"
+    }
+  ],
+  "isError": false
+}

@@ -1,0 +1,13 @@
+{
+  "status": "passed",
+  "source_hashes_match": true,
+  "survey_minima_mapped": 73,
+  "constructed_points_checked": 112,
+  "random_minima_refined": 832,
+  "random_minima_all_0_hmin_2": true,
+  "random_refinement_max_residual": "9.602745766114687158737557012945976751497523893818339302662683151357388e-59",
+  "example_max_residual": "4.243813450197910125056800018965316938807462925446934029756993308950931841384160904886e-85",
+  "report_sha256": "440f2326e3be7317805b5aa19c8e11d00f177bbdf8915926669fc79f2c5af38b",
+  "proof_audit": "proof_audit/AUDIT.md; all exact checks passed",
+  "numerical_certification": "high-precision consistency checks, not interval certification"
+}

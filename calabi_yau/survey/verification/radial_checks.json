@@ -1,0 +1,7 @@
+{
+  "backend": "Wolfram Language 15.0 (local kernel)",
+  "date": "2026-11-03",
+  "file": "verification/radial_checks.wl",
+  "output": [0, 0],
+  "meaning": "Exact RN scalar profile solves the linearized second-order equations; radial constraint C obeys dC/ds=2C under the full evolution equations."
+}

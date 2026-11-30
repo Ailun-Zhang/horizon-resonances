@@ -1,0 +1,81 @@
+﻿SymPy 1.14.0 | real d>0, t>1, 0<k<=u<=1
+PASS G1 horizon monomial and 2n^2 factor
+PASS G1 Laplace integral ODE as a theta derivative
+PASS G1 radial coordinate transform t=cosh(x)
+PASS G1 beta integral normalization
+PASS G1 monic Q leading coefficient
+PASS G1 Wronskian -1
+PASS G1 Q solves the same homogeneous equation
+PASS G1 sign of P,Q Green inverse
+PASS G2 infinity monomial
+PASS G2 previous monomial feeds the next even power
+PASS G2 infinity ratio tends to one
+PASS G2 decaying denominator 2n(2n+2d+1)
+PASS G2 growing denominator 2n(2n-2d-1)
+PASS G2 integer d=1 finite Frobenius series vs Legendre polynomial
+PASS G2 integer d=2 finite Frobenius series vs Legendre polynomial
+PASS G2 integer d=3 finite Frobenius series vs Legendre polynomial
+PASS G2 integer d=4 finite Frobenius series vs Legendre polynomial
+PASS G2 integer d=5 finite Frobenius series vs Legendre polynomial
+PASS G2 integer d=6 finite Frobenius series vs Legendre polynomial
+PASS G2 integer d=7 finite Frobenius series vs Legendre polynomial
+PASS G2 integer d=8 finite Frobenius series vs Legendre polynomial
+PASS G2 logarithmic resonance coefficient
+PASS G2 first half-integer obstruction is 1/8
+PASS G2 reduction of order on decaying branch power
+PASS G3 primitive p=0, all m != -1
+PASS G3 primitive p=0, m=-1
+PASS G3 primitive p=1, all m != -1
+PASS G3 primitive p=1, m=-1
+PASS G3 primitive p=2, all m != -1
+PASS G3 primitive p=2, m=-1
+PASS G3 primitive p=3, all m != -1
+PASS G3 primitive p=3, m=-1
+PASS G3 primitive p=4, all m != -1
+PASS G3 primitive p=4, m=-1
+PASS G3 primitive p=5, all m != -1
+PASS G3 primitive p=5, m=-1
+PASS G3 primitive p=6, all m != -1
+PASS G3 primitive p=6, m=-1
+PASS G3 primitive coefficient cancellation for arbitrary p and 1<=j<=p
+PASS G3 Legendre Euler operator
+PASS G3 metric Euler operator
+PASS G3 forced scalar ladder on arbitrary log coefficient
+PASS G3 forced metric ladder on arbitrary log coefficient
+PASS G3 scalar connection with Euler derivatives
+PASS G3 normalized homogeneous inner exponent leading
+PASS G3 scalar subtraction endpoint exponent
+PASS G3 decaying branch outer exponent
+PASS G3 metric Dirichlet correction value
+PASS G3 metric Dirichlet correction slope
+PASS G3 metric corrected forcing
+PASS G3 exact geometric remainder
+PASS G3 relative temperature unit
+PASS G3 relative temperature unit at zero
+PASS G4 positive-Green derivative
+PASS G4 differentiated monic mode
+PASS G4 upper-interval Green numerator primitive
+PASS G4 near-horizon cancellation
+PASS G4 Green weight on upper interval
+PASS G4 power integral off equality
+PASS G4 power integral at equality
+PASS G4 log counterexample for a=-d-1, d=1
+PASS G4 exact extremal inverse off resonance
+PASS G4 exact extremal inverse at resonance
+PASS G5 focusing derivative primitive
+PASS G5 focusing primitive integrable for c>0
+PASS G5 half-degree metric bound primitive
+PASS G5 expanded horizon constraint
+PASS G5 connection weight
+PASS G5 algebraic exponent inequalities for 2c<1
+PASS G5 algebraic exponent inequalities for 2c>1
+PASS G5 half-degree g is O(u^c)
+PASS G5 half-degree metric products are O(k)
+PASS G5 smallest-mode remainder
+PASS G5 compact-coordinate z=u/g
+72 exact zero residuals
+PASS mpmath 1.4.1 Wronskian 85 decimal digits; max error 0.0 < 1e-68
+PASS mpmath 1.4.1 horizon recursion 85 decimal digits; max error 5.630141e-86 < 1e-68
+PASS mpmath 1.4.1 two-branch expansion 85 decimal digits; max error 4.825835e-86 < 1e-68
+PASS mpmath 1.4.1 leading normalization 85 decimal digits; max error 1.608612e-86 < 1e-68
+PASS positive Green compact limit at d=1, eight cases including a=d and a<0, k=1e-35; max absolute difference 6.090313e-53 < 1e-50

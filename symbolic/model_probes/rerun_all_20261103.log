@@ -1,0 +1,15 @@
+RUN base_pipeline.py
+RUN base_numerics.py
+RUN base_u3_exact.py --general
+RUN base_u3_exact.py
+RUN base_u3_phase.py
+RUN survey_run.py
+RUN survey_construct.py
+RUN survey_other.py
+RUN survey_precision.py
+RUN survey_refine.py
+RUN corr_alpha.py
+RUN corr_generic.py
+RUN emcs_scan.py
+Python evidence complete; rerun exact .wl files in Wolfram Language. Run validate_results.py afterwards.
+rerun exit=0

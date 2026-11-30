@@ -1,0 +1,11 @@
+(a) Legendre asymptotics
+  c=0.2367652143: |P/P_asym-1| at t=7: 2.3e-41   phi_h/(xi k^c) at k=1e-6: 1.09989955662   N_c=1.09989955701
+  c=0.3: |P/P_asym-1| at t=7: 1.15e-41   phi_h/(xi k^c) at k=1e-6: 1.10980719359   N_c=1.10980719368
+  c=0.8: |P/P_asym-1| at t=7: 4.59e-41   phi_h/(xi k^c) at k=1e-6: 1.05647525389   N_c=1.05647525389
+  N_1 = 1.0  N_2 = 0.66666667 (= 1, 2/3: h_1(k)=k, h_2(k)=2k^2/(3-k^2))
+(b) cubic order: coefficient of k^(2c+1) in I(k) = int_k^1 h_c^3 du
+  c=0.3: [k^0] = 0.52631578947368 (exact 1/(3c+1) = 0.52631578947368)
+           [k^(2c+1)] fit = 2.84007989031   prediction 3(2c+1)R/(c(3c+1)) = 2.84007989026   rel.diff = 1.76e-11
+  c=0.7: [k^0] = 0.32258064516129 (exact 1/(3c+1) = 0.32258064516129)
+           [k^(2c+1)] fit = -0.70614838787   prediction 3(2c+1)R/(c(3c+1)) = -0.706148384664   rel.diff = 4.54e-9
+ALL OK

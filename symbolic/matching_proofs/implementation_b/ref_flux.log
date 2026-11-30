@@ -1,0 +1,4 @@
+total flux = -4*BdP/9 - 4*PdB/9 - 3*PdP*c0/2 - 8*PdP*ell/9 - 32*PdP/135
+PASS u-independent (log u cancels between the slow -8/27 and the fast 4/45)
+PASS exact in B:  coefficient of <B,dP> equals that of <P,dB>: -4/9
+PASS log k term = same coefficient times d|P|^2  ->  -(4/9) d[<P,B> + |P|^2 log k]

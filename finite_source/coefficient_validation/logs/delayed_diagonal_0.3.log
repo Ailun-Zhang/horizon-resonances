@@ -1,0 +1,123 @@
+delayed_diagonal_0.3 0 n 196 s 29.8
+delayed_diagonal_0.3 1 n 196 s 29.9
+delayed_diagonal_0.3 2 n 192 s 27.2
+delayed_diagonal_0.3 3 n 192 s 26.7
+delayed_diagonal_0.3 4 n 192 s 27.5
+delayed_diagonal_0.3 5 n 188 s 25.4
+delayed_diagonal_0.3 6 n 188 s 26.6
+delayed_diagonal_0.3 7 n 188 s 24.0
+delayed_diagonal_0.3 8 n 184 s 24.1
+delayed_diagonal_0.3 9 n 184 s 23.6
+delayed_diagonal_0.3 10 n 180 s 22.5
+delayed_diagonal_0.3 11 n 180 s 23.2
+delayed_diagonal_0.3 12 n 180 s 23.1
+delayed_diagonal_0.3 13 n 176 s 21.9
+delayed_diagonal_0.3 14 n 176 s 21.1
+delayed_diagonal_0.3 15 n 176 s 20.1
+delayed_diagonal_0.3 16 n 172 s 18.1
+delayed_diagonal_0.3 17 n 172 s 15.4
+delayed_diagonal_0.3 18 n 172 s 12.8
+delayed_diagonal_0.3 19 n 168 s 12.0
+delayed_diagonal_0.3 20 n 168 s 11.9
+delayed_diagonal_0.3 21 n 164 s 11.5
+delayed_diagonal_0.3 22 n 164 s 11.8
+delayed_diagonal_0.3 23 n 164 s 11.9
+delayed_diagonal_0.3 24 n 160 s 10.6
+delayed_diagonal_0.3 25 n 160 s 10.6
+delayed_diagonal_0.3 26 n 160 s 11.1
+delayed_diagonal_0.3 27 n 156 s 10.0
+delayed_diagonal_0.3 28 n 156 s 10.2
+delayed_diagonal_0.3 29 n 156 s 10.3
+delayed_diagonal_0.3 30 n 152 s 10.0
+delayed_diagonal_0.3 31 n 152 s 9.3
+delayed_diagonal_0.3 32 n 148 s 9.5
+delayed_diagonal_0.3 33 n 148 s 8.8
+delayed_diagonal_0.3 34 n 148 s 8.9
+delayed_diagonal_0.3 35 n 144 s 8.4
+delayed_diagonal_0.3 36 n 144 s 8.2
+delayed_diagonal_0.3 37 n 144 s 9.0
+delayed_diagonal_0.3 38 n 144 s 8.3
+delayed_diagonal_0.3 39 n 144 s 8.3
+delayed_diagonal_0.3 40 n 128 s 6.3
+delayed_diagonal_0.3 41 n 128 s 6.1
+delayed_diagonal_0.3 42 n 128 s 6.3
+delayed_diagonal_0.3 43 n 128 s 6.2
+delayed_diagonal_0.3 44 n 128 s 6.2
+delayed_diagonal_0.3 45 n 128 s 6.1
+delayed_diagonal_0.3 46 n 128 s 6.5
+delayed_diagonal_0.3 47 n 128 s 6.2
+{
+  "key": "delayed_diagonal_0.3",
+  "refinement": {
+    "dn": 32,
+    "dps": 110,
+    "newton_tol": "1e-75"
+  },
+  "points": 48,
+  "fitted_points": 42,
+  "max_dF_fitted": "2.498463528958356901263178e-52",
+  "max_dS_fitted": "3.742919725201360560069154e-52",
+  "max_dtheta_fitted": "0",
+  "C_F_production": "-0.000127961777731272254477228631994951577137574367294091471782550",
+  "C_F_high": "-0.000127961777731272254475317154047134091636058569604806538414639",
+  "abs_change_C_F": "1.911477947817485501515798e-24",
+  "rel_change_C_F": "1.493788209032003977438512e-20",
+  "L1_gain_F": "2.519761100714425753819183e+31",
+  "propagated_bound_C_F": "6.295531211822957929785307e-21",
+  "C_S_production": "-0.000127961777725876913961874022173862261841876258515084783625377",
+  "C_S_high": "-0.000127961777725876913961874014586701906031422516366325997345817",
+  "abs_change_C_S": "7.587160355810453742148759e-30",
+  "rel_change_C_S": "5.929239567196282801213370e-26",
+  "L1_gain_S": "2.301358028521868605982630e+26",
+  "propagated_bound_C_S": "8.613798359705017340733447e-26",
+  "C_predicted": "-0.000127961776326648599425228691193120382011026282801409766796969506851140536120227673014502539514125050539007692",
+  "rel_discrepancy_high_vs_pred": "1.097690025390472361750902e-8",
+  "abs_C_F_high": "0.0001279617777312722544753172",
+  "retried_indices": [],
+  "max_constraint_hi": "6.742034797818965984092501e-66",
+  "max_firstlaw_hi": "8.688011932410370259833394e-63",
+  "fits": {
+    "production_F": {
+      "C": "-0.000127961777731272254477228631994951577137574367294091471782550",
+      "L1_gain": "2.519761100714425753819183e+31",
+      "points": 42,
+      "columns": 37
+    },
+    "production_S": {
+      "C": "-0.000127961777725876913961874022173862261841876258515084783625377",
+      "L1_gain": "2.301358028521868605982630e+26",
+      "points": 42,
+      "columns": 36
+    },
+    "high_F": {
+      "C": "-0.000127961777731272254475317154047134091636058569604806538414639",
+      "L1_gain": "2.519761100714425753819183e+31",
+      "points": 42,
+      "columns": 37
+    },
+    "high_S": {
+      "C": "-0.000127961777725876913961874014586701906031422516366325997345817",
+      "L1_gain": "2.301358028521868605982630e+26",
+      "points": 42,
+      "columns": 36
+    },
+    "high_fixed_theta_F": {
+      "C": "-0.000127961777731272254475317154047134091636058569604806538414639",
+      "L1_gain": "2.519761100714425753819183e+31",
+      "points": 42,
+      "columns": 37
+    },
+    "high_fixed_theta_S": {
+      "C": "-0.000127961777725876913961874014586701906031422516366325997345817",
+      "L1_gain": "2.301358028521868605982630e+26",
+      "points": 42,
+      "columns": 36
+    }
+  },
+  "fixed_theta_change_C_F": "1.911477947817485501515798e-24",
+  "temperature_grid_effect_C_F": "0",
+  "fixed_theta_bound_holds_F": true,
+  "fixed_theta_change_C_S": "7.587160355810453742148759e-30",
+  "temperature_grid_effect_C_S": "0",
+  "fixed_theta_bound_holds_S": true
+}

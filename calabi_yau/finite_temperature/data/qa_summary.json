@@ -1,0 +1,64 @@
+{
+  "primary_sources": 18,
+  "primary_points": 856,
+  "cold_probes": 18,
+  "theta_min": 9.999999999997485e-25,
+  "theta_max": 0.00099800249222906,
+  "max_abs_theta_over_k_minus_one": 0.0020338349775808062,
+  "max_constraint": 6.2103100439969694e-15,
+  "max_focusing": 4.4790278257156313e-13,
+  "max_field_defect": 8.476330748408145e-12,
+  "min_metric_eigenvalue": 0.0016728052519750717,
+  "fit": {
+    "S": {
+      "max_central_prediction_rel": 2.2374304076144824e-08,
+      "max_envelope_prediction_rel": 4.82460816852992e-07,
+      "max_central_free_power_error": 9.995000993523462e-09
+    },
+    "F": {
+      "max_central_prediction_rel": 1.445578512448975e-08,
+      "max_envelope_prediction_rel": 2.328486488067938e-07,
+      "max_central_free_power_error": 5.739109021352107e-09
+    }
+  },
+  "first_law": {
+    "9": {
+      "max_abs_F_rel": 2.3066247489822445e-07,
+      "max_abs_M_rel": 2.3299468576709614e-08
+    },
+    "11": {
+      "max_abs_F_rel": 2.58000936170788e-08,
+      "max_abs_M_rel": 9.353384733401526e-10
+    },
+    "13": {
+      "max_abs_F_rel": 3.2751967804500737e-09,
+      "max_abs_M_rel": 4.935427622143607e-10
+    },
+    "15": {
+      "max_abs_F_rel": 4.368614359151479e-10,
+      "max_abs_M_rel": 1.229503165944834e-10
+    }
+  },
+  "resolution": {
+    "max_amplitude_rel": 6.723599454971918e-11,
+    "s_rel": 1.4254775138056175e-10,
+    "f_rel": 1.5068413183882967e-10,
+    "h_rel": 6.695266563383484e-11
+  },
+  "mp_comparisons": {
+    "48": {
+      "s_norm_rel": 2.4256929798127658e-11,
+      "f_sub_rel": 2.627209561012478e-11,
+      "delta_mass_rel": 3.419653449299176e-11
+    },
+    "64": {
+      "s_norm_rel": 2.4346857863122295e-11,
+      "f_sub_rel": 2.4473090221022176e-11,
+      "delta_mass_rel": 2.463218518045096e-11
+    }
+  },
+  "RN": {
+    "max_s_rel": 4.440892098500626e-16,
+    "max_f_rel": 4.440892098500626e-16
+  }
+}

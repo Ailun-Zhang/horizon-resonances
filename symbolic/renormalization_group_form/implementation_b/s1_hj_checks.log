@@ -1,0 +1,23 @@
+(a) RN
+  HJ  (K-bK_b)^2 - 1 - b^2: residual = 0
+  M = K - b K_b = M0: residual = 0
+(b) quadratic order, integer exponents
+  Riccati c=1: residual = 0
+  g_2(k) c=1 vs closed form: residual = 0
+  first law (1/2) dkappa/db + g_2(k), c=1: residual = 0
+  Riccati c=2: residual = 0
+  g_2(k) c=2 vs closed form: residual = 0
+  first law (1/2) dkappa/db + g_2(k), c=2: residual = 0
+(b') quadratic order, generic exponent (numeric, 30 digits)
+  Riccati c=0.3: residual = 0.0
+  Riccati c=0.5: residual = 9.8608e-32
+  Riccati c=0.8: residual = 1.9722e-31
+  Riccati c=1.7: residual = 7.8886e-31
+(c) cubic order
+  HJ at cubic order, modes (1, 1, 1): residual = 0
+  HJ at cubic order, modes (1, 1, 2): residual = 0
+  HJ at cubic order, modes (1, 2, 2): residual = 0
+  HJ at cubic order, modes (2, 2, 2): residual = 0
+(d) first-order equality  delta F|_T = delta K|_b  (generic K, symbolic)
+  dF/d(eps)|_theta - delta at eps=0: residual = 0
+ALL OK

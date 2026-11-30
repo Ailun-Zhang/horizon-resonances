@@ -1,0 +1,20 @@
+run B: s0=45.0 s_end=-12.0 H=-0.25 GBS levels=10 amps=['-0.12', '0.08', '0.1', '-0.06'] B=0.5 Lam=2.6
+stable manifold: 84 monomials (weight <= 2.6), built in 16s
+initial data at s0: |dphi|_inf = 1.2123e-5, w = 1.8027643e-12, w_s = -8.536502e-13
+  constraint residual of series data C = -9.12e-55  (|phi_s|^2 = 4.4943e-13); truncation proxy (top band) = 1.62e-49
+  intended fast-mode amplitude at s0: a4 e^(-c4 s0) = -2.28e-36
+s =    44.75  |dphi|_inf = 1.286e-5  w = 2.02932e-12  GBS err = 5.81e-28
+  s= 40.0: |Y_int - Y_series|/|Y| : dphi 1.88e-32, w 1.77e-29; series tail 2.23e-44; C/|phi_s|^2 = 4.27e-28; t=25s
+  s= 35.0: |Y_int - Y_series|/|Y| : dphi 1.09e-28, w 1.75e-29; series tail 3.08e-39; C/|phi_s|^2 = 4.27e-28; t=35s
+s =    34.75  |dphi|_inf = 0.0001373  w = 2.31061e-10  GBS err = 5.81e-28
+  s= 30.0: |Y_int - Y_series|/|Y| : dphi 2.24e-25, w 4.49e-31; series tail 4.25e-34; C/|phi_s|^2 = 4.27e-28; t=45s
+  s= 25.0: |Y_int - Y_series|/|Y| : dphi 4.59e-22, w 6.56e-25; series tail 5.87e-29; C/|phi_s|^2 = 4.26e-28; t=54s
+s =    24.75  |dphi|_inf = 0.001464  w = 2.62362e-8  GBS err = 5.81e-28
+  s= 20.0: |Y_int - Y_series|/|Y| : dphi 9.39e-19, w 3.01e-20; series tail 9.57e-24; C/|phi_s|^2 = 4.25e-28; t=64s
+  s= 15.0: |Y_int - Y_series|/|Y| : dphi 1.88e-15, w 9.3e-16; series tail 3.11e-18; C/|phi_s|^2 = 4.23e-28; t=73s
+s =    14.75  |dphi|_inf = 0.01556  w = 3.09862e-6  GBS err = 2.25e-27
+  s= 10.0: |Y_int - Y_series|/|Y| : dphi 9.56e-12, w 6.39e-11; series tail 1.01e-12; C/|phi_s|^2 = 4.13e-28; t=83s
+s =     4.75  |dphi|_inf = 0.1681  w = 0.00492695  GBS err = 2.54e-26
+s =    -5.25  |dphi|_inf = 3.822  w = 4.56662  GBS err = 2.74e-31
+end s = -12.0: phi = ['7.74141905306', '-6.71640252799', '8.7853224255', '2.38635818706'], w + s = -0.695615047102, |phi_s| = 1.04e-5
+done B: 228 steps, 25308 rhs evals, max GBS rel. error estimate = 8.08e-26, wall 126s

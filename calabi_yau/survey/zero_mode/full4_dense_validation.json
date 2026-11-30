@@ -1,0 +1,11 @@
+{
+  "domain": [
+    -14,
+    400
+  ],
+  "grid_points": 20002,
+  "max_abs_state_difference": 7.545694777832349e-11,
+  "max_at_s": 13.308799999999998,
+  "state_index": 4,
+  "note": "Dense common-radius comparison of independently converged BVP splines; not an interval-arithmetic certificate."
+}

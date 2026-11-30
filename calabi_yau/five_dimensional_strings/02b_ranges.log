@@ -1,0 +1,87 @@
+================================================================================
+bicubic : unaligned critical points of V_5 inside the Kaehler cone, psi grid step 0.05 deg (outside cone), 0.5 (inside)
+   D4 class outside the Kaehler cone (p1>0>p2), all unaligned critical points
+      n                  1799
+      psi                [-89.95, -0.050000000005113066]
+      tau                [-0.9999977133830521, 0.999997713382921]
+      r5                 [0.8164965809277261, 0.9994188161397258]
+      R                  [0.8557550765359255, 0.9995640487628387]
+      R_kahler_basis     [np.float64(0.8557550765359255), np.float64(0.9995640487628387)]
+      ceff6              [0.0013078554551089856, 0.5773502691896255]
+      n_stable_plus      899
+      n_stable_minus     899
+      n_stable_both      0
+      n_stable_none      1
+      cmin               [np.float64(0.0006882604683757787), np.float64(0.9999969511783711)]
+      of which local minima of V_5 on D=1 (tau^2 < 7/3)
+      n                  1799
+      psi                [-89.95, -0.050000000005113066]
+      tau                [-0.9999977133830521, 0.999997713382921]
+      r5                 [0.8164965809277261, 0.9994188161397258]
+      R                  [0.8557550765359255, 0.9995640487628387]
+      R_kahler_basis     [np.float64(0.8557550765359255), np.float64(0.9995640487628387)]
+      ceff6              [0.0013078554551089856, 0.5773502691896255]
+      n_stable_plus      899
+      n_stable_minus     899
+      n_stable_both      0
+      n_stable_none      1
+      cmin               [np.float64(0.0006882604683757787), np.float64(0.9999969511783711)]
+      of which local maxima of V_5 on D=1 (tau^2 > 7/3) : none
+   D4 class inside the Kaehler cone: unaligned critical points (besides the BPS one) : none
+================================================================================
+deg18 : unaligned critical points of V_5 inside the Kaehler cone, psi grid step 0.05 deg (outside cone), 0.5 (inside)
+   D4 class outside the Kaehler cone (p1>0>p2), all unaligned critical points
+      n                  278
+      psi                [-89.95, -83.0500000000004]
+      tau                [-2.643147739811098, -1.0000068719611954]
+      r5                 [1.0017491494109325, 1.3856328667529412]
+      R                  [1.0013112886482578, 1.2637928516609678]
+      R_kahler_basis     [np.float64(0.7485438433107144), np.float64(1.093594984964914)]
+      ceff6              [0.00043518861386773576, 0.07174218172855741]
+      n_stable_plus      139
+      n_stable_minus     139
+      n_stable_both      139
+      n_stable_none      139
+      cmin               [np.float64(2.290662477033578e-06), np.float64(0.9999931279994512)]
+      of which local minima of V_5 on D=1 (tau^2 < 7/3)
+      n                  139
+      psi                [-89.95, -83.0500000000004]
+      tau                [-1.4669227002027292, -1.0000068719611954]
+      r5                 [1.0017491494109325, 1.3813717493067015]
+      R                  [1.0013112886482578, 1.2611317444362367]
+      R_kahler_basis     [np.float64(0.7590753098298726), np.float64(0.9986898566614825)]
+      ceff6              [0.00043518861386773576, 0.03417357256687301]
+      n_stable_plus      139
+      n_stable_minus     139
+      n_stable_both      139
+      n_stable_none      0
+      cmin               [np.float64(2.290662477033578e-06), np.float64(0.9999931279994512)]
+      of which local maxima of V_5 on D=1 (tau^2 > 7/3)
+      n                  139
+      psi                [-89.95, -83.0500000000004]
+      tau                [-2.643147739811098, -1.5914239800632435]
+      r5                 [1.1347372822059705, 1.3856328667529412]
+      R                  [1.097759983048368, 1.2637928516609678]
+      R_kahler_basis     [np.float64(0.7485438433107144), np.float64(1.093594984964914)]
+      ceff6              [0.034156094115639635, 0.07174218172855741]
+      n_stable_plus      0
+      n_stable_minus     0
+      n_stable_both      0
+      n_stable_none      139
+      cmin               None
+      effective but not nef (-71.565 < psi < 0) : none
+   D4 class inside the Kaehler cone: unaligned critical points (besides the BPS one)
+      n                  180
+      psi                [0.05, 89.55]
+      tau                [2.6681039515336087, 2.999999999990555]
+      r5                 [1.0000000000031484, 1.1243939720847906]
+      R                  [1.0000000000023612, 1.0904816365216772]
+      R_kahler_basis     [np.float64(1.0000000000023612), np.float64(1.0904816365216772)]
+      ceff6              [0.07610819678800937, 1.75731118065216]
+      n_stable_plus      0
+      n_stable_minus     0
+      n_stable_both      0
+      n_stable_none      180
+      cmin               None
+  degree 18: unaligned critical points exist for psi < psi_c = -83.026646 deg, i.e. p^2/p^1 < -8.17578 ; in the (E, L) basis p = p_E E + p_L L: p_L/p_E < -5.17578
+  at threshold: tau = [-1.5279329672908935, -1.5271176374484607]

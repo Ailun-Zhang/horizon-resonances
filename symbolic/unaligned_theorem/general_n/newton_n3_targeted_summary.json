@@ -1,0 +1,25 @@
+{
+  "n": 3,
+  "ensemble": "targeted",
+  "seed": 2026110303,
+  "attempts": 500,
+  "counts": {
+    "converged": 439,
+    "unaligned_strict": 418,
+    "number_h_below_2_2": 37,
+    "number_h_below_2_1": 357,
+    "line_search_stalled": 61,
+    "number_h_below_2_3": 24,
+    "saddle": 21
+  },
+  "elapsed": 1.7968904972076416,
+  "precision": "IEEE float64",
+  "convergence_tolerance": 2e-11,
+  "min_h": 0.04449553829828669,
+  "max_min_h": 1.9821953241288253,
+  "min_c": 0.042674431218467035,
+  "max_min_c": 0.9940533203767612,
+  "max_residual": 1.9075630191016325e-11,
+  "min_metric_eigenvalue": 0.12151111677873999,
+  "min_volume": 0.3535445473300564
+}

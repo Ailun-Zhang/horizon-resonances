@@ -1,0 +1,6 @@
+kappa = <v1, Phi_{xi1^2}>_G* = 2.74355612434
+W_{xi1^2} (w = ... + W xi1^2) = 0.224861252343  analytic c1/(2(1-2c1)) = 0.224861252343
+run A, s=45: predicted c_loc - c1 ~ c1*kappa*xi1 = 4.598e-7
+run A, s=40: predicted c_loc - c1 ~ c1*kappa*xi1 = 1.502e-6
+run B, s=40: predicted c_loc - c1 ~ c1*kappa*xi1 = -6.009e-6
+run B, s=35: predicted c_loc - c1 ~ c1*kappa*xi1 = -1.963e-5

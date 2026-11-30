@@ -1,0 +1,37 @@
+Recorded exact-verification results, 2026-11-03.
+This is a compact receipt transcribed from actual tool outputs, not a complete stdout capture.
+
+1. Python zero_exact.py completed, exit 0.
+   Q^2 = 2*(v^2+1)^3.
+   First jet = 0; n=2 fourth jet has 27 monomials in the four real directions.
+2. Python zero_analyze.py completed, exit 0.
+   Rotated quadratic = (v^2+1)^3*(9*h^2+3*t^2+2*w^2).
+   Rotated covariant cubic = -12*(v^2+1)^3*(k*w^3+t^3-t*w^2).
+   Terms with a zero-mode factor: {}.
+   Reduced quartic = (27*k^2-4)*(v-1)^3*(v+1)^3*z^4/24.
+3. Wolfram Language, zero_verify.wl completed.
+   Original special-geometry V evaluated along the quadratic massive solution.
+   Constant = 2*(1+v^2)^3; linear=quadratic=cubic=0.
+   quarticResidual -> 0.
+4. Wolfram Language, same session, zero_invariant_verify.wl completed.
+   Dimension-independent inverse-Hessian expansion with independent invariants a2,c3,g2.
+   rawResidual -> 0; reducedResidual -> 0.
+   lowerCoefficients -> {2*(1+v^2)^3,0,0,0}.
+5. Python zero_n3_reduced.py completed, exit 0.
+   All four independent coefficients of the transverse ternary-frame cubic retained.
+   Both null amplitudes, phase, and all four massive forces kept symbolic.
+   quartic residual: 0.
+6. Python zero_fourth.py completed, exit 0.
+   sym_cov4(E2,E2,E0,E0) = 0.
+   ordered nabla_e nabla_z nabla_z dV_e = 0.
+   Pure-null covariant fourth derivative /24 agrees with the reduced quartic.
+7. Python zero_n3_fourth.py completed, exit 0.
+   Full arbitrary fast/null direction, all transverse cubic coefficients and phase.
+   covariant-fourth residual: 0.
+8. Primary PDF reading.
+   TT0511117.pdf: 33 pages, embedded text present.
+   NTT07054554.pdf: 20 pages, embedded text present.
+   300-dpi renders visually inspected: TT pages28,29; NTT pages8,9,10.
+   OCR not used. Displayed source equations agree with extracted text.
+
+An initial full six-variable fourth-jet attempt was interrupted because of unnecessary symbolic expression growth. The completed reduced computations retain every coefficient needed for the stated T3 tests. The abandoned full-jet script was removed; no result is attributed to that interrupted attempt.

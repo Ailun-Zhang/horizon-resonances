@@ -1,0 +1,30 @@
+{
+  "symbolic": {
+    "content": [
+      {
+        "type": "text",
+        "text": "Out[1]= 0"
+      }
+    ],
+    "isError": false
+  },
+  "initial_normal_equations": {
+    "content": [
+      {
+        "type": "text",
+        "text": "LinearSolve::luc: -- Message text not found -- (LinearSolve)({{1., 0.6861214657387132, 0.4936044926794156, 0. ... , 0.9983208615891531, -0.9998449869263915, 1.}})\nLinearAlgebra`LinearSolve`IterativeRefinement::lcondn: -- Message text not found -- (6.948538686421793*^18)(MachinePrecision)\nLinearSolve::luc: -- Message text not found -- (LinearSolve)({{1., 0.6861214657387132, 0.4936044926794156, 0. ... , 0.9976950251922194, -0.9997927580661188, 1.}})\nLinearAlgebra`LinearSolve`IterativeRefinement::lcondn: -- Message text not found -- (7.417270024760714*^18)(MachinePrecision)\nGeneral::messages: Messages were generated which may indicate errors.\n\nOut[2]= <|\"F\" -> <|\"gain\" -> \"2.51976110071442575381918253399136884670995869216931`30.*^31\", \"relative_difference\" -> \"1.849415926855776146956616663953054`8.*^-25\", \"pass_1e_minus_23\" -> True|>, \"S\" -> <|\"gain\" -> \"2.30135802852186860598262987125631454521700439`30.*^26\", \"relative_difference\" -> \"5.59424843328151500016675533492352`8.*^-26\", \"pass_1e_minus_23\" -> True|>|>"
+      }
+    ],
+    "isError": false
+  },
+  "accepted_QR": {
+    "content": [
+      {
+        "type": "text",
+        "text": "Out[3]= <|\"F\" -> <|\"gain\" -> \"2.51976110071442575381918253399136884670995869216931`30.*^31\", \"relative_difference\" -> \"1.849415926855776146956616663953054`8.*^-25\", \"pass_1e_minus_23\" -> True|>, \"S\" -> <|\"gain\" -> \"2.30135802852186860598262987125631454521700439`30.*^26\", \"relative_difference\" -> \"5.59424843328151500016675533492352`8.*^-26\", \"pass_1e_minus_23\" -> True|>|>"
+      }
+    ],
+    "isError": false
+  },
+  "note": "Initial normal-equation calculation emitted conditioning warnings. Independent 160-digit QR without normal equations completed without warnings. These checks verify normalization and regression gains, not continuum BVP error."
+}

@@ -1,0 +1,499 @@
+{
+  "passed": true,
+  "checks": 96,
+  "failures": [],
+  "details": [
+    {
+      "name": "Python syntax: base_numerics.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Python syntax: base_pipeline.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Python syntax: base_u3_exact.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Python syntax: base_u3_phase.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Python syntax: corr_alpha.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Python syntax: corr_generic.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Python syntax: corr_resonance_charge_scan.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Python syntax: corr_resonance_independent.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Python syntax: corr_resonance_scan.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Python syntax: emcs_scan.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Python syntax: make_manifest.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Python syntax: rerun_all.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Python syntax: survey_construct.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Python syntax: survey_core.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Python syntax: survey_other.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Python syntax: survey_precision.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Python syntax: survey_refine.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Python syntax: survey_run.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Python syntax: survey_tune.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Python syntax: validate_results.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "18 independent exact baseline records",
+      "passed": true,
+      "detail": 18
+    },
+    {
+      "name": "exact covariant zero: t3_BPS_seed",
+      "passed": true,
+      "detail": "0"
+    },
+    {
+      "name": "BPS h=2: t3_BPS_seed",
+      "passed": true,
+      "detail": {
+        "2": 2
+      }
+    },
+    {
+      "name": "exact covariant zero: t3_BPS_generic",
+      "passed": true,
+      "detail": "0"
+    },
+    {
+      "name": "BPS h=2: t3_BPS_generic",
+      "passed": true,
+      "detail": {
+        "2": 2
+      }
+    },
+    {
+      "name": "exact covariant zero: t3_nonBPS_seed",
+      "passed": true,
+      "detail": "0"
+    },
+    {
+      "name": "exact covariant zero: t3_nonBPS_generic",
+      "passed": true,
+      "detail": "0"
+    },
+    {
+      "name": "exact covariant zero: t3_D0D6_q1",
+      "passed": true,
+      "detail": "0"
+    },
+    {
+      "name": "exact covariant zero: t3_D0D6_q-1",
+      "passed": true,
+      "detail": "0"
+    },
+    {
+      "name": "exact covariant zero: st2_BPS_seed",
+      "passed": true,
+      "detail": "0"
+    },
+    {
+      "name": "BPS h=2: st2_BPS_seed",
+      "passed": true,
+      "detail": {
+        "2": 4
+      }
+    },
+    {
+      "name": "exact covariant zero: st2_BPS_generic",
+      "passed": true,
+      "detail": "0"
+    },
+    {
+      "name": "BPS h=2: st2_BPS_generic",
+      "passed": true,
+      "detail": {
+        "2": 4
+      }
+    },
+    {
+      "name": "exact covariant zero: st2_nonBPS_seed",
+      "passed": true,
+      "detail": "0"
+    },
+    {
+      "name": "exact covariant zero: st2_nonBPS_generic",
+      "passed": true,
+      "detail": "0"
+    },
+    {
+      "name": "exact covariant zero: st2_Z0_seed",
+      "passed": true,
+      "detail": "0"
+    },
+    {
+      "name": "exact covariant zero: st2_Z0_generic",
+      "passed": true,
+      "detail": "0"
+    },
+    {
+      "name": "exact covariant zero: STU_BPS_seed",
+      "passed": true,
+      "detail": "0"
+    },
+    {
+      "name": "BPS h=2: STU_BPS_seed",
+      "passed": true,
+      "detail": {
+        "2": 6
+      }
+    },
+    {
+      "name": "exact covariant zero: STU_BPS_generic",
+      "passed": true,
+      "detail": "0"
+    },
+    {
+      "name": "BPS h=2: STU_BPS_generic",
+      "passed": true,
+      "detail": {
+        "2": 6
+      }
+    },
+    {
+      "name": "exact covariant zero: STU_nonBPS_seed",
+      "passed": true,
+      "detail": "0"
+    },
+    {
+      "name": "exact covariant zero: STU_nonBPS_generic",
+      "passed": true,
+      "detail": "0"
+    },
+    {
+      "name": "exact covariant zero: STU_Z0_seed",
+      "passed": true,
+      "detail": "0"
+    },
+    {
+      "name": "exact covariant zero: STU_Z0_generic",
+      "passed": true,
+      "detail": "0"
+    },
+    {
+      "name": "U3 exact zero 1/11 1+i*0",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "U3 exact zero 1/11 1+i*2/5",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "U3 exact zero 1/5 1+i*0",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "U3 exact zero 1/5 1+i*2/5",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "U3 exact zero 1/11 1+i*b",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "U3 exact zero 1/5 1+i*b",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "70 digit aligned residual binary_1231",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "70 digit aligned Gamma binary_1231",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "independent aligned ordinary norm formula binary_1231",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "70 digit aligned residual binary_8100",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "70 digit aligned Gamma binary_8100",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "independent aligned ordinary norm formula binary_8100",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "70 digit aligned residual binary_st2plus",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "70 digit aligned Gamma binary_st2plus",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "independent aligned ordinary norm formula binary_st2plus",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "70 digit aligned residual ternary_stuplus",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "70 digit aligned Gamma ternary_stuplus",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "independent aligned ordinary norm formula ternary_stuplus",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "70 digit aligned residual ternary_stuplus2",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "70 digit aligned Gamma ternary_stuplus2",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "independent aligned ordinary norm formula ternary_stuplus2",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "noninteger refined residual binary_Z0_deform 1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "c(c+1)=h binary_Z0_deform 1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "strict minimum binary_Z0_deform 1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "noninteger refined residual binary_Z0_deform 1.01",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "c(c+1)=h binary_Z0_deform 1.01",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "strict minimum binary_Z0_deform 1.01",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "noninteger refined residual binary_Z0_deform 1.05",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "c(c+1)=h binary_Z0_deform 1.05",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "strict minimum binary_Z0_deform 1.05",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "noninteger refined residual ternary_Z0_deform 1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "c(c+1)=h ternary_Z0_deform 1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "strict minimum ternary_Z0_deform 1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "noninteger refined residual ternary_Z0_deform 0.99",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "c(c+1)=h ternary_Z0_deform 0.99",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "strict minimum ternary_Z0_deform 0.99",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "noninteger refined residual ternary_Z0_deform 1.01",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "c(c+1)=h ternary_Z0_deform 1.01",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "strict minimum ternary_Z0_deform 1.01",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "noninteger refined residual ternary_Z0_deform 1.05",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "c(c+1)=h ternary_Z0_deform 1.05",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "strict minimum ternary_Z0_deform 1.05",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "report contains no NUL",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "report memory citation is final content",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "report local link base_results.md",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "report local link SURVEY_DETAILS.md",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "report local link base_u3_results.md",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "report local link corr_results.md",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "report local link emcs_lambda_scan.png",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "report local link emcs_results.md",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "report local link ARTIFACTS.md",
+      "passed": true,
+      "detail": null
+    }
+  ]
+}

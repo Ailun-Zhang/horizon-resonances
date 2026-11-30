@@ -1,0 +1,383 @@
+{
+  "date": "2026-11-03",
+  "baseline_order": 100,
+  "baseline_dps": 110,
+  "validation_order": 140,
+  "validation_dps": 150,
+  "formal_certificate": false,
+  "interpretation": "Arithmetic intervals enclose finite polynomial evaluation only. Truncation errors are convergence estimates, not rigorous infinite-series tail bounds.",
+  "symbolic_Wolfram": {
+    "W_cubic_xxy": "2 Sqrt[3]/5",
+    "W_quartic_x4": "181/3000",
+    "H_x3": "277/750",
+    "H_xy": "-2 Sqrt[3]/5",
+    "H_xyy": "29/175",
+    "coefficient_equality_277_750": true
+  },
+  "independent_Wolfram_checks": {
+    "tool": "Wolfram Language 15.0 (local kernel)",
+    "protected_symbolic_cubic": {
+      "W_x3": "-1/8",
+      "W_xxy": "0",
+      "W_xyy": "0",
+      "W_y3": "-3/4",
+      "W_xxy_exactly_zero": true
+    },
+    "delayed_ode": {
+      "epsilon": "0.3",
+      "working_precision": 80,
+      "accuracy_goal": 45,
+      "precision_goal": 45,
+      "minus_log_z_end": 120,
+      "A": [
+        "0.26529312334997014287000796311605801854013794056919509616949107611114679240077",
+        "0.31410267281536149709221935012401360157838523375815024977674664762459465898718"
+      ],
+      "wall_seconds": "3.0145599"
+    },
+    "exact_exponential_second_order_checks": [
+      {
+        "source": [
+          "0.3",
+          "0"
+        ],
+        "log_z_start": -30,
+        "working_precision": 80,
+        "accuracy_goal": 28,
+        "A": "0.31005940695317581180678245099382521948415635890971228161262092783496101513561",
+        "B": "0.00505494212773965551685024239716836347318643579239328445704724120985794044362",
+        "outer_residual": "4.7788996622550043566e-45",
+        "domain_reaches_outer": true,
+        "wall_seconds": "6.7349804"
+      },
+      {
+        "source": [
+          "0.3",
+          "0"
+        ],
+        "log_z_start": -35,
+        "working_precision": 90,
+        "accuracy_goal": 32,
+        "A": "0.31005940695317581180678244915151359507925184467857550380965905699966103938444",
+        "B": "0.00505494212773965551685018603864436926312575910201324551366103721299849750562",
+        "outer_residual": "4.7788996622550062527e-45",
+        "domain_reaches_outer": true,
+        "wall_seconds": "15.2338576"
+      },
+      {
+        "source": [
+          "0.24",
+          "0.18"
+        ],
+        "log_z_start": -35,
+        "working_precision": 90,
+        "accuracy_goal": 32,
+        "A": "0.21602003393065061934696719124334649169912931279048938791016435687159654841182",
+        "B": "0.17737989833185282371659934462266338662898196132887255554360012554696989020389",
+        "outer_residual": "4.5117312689897564521e-39",
+        "domain_reaches_outer": true,
+        "wall_seconds": "16.0549677"
+      }
+    ],
+    "rejected_attempts": [
+      "Delayed scaled flow at WP85 AG65 reached120second tool limit; no data accepted.",
+      "Automatic FindRoot differentiation at very high precision reached60second tool limit; replaced with explicit finite-difference Jacobian.",
+      "Exponential start log(z)=-40 WP100 AG38 produced NDSolve::nderr and invalid extrapolation; all resulting values rejected.",
+      "Exponential start log(z)=-40 WP90 AG35 with stable force formula reached60second tool limit; no data accepted."
+    ],
+    "reproduction_code": "\n(* Run in a Wolfram Language kernel. *)\nClear[xx,yy,a,b,c,d,e,h11,h30,h12,t];\nvv=(Exp[2 Sqrt[3] yy] Cosh[2 Sqrt[2] xx]+Exp[-2 Sqrt[3] yy])/2;\nww=1+xx^2/2+yy^2+a xx^2 yy+b yy^3+c xx^4+d xx^2 yy^2+e yy^4;\nr=Normal[Series[(ww^2+D[ww,xx]^2+D[ww,yy]^2-vv)/.{xx->t xx,yy->t yy},{t,0,4}]];\nsol=First[Solve[Thread[Values[CoefficientRules[r,{xx,yy,t}]]==0],{a,b,c,d,e}]];\nww=ww/.sol;hh=xx+h11 xx yy+h30 xx^3+h12 xx yy^2;\nrr=Normal[Series[(D[ww,xx]D[hh,xx]+D[ww,yy]D[hh,yy]-ww hh)/.{xx->t xx,yy->t yy},{t,0,3}]];\nsh=First[Solve[Thread[Values[CoefficientRules[rr,{xx,yy,t}]]==0],{h11,h30,h12}]];\nPrint[{sol,sh,FullSimplify[h30/.sh]==277/750}];\nClear[aa,bb,cc,t,calc];\ncalc[eps_,wp_,ag_,tt_]:=Module[{w,sol},\n w=1+Exp[-2 t](aa[t]^2+bb[t]^2)/2+Exp[-4 t]cc[t]^2+3/5 Exp[-4 t]cc[t](aa[t]^2-bb[t]^2)+1/5 Exp[-3 t]aa[t]^3;\n sol=NDSolveValue[{aa'[t]==((w-1)aa[t]-6/5 Exp[-2 t]cc[t]aa[t]-3/5 Exp[-t]aa[t]^2)/w,\n bb'[t]==((w-1)bb[t]+6/5 Exp[-2 t]cc[t]bb[t])/w,cc'[t]==(2(w-1)cc[t]-3/5(aa[t]^2-bb[t]^2))/w,\n aa[0]==eps,bb[0]==eps,cc[0]==0},{aa,bb,cc},{t,0,tt},WorkingPrecision->wp,AccuracyGoal->ag,PrecisionGoal->ag,MaxSteps->Infinity];\n N[{sol[[1]][tt],sol[[2]][tt],sol[[3]][tt]},65]];\nPrint[AbsoluteTiming[calc[3/10,80,45,120]]];\nClear[s,xx,yy,pp,qq,rr,ivp,newton];\nivp[aa_?NumericQ,bb_?NumericQ,ll_Integer,wp_Integer,ag_Integer]:=Module[{wv,xv,yv,vxv,vyv,sol},\n wv=1+Exp[2 s]rr[s];xv=Exp[s]xx[s];yv=Exp[2 s]yy[s];\n vxv=Sqrt[2]Exp[2 Sqrt[3]yv]Sinh[2 Sqrt[2]xv];\n vyv=2 Sqrt[3](Exp[2 Sqrt[3]yv]Sinh[Sqrt[2]xv]^2+Sinh[2 Sqrt[3]yv]);\n sol=NDSolveValue[{xx'[s]==pp[s]/wv-xx[s],yy'[s]==qq[s]/wv-2yy[s],\n pp'[s]==-2pp[s]+Exp[-s]vxv/(2wv),qq'[s]==-3qq[s]+Exp[-2s]vyv/(2wv),\n rr'[s]==-2rr[s]+(pp[s]^2+Exp[2s]qq[s]^2)/wv,\n xx[-ll]==SetPrecision[aa,wp+10],yy[-ll]==SetPrecision[bb-ll*2 Sqrt[3]/5 aa^2,wp+10],\n pp[-ll]==SetPrecision[aa,wp+10],qq[-ll]==SetPrecision[2(bb-ll*2 Sqrt[3]/5 aa^2)+2 Sqrt[3]/5 aa^2,wp+10],\n rr[-ll]==SetPrecision[aa^2/2,wp+10]},{xx,yy,pp,qq,rr},{s,-ll,0},WorkingPrecision->wp,AccuracyGoal->ag,PrecisionGoal->ag,MaxSteps->Infinity];\n If[sol[[1]][\"Domain\"][[1,2]]<0,Return[$Failed]];Through[sol[0]]];\nnewton[sx_,sy_,ll_,wp_,ag_]:=Module[{p=N[{sx,sy},wp+10],h=10^-11,res,jj,history={}},\n Do[res=Take[ivp[p[[1]],p[[2]],ll,wp,ag],2]-{sx,sy};AppendTo[history,Max[Abs[res]]];\n If[Max[Abs[res]]<10^(-ag+4),Break[]];\n jj=Transpose[Table[(Take[ivp@@Join[p+h UnitVector[2,j],{ll,wp,ag}],2]-Take[ivp@@Join[p-h UnitVector[2,j],{ll,wp,ag}],2])/(2h),{j,2}]];\n p-=LinearSolve[jj,res],{8}];{p,history}];\nPrint[AbsoluteTiming[newton[3/10,0,30,80,28]]];\nPrint[AbsoluteTiming[newton[3/10,0,35,90,32]]];\nPrint[AbsoluteTiming[newton[6/25,9/50,35,90,32]]];\nClear[x,b,t,c30,c21,c12,c03];\nv3=((1+b)^3+3x^2(1+b)+(1-x^3)^2/(1+b)^3+3x^4/(1+b))/2;\nw3=1+3x^2/8+3b^2/4+c30 x^3+c21 x^2 b+c12 x b^2+c03 b^3;\nrr=Normal[Series[(w3^2+4(1+b)^2/3 (D[w3,x]^2+D[w3,b]^2)-v3)/.{x->t x,b->t b},{t,0,3}]];\nrules=First[Solve[Thread[Values[CoefficientRules[rr,{x,b,t}]]==0],{c30,c21,c12,c03}]];\nPrint[{rules,FullSimplify[c21/.rules]==0}];\n"
+  },
+  "records": [
+    {
+      "model": "exponential",
+      "epsilon": "0.02",
+      "direction": "axis",
+      "A_140": [
+        "0.02000295478148276567205814644250542561872056322787724829561618361361590515152789451067222526905287695"
+      ],
+      "A_difference_100_140": [
+        "3.792096023604467631325406015238061517945e-111"
+      ],
+      "Hamilton_Jacobi_residual": "0e-148",
+      "amplitude_PDE_residual": "0e-150"
+    },
+    {
+      "model": "exponential",
+      "epsilon": "0.04",
+      "direction": "axis",
+      "A_140": [
+        "0.04002364100756794107887805153630969934410295455975434300132574714882159553268773287486851140595777772"
+      ],
+      "A_difference_100_140": [
+        "1.748904571380729166576794975304874649922e-111"
+      ],
+      "Hamilton_Jacobi_residual": "0e-148",
+      "amplitude_PDE_residual": "0e-149"
+    },
+    {
+      "model": "exponential",
+      "epsilon": "0.08",
+      "direction": "axis",
+      "A_140": [
+        "0.08018921625749664477160192072854709246576135245159054350495140807319448856731019677190315412889899107"
+      ],
+      "A_difference_100_140": [
+        "4.655135445878697460902245498050275320742e-111"
+      ],
+      "Hamilton_Jacobi_residual": "0e-148",
+      "amplitude_PDE_residual": "0e-149"
+    },
+    {
+      "model": "exponential",
+      "epsilon": "0.12",
+      "direction": "axis",
+      "A_140": [
+        "0.1206391011502128673322486677929604589958904307200822933596766167686158086932615902591825263315317209"
+      ],
+      "A_difference_100_140": [
+        "2.382052864097350338931782885440452694407e-110"
+      ],
+      "Hamilton_Jacobi_residual": "0e-148",
+      "amplitude_PDE_residual": "0e-149"
+    },
+    {
+      "model": "exponential",
+      "epsilon": "0.16",
+      "direction": "axis",
+      "A_140": [
+        "0.1615165542186109975036629214877656951988118818753512696526169441505572790625444997108027539166515700"
+      ],
+      "A_difference_100_140": [
+        "2.186691559666906579883644214722671125417874e-107"
+      ],
+      "Hamilton_Jacobi_residual": "0e-148",
+      "amplitude_PDE_residual": "2.25e-146"
+    },
+    {
+      "model": "exponential",
+      "epsilon": "0.2",
+      "direction": "axis",
+      "A_140": [
+        "0.2029661607689904259165157976761592506975464637201782100473799331996215786705927255929814594644173532"
+      ],
+      "A_difference_100_140": [
+        "1.3392489448977507685115239354925450277921840515279840e-97"
+      ],
+      "Hamilton_Jacobi_residual": "4.4705554773727e-135",
+      "amplitude_PDE_residual": "1.0422598804432478e-132"
+    },
+    {
+      "model": "exponential",
+      "epsilon": "0.3",
+      "direction": "axis",
+      "A_140": [
+        "0.3100594069531758118067824491520641231135565746584563325739490613735383312712954495650082301024196803"
+      ],
+      "A_difference_100_140": [
+        "8.06421659981641666686329765059597596607768222296482625946694476695e-80"
+      ],
+      "Hamilton_Jacobi_residual": "4.54969727239739645969301622797581441e-110",
+      "amplitude_PDE_residual": "7.0620121620076451595071787136923448e-108"
+    },
+    {
+      "model": "exponential",
+      "epsilon": "0.02",
+      "direction": "generic",
+      "A_140": [
+        "0.01586886338976168632130917164962704954258756657887099347850113250097368649235604654268478408318181349"
+      ],
+      "A_difference_100_140": [
+        "3.472318880738742115366124149580682376614e-111"
+      ],
+      "Hamilton_Jacobi_residual": "0e-148",
+      "amplitude_PDE_residual": "0e-149"
+    },
+    {
+      "model": "exponential",
+      "epsilon": "0.04",
+      "direction": "generic",
+      "A_140": [
+        "0.03148291665638099068869671853243487173125357243560842524644469851331046335111288846396640033945845629"
+      ],
+      "A_difference_100_140": [
+        "1.733080723767125559323524957609878940350e-111"
+      ],
+      "Hamilton_Jacobi_residual": "0e-148",
+      "amplitude_PDE_residual": "0e-149"
+    },
+    {
+      "model": "exponential",
+      "epsilon": "0.08",
+      "direction": "generic",
+      "A_140": [
+        "0.06199048075934198165379537278751485908782116343105435255725438921204093382420153925683308630594875765"
+      ],
+      "A_difference_100_140": [
+        "2.16720214842523113189181297920828105576e-111"
+      ],
+      "Hamilton_Jacobi_residual": "0e-148",
+      "amplitude_PDE_residual": "0e-149"
+    },
+    {
+      "model": "exponential",
+      "epsilon": "0.12",
+      "direction": "generic",
+      "A_140": [
+        "0.09160833860989719714172772739995909830251530236002984176716549964043361362246617673691081484041146206"
+      ],
+      "A_difference_100_140": [
+        "5.553459721085644434614248523081804647209e-110"
+      ],
+      "Hamilton_Jacobi_residual": "0e-148",
+      "amplitude_PDE_residual": "0e-148"
+    },
+    {
+      "model": "exponential",
+      "epsilon": "0.16",
+      "direction": "generic",
+      "A_140": [
+        "0.1204189001848782048561076578291975401311247904995156359122857257371484752657322007072986840397247366"
+      ],
+      "A_difference_100_140": [
+        "1.63083318672430831020459283818467537372409563412625e-99"
+      ],
+      "Hamilton_Jacobi_residual": "4.59097405829e-137",
+      "amplitude_PDE_residual": "6.1863239194828e-135"
+    },
+    {
+      "model": "exponential",
+      "epsilon": "0.2",
+      "direction": "generic",
+      "A_140": [
+        "0.1485015677742226048351456816348510845945308051118574551066220405271266496769407133449181384522866679"
+      ],
+      "A_difference_100_140": [
+        "1.002488370678342838715996745980171172145280257751159876585405e-89"
+      ],
+      "Hamilton_Jacobi_residual": "2.7274170001224690564449357e-123",
+      "amplitude_PDE_residual": "2.969427622318297470119762112e-121"
+    },
+    {
+      "model": "exponential",
+      "epsilon": "0.3",
+      "direction": "generic",
+      "A_140": [
+        "0.2160200339306506193469671912473822966708178335452486543820624914420118945719121416765651279927405392"
+      ],
+      "A_difference_100_140": [
+        "6.09789863108376173583928553868165491427127952136978537835059179835625464943843e-72"
+      ],
+      "Hamilton_Jacobi_residual": "2.96549841234284460074787621250641409487901756319892e-98",
+      "amplitude_PDE_residual": "2.2045011819083868382462697583438580595105054065862698e-96"
+    },
+    {
+      "model": "protected",
+      "epsilon": "0.05",
+      "direction": "axis",
+      "A_140": [
+        "0.04439696690282825906372302989879318477087618116267464135808586685239255172646411062564007721313691884"
+      ],
+      "A_difference_100_140": [
+        "3.59025217393722379698394460803153134933e-112"
+      ],
+      "Hamilton_Jacobi_residual": "0e-148",
+      "amplitude_PDE_residual": "0e-149"
+    },
+    {
+      "model": "protected",
+      "epsilon": "0.15",
+      "direction": "axis",
+      "A_140": [
+        "0.1399771907606256211010428656180052993941489701957187230096035386920349472946766748703034340247652342"
+      ],
+      "A_difference_100_140": [
+        "4.5492226907200280373936262506269201077051592831712e-100"
+      ],
+      "Hamilton_Jacobi_residual": "3.19328183e-140",
+      "amplitude_PDE_residual": "6.16462113864e-137"
+    },
+    {
+      "model": "protected",
+      "epsilon": "0.3",
+      "direction": "axis",
+      "A_140": [
+        "0.3010050279407930154062276704556282963798598358530806990753621351999920109551118579741215658351216564"
+      ],
+      "A_difference_100_140": [
+        "1.27169716086066698996721928555264935882861219410589227228220724178e-69"
+      ],
+      "Hamilton_Jacobi_residual": "1.13159383674818558846534896413892977038e-97",
+      "amplitude_PDE_residual": "1.8521668835754874869456524677161767862e-94"
+    },
+    {
+      "model": "delayed",
+      "epsilon": "0.05",
+      "direction": "diagonal",
+      "A_140": [
+        "0.04860378504087482813864021576477677500608019044185624860744088266082369462424023367987359150107493172",
+        "0.05006277585034375275064063001594702551437640027786119201915420201829363357672913741772583656426966394"
+      ],
+      "A_difference_100_140": [
+        "3.224670752171319371440322609667263932e-113",
+        "3.230310632822239519453394090458787865425e-110"
+      ],
+      "Hamilton_Jacobi_residual": "0 (exact input polynomial identity)"
+    },
+    {
+      "model": "delayed",
+      "epsilon": "0.1",
+      "direction": "diagonal",
+      "A_140": [
+        "0.09480306213107259630131722275973771227098092153933511449314394579524182638704138322106894511439188987",
+        "0.1005049787980189386007459526334224563561816145533987046694706434817352446303765534834535893156295026"
+      ],
+      "A_difference_100_140": [
+        "1.271048930703719597755839467569338340690e-110",
+        "3.372597555753586031081748406629873528861e-110"
+      ],
+      "Hamilton_Jacobi_residual": "0 (exact input polynomial identity)"
+    },
+    {
+      "model": "delayed",
+      "epsilon": "0.15",
+      "direction": "diagonal",
+      "A_140": [
+        "0.1391260466401872635286586815962349068076860492648782222660629402754517759797226473058859463118776063",
+        "0.1517156626218023712792071511488987000680217476138283336170200657936463862718216175947173757585388696"
+      ],
+      "A_difference_100_140": [
+        "6.003452517752007268163537999328651501647810159304273600e-95",
+        "5.088969564221557947653631073006426631420407176515757e-98"
+      ],
+      "Hamilton_Jacobi_residual": "0 (exact input polynomial identity)"
+    },
+    {
+      "model": "delayed",
+      "epsilon": "0.2",
+      "direction": "diagonal",
+      "A_140": [
+        "0.1820410890420847080587642720377122247071525121260349552393832497474323175900813821531457666476241301",
+        "0.2040986743431845816024506477753955829572436843574066444916054711860635951444392305176575266639159619"
+      ],
+      "A_difference_100_140": [
+        "2.4123961436028517543442565963618451217058300936567610988159144268217e-82",
+        "2.0456946217697079498816670846589734218439667209793941122004930170e-85"
+      ],
+      "Hamilton_Jacobi_residual": "0 (exact input polynomial identity)"
+    },
+    {
+      "model": "delayed",
+      "epsilon": "0.3",
+      "direction": "diagonal",
+      "A_140": [
+        "0.2652931233499701428700079631160580185401389878694110740839438995812836919900828788673085313019538020",
+        "0.3141026728153614970922193501240136015783847853640489864950551036103313235680605531279009812046507757"
+      ],
+      "A_difference_100_140": [
+        "1.3789917483459924432600120815865526991813753045547022047036931133372297291465999961002e-64",
+        "1.1701737221276939981526376325082530452845383976564354638799703391549589435786705116e-67"
+      ],
+      "Hamilton_Jacobi_residual": "0 (exact input polynomial identity)"
+    }
+  ]
+}

@@ -1,0 +1,132 @@
+{
+  "status": "PASS",
+  "checks": [
+    {
+      "name": "aligned n=2 all coefficients",
+      "passed": true
+    },
+    {
+      "name": "aligned n=2 full component count",
+      "passed": true
+    },
+    {
+      "name": "aligned n=3 all coefficients",
+      "passed": true
+    },
+    {
+      "name": "aligned n=3 full component count",
+      "passed": true
+    },
+    {
+      "name": "zero_wolfram_results.json",
+      "passed": true
+    },
+    {
+      "name": "zero_invariant_results.json",
+      "passed": true
+    },
+    {
+      "name": "zero_n3_results.json",
+      "passed": true
+    },
+    {
+      "name": "zero_n3_fourth_results.json",
+      "passed": true
+    },
+    {
+      "name": "zero_fourth_results.json",
+      "passed": true
+    },
+    {
+      "name": "counterexample exact gradient",
+      "passed": true
+    },
+    {
+      "name": "counterexample G self-adjoint H",
+      "passed": true
+    },
+    {
+      "name": "counterexample normalized E1",
+      "passed": true
+    },
+    {
+      "name": "counterexample normalized E2",
+      "passed": true
+    },
+    {
+      "name": "counterexample full spectrum",
+      "passed": true
+    },
+    {
+      "name": "counterexample exact positive spectrum",
+      "passed": true
+    },
+    {
+      "name": "counterexample normalized nonzero Gamma",
+      "passed": true
+    },
+    {
+      "name": "counterexample raw and connection",
+      "passed": true
+    },
+    {
+      "name": "alpha fast derivative",
+      "passed": true
+    },
+    {
+      "name": "fifth-jet exact Gamma",
+      "passed": true
+    },
+    {
+      "name": "fifth-jet lower jets unchanged",
+      "passed": true
+    },
+    {
+      "name": "alpha tuned exact obstruction",
+      "passed": true
+    },
+    {
+      "name": "TT0511117 source binding",
+      "passed": true
+    },
+    {
+      "name": "TT0511117 structural preflight",
+      "passed": true
+    },
+    {
+      "name": "NTT07054554 source binding",
+      "passed": true
+    },
+    {
+      "name": "NTT07054554 structural preflight",
+      "passed": true
+    },
+    {
+      "name": "PROOF.md math delimiters",
+      "passed": true
+    },
+    {
+      "name": "REPORT.md math delimiters",
+      "passed": true
+    },
+    {
+      "name": "ZERO_MODES.md math delimiters",
+      "passed": true
+    },
+    {
+      "name": "BEYOND.md math delimiters",
+      "passed": true
+    },
+    {
+      "name": "report concise",
+      "passed": true
+    },
+    {
+      "name": "report required final memory block",
+      "passed": true
+    }
+  ],
+  "count": 31,
+  "zero_policy": "All mathematical zero checks exact; decimals only display algebraic numbers.",
+  "scope": "Artifact and convention integration checks; not an additional proof or exhaustive search."
+}

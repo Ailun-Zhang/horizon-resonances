@@ -1,0 +1,91 @@
+{
+  "method": "Exact QQ(sqrt(2),sqrt(33)) Taylor jets; cubic fixed; all charges fixed except q1,p0",
+  "unknowns": [
+    "dy1/deps",
+    "dy2/deps",
+    "dq1/deps",
+    "dp0/deps"
+  ],
+  "constraints": [
+    "d(gradient_y1)/deps",
+    "d(gradient_y2)/deps",
+    "d(h_x3)/deps",
+    "d(h_y2)/deps"
+  ],
+  "matrix_A": [
+    [
+      "27/16",
+      "0",
+      "-sqrt(66)/24",
+      "9*sqrt(2)/8"
+    ],
+    [
+      "0",
+      "27/8",
+      "2/3",
+      "0"
+    ],
+    [
+      "4",
+      "-sqrt(66)/12 + 3*sqrt(2)/4",
+      "-4*sqrt(66)/27 + 4*sqrt(2)/9",
+      "8*sqrt(2)/3"
+    ],
+    [
+      "-8",
+      "-17*sqrt(66)/3",
+      "-32*sqrt(66)/81",
+      "-16*sqrt(2)/3"
+    ]
+  ],
+  "epsilon_forcing": [
+    "-33/64 + 9*sqrt(33)/64",
+    "-9*sqrt(2)/32 + sqrt(66)/32",
+    "-7/3 + sqrt(33)/3",
+    "-61/18 + sqrt(33)/2"
+  ],
+  "rank_A": 3,
+  "augmented_rref": [
+    [
+      "1",
+      "0",
+      "0",
+      "2*sqrt(2)/3",
+      "-11/12 - sqrt(33)/16"
+    ],
+    [
+      "0",
+      "1",
+      "0",
+      "0",
+      "sqrt(66)/12 + sqrt(2)/2"
+    ],
+    [
+      "0",
+      "0",
+      "1",
+      "0",
+      "-189*sqrt(2)/64 - 3*sqrt(66)/8"
+    ],
+    [
+      "0",
+      "0",
+      "0",
+      "0",
+      "32/3 + 10*sqrt(33)/3"
+    ]
+  ],
+  "consistent": false,
+  "obstruction_left_vectors": [
+    [
+      "832/27 + 64*sqrt(33)/9",
+      "56*sqrt(66)/27",
+      "-3*sqrt(33) - 11",
+      "1"
+    ]
+  ],
+  "obstruction_forcing": [
+    "32/3 + 10*sqrt(33)/3"
+  ],
+  "scope": "Restricted parity-preserving D2-D6 charge/point continuation only, not a general corrected no-go."
+}

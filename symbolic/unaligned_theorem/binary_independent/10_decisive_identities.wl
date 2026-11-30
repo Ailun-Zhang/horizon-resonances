@@ -1,0 +1,1 @@
+ClearAll[chk]; chk={Factor[difference=(2(3+2aa0+14aa0^2)/3)-(4aa0(1+7aa0)/3)-2],Factor[(3+10aa0+22aa0^2+48aa0^3+48aa0^4)-(1/2+(aa0+1/2)^2(48aa0^2+10))],Factor[(cp/(xx-2))-( (xx-aA)((xx-dd0)^2-ee0^2-beta^2-2ee0 beta uu)-ks(xx-dd0+ee0+beta uu))/.p->Sqrt[3(1+aa0)/(4(1-2aa0))]]}; chk

@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "cases": 146,
+  "endpoints": 146,
+  "strict_survivors": 145,
+  "stability_exchanges": 1,
+  "fullsample_folds": 0,
+  "report_sha256": "1bf4729532afd9f3551d6c2e1ac254bcf715c1091fa5a695efb337bb781010b4",
+  "manifest_files": 30,
+  "original_source_hashes_unchanged": true,
+  "report_read_back": true,
+  "canonical_trace_nodes": 7456
+}

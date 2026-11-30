@@ -1,0 +1,11 @@
+{
+  "python": "3.12.13 | packaged by conda-forge | (main, Mar  5 2026, 16:36:12) [MSC v.1944 64 bit (AMD64)]",
+  "python_executable": "python",
+  "sympy": "1.14.0",
+  "mpmath": "1.4.1",
+  "math_policy": "exact symbolic/algebraic checks; 80-digit decimal display only",
+  "wolfram": "15.0.0 for Microsoft Windows (64-bit) (May 19, 2026)",
+  "wolfram_system_id": "Windows-x86-64",
+  "wolfram_evaluator": "WolframLanguageEvaluator",
+  "standalone_reproduction": "wolfram.exe -script aligned_exact.wl; exit code 0; exact checks retained"
+}

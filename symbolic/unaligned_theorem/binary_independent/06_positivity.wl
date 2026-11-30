@@ -1,0 +1,1 @@
+aA=2(3+8aa0+8aa0^2)/3; dd0=2(3+2aa0+14aa0^2)/3; ee0=4aa0(1+7aa0)/3; beta=-12aa0(1+2aa0); ks=128aa0^2(1+aa0)(1-2aa0)/9; schurtrace=Factor[2dd0-ks/aA]; det0=Factor[-poly3/.xx->0]; detplus=Factor[det0/.uu->1]; detminus=Factor[det0/.uu->-1]; {schurtrace,detplus,detminus,Factor[Coefficient[det0,uu]],Factor[Solve[det0==0,uu][[1,1,2]]],Reduce[schurtrace>0&&-1<aa0<1/2,aa0,Reals]}

@@ -1,0 +1,44 @@
+# Python caches and environments
+__pycache__/
+*.py[cod]
+.pycache/
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+*.egg-info/
+# caches and scratch folders that symbolic/model_probes/rerun_all.py creates beside itself
+.mplconfig/
+.tmp/
+
+# LaTeX build files
+# (*.log is deliberately not ignored: the .log files in this repository are run records)
+*.aux
+*.bbl
+*.bcf
+*.blg
+*.fdb_latexmk
+*.fls
+*.lof
+*.lot
+*.nav
+*.out
+*.run.xml
+*.snm
+*.synctex.gz
+*.synctex(busy)
+*.toc
+*.vrb
+*.xdv
+
+# OS and editor files
+.DS_Store
+._*
+Thumbs.db
+ehthumbs.db
+desktop.ini
+$RECYCLE.BIN/
+*~
+*.swp
+.vscode/
+.idea/

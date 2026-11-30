@@ -1,0 +1,9 @@
+{
+  "model": "degree18",
+  "cases": 76,
+  "expected_cases": 76,
+  "elapsed_seconds": 144.86000000000058,
+  "dps": 70,
+  "tolerance": "1e-55",
+  "max_step": "0.02"
+}

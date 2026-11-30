@@ -1,0 +1,3 @@
+figure figC_finite_source: size [5.95 2.55] in
+data fill per axes: {'axes0': (0.87, 0.909), 'axes1': (0.9, 0.902)}
+no automatic problems found

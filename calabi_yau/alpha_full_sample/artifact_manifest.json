@@ -1,0 +1,128 @@
+{
+  "files": {
+    "all_results.json": {
+      "bytes": 904622,
+      "sha256": "d03a034753b681f6cf1f229151be543e1e4d422e07e9bdf3aea6dd310363cc46"
+    },
+    "benchmark.json": {
+      "bytes": 95469,
+      "sha256": "ea583eaca736e43ceff5120425e8357dad51d4afac2583c010843b19ab152d8a"
+    },
+    "bicubic_complete.json": {
+      "bytes": 171,
+      "sha256": "42d41972140137255fef842ccc42e460fa17bde3c9078132fa0f06ee3f9284b8"
+    },
+    "bicubic_results.jsonl": {
+      "bytes": 349906,
+      "sha256": "03488c269ef3a253a222098756e3833fae607ca4690cec1e05846c248ed63406"
+    },
+    "bicubic_steps.jsonl": {
+      "bytes": 5810218,
+      "sha256": "d4f93245f22beb76f095e4e55f5fe67099a01e1ebdf55dad3993a28943ede1ab"
+    },
+    "build_report.py": {
+      "bytes": 14243,
+      "sha256": "fea0d41980bfaee7558aef89545123305bbed86743057e1b1e4ce3d170d73cc3"
+    },
+    "continue_sample.py": {
+      "bytes": 12058,
+      "sha256": "02b3ce17eb5327977b2e2befb80b89a5ddd9f69cd532d3baf859ccd2dce673ee"
+    },
+    "degree18_complete.json": {
+      "bytes": 172,
+      "sha256": "31b9121dcf160f1e5e1c5f18a669978914fb339e0d5e46ba4a48d61de77a4ef4"
+    },
+    "degree18_exception_steps.jsonl": {
+      "bytes": 133265,
+      "sha256": "6d898f6c688b174d535cc16a8f6254570c6c6a0e1937485337f7cc5b2fd17977"
+    },
+    "degree18_rejected.jsonl": {
+      "bytes": 8653,
+      "sha256": "aff4ae4095f557f513d40d786295ba3875c5cc74ef293ad8468ccd2d85c2cca5"
+    },
+    "degree18_results.jsonl": {
+      "bytes": 389291,
+      "sha256": "b07fc227309f9f05b6a0f0aef77fd63211249e6fad7bf37f48a1b7b4a618a70e"
+    },
+    "degree18_steps.jsonl": {
+      "bytes": 6317332,
+      "sha256": "2e104a37b83d16e71b472b2ba53488fa893ee963321e002b81eeb9e1c44878b6"
+    },
+    "diagnose_exception.py": {
+      "bytes": 5932,
+      "sha256": "643129c52c8a0e66559306ac0bf1e276c24336a8f3d9ff565eded88e6166bffb"
+    },
+    "exception_diagnosis.json": {
+      "bytes": 104236,
+      "sha256": "872d4f5bdeaae53d3ef85a9b8bf572bdfb8a95f73af81241c917568a5215f482"
+    },
+    "final_qa.py": {
+      "bytes": 2580,
+      "sha256": "82bbc6fa0108f3b8a40e3495a070e6738ce8f1ca263511e31a71e51b02603b37"
+    },
+    "fold_provenance.json": {
+      "bytes": 3578,
+      "sha256": "bb6abb7406767518ee37164c8a7b0214463fd4dacdb09926c7b4da2f76db300c"
+    },
+    "historical_fold_recheck.json": {
+      "bytes": 2803,
+      "sha256": "d35182cb3b9fa2e9b8784afa01c4989feaabf4f3beae178d7b79a883771eaf7e"
+    },
+    "inputs.json": {
+      "bytes": 107338,
+      "sha256": "613bf7a6726a606dd8510520d658d73568874d1969d957ff1cc2e9c7f0f4a410"
+    },
+    "inspect_sources.py": {
+      "bytes": 2681,
+      "sha256": "c7403597429533f3edea636d7658ae7325971f84d3ae97cd843e879371994958"
+    },
+    "member_results.csv": {
+      "bytes": 204916,
+      "sha256": "9c6a1b787361d48b12f8b9fb0a32be8dc14b956fb2420e0fb87e5b901e1bc317"
+    },
+    "REPORT.md": {
+      "bytes": 11993,
+      "sha256": "1bf4729532afd9f3551d6c2e1ac254bcf715c1091fa5a695efb337bb781010b4"
+    },
+    "sensitivity_checks.json": {
+      "bytes": 11574,
+      "sha256": "ef27f41ff7854581e765d4c9c4f7d5af9115fcb444683f051b88df0d7a9dd4f3"
+    },
+    "sensitivity_checks.py": {
+      "bytes": 2317,
+      "sha256": "6fbe8ed6eb7617ad354a31972bb2d95b91d9ef0b9dc820de286b7b5eda2557ae"
+    },
+    "summarize_verify.py": {
+      "bytes": 9618,
+      "sha256": "3f0f51c28cbd8af989e73a4cc726a4da425319fbc65522cf95b17f01c543a69a"
+    },
+    "summary.json": {
+      "bytes": 23267,
+      "sha256": "cb8f43977b6a83fbc1db59f62a0a0ec7753d6cba6265ceaf7d2cca102e51cfaf"
+    },
+    "verification.json": {
+      "bytes": 1741,
+      "sha256": "4d3d101b7608aae5caf85fcb421c3c2ca65bf10ef226aa0d38c1caf352d3e44f"
+    },
+    "wolfram_benchmark.json": {
+      "bytes": 1295,
+      "sha256": "3a3f5998eaa1c2563910475299589a15687747bb10f8ce37dd8d06548811bb00"
+    },
+    "wolfram_check.wl": {
+      "bytes": 2922,
+      "sha256": "9c8eeb694d5187850aac60d8beb6dbc2e82089e1412f3e355d723982f10bfd7e"
+    },
+    "wolfram_endpoints.json": {
+      "bytes": 55831,
+      "sha256": "438ffef1d2d5681a8de6d22a702cc35ff0364738f10a64d1d5630008a91056c5"
+    },
+    "wolfram_endpoints.wl": {
+      "bytes": 2451,
+      "sha256": "2c0c89362c67d0e7b988a0f0f355587cbeca084fd2ff64dbdff751aa9be912dc"
+    }
+  },
+  "excluded": [
+    "artifact_manifest.json (self)",
+    "final_qa.json (records this verification)"
+  ]
+}

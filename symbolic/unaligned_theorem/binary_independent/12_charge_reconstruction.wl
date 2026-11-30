@@ -1,0 +1,1 @@
+ClearAll[q0,q1,q2,p0,p1,p2,zr,zi,f1r,f1i,f2r,f2i]; rec={q0->Sqrt[2](zr/2+f1i),q1->Sqrt[2](3zi/2-f1r),q2->2Sqrt[2]f2r,p0->Sqrt[2](f1r+zi/2),p1->Sqrt[2](f1i/3-zr/2),p2->-Sqrt[2]f2i}; invcheck=Simplify[{(q0-3p1+I(q1+p0))/(2Sqrt[2])-(zr+I zi),((-q1+3p0)/2+3I(q0+p1)/2)/(2Sqrt[2])-(f1r+I f1i),(q2-2I p2)/(2Sqrt[2])-(f2r+I f2i)}/.rec]; invcheck

@@ -1,0 +1,178 @@
+{
+  "crossings": [
+    {
+      "order": 12,
+      "width": 1.4,
+      "extremal_logu_cutoff": -105,
+      "observable": "E_S",
+      "relative_tolerance": 0.01,
+      "k": 4.620464660322158e-08,
+      "theta": 4.6204223832196884e-08,
+      "k_scan_bracket": [
+        3.162277660168379e-08,
+        1e-07
+      ],
+      "fractional_error_at_root": 0.010000000000358389
+    },
+    {
+      "order": 12,
+      "width": 1.4,
+      "extremal_logu_cutoff": -105,
+      "observable": "E_S",
+      "relative_tolerance": 0.001,
+      "k": 2.0007799111119074e-09,
+      "theta": 2.0007724939067083e-09,
+      "k_scan_bracket": [
+        1e-09,
+        3.1622776601683795e-09
+      ],
+      "fractional_error_at_root": 0.0009999999992864606
+    },
+    {
+      "order": 12,
+      "width": 1.4,
+      "extremal_logu_cutoff": -105,
+      "observable": "E_F",
+      "relative_tolerance": 0.01,
+      "k": 8.572815692617566e-08,
+      "theta": 8.572721624810737e-08,
+      "k_scan_bracket": [
+        3.162277660168379e-08,
+        1e-07
+      ],
+      "fractional_error_at_root": 0.010000000038833834
+    },
+    {
+      "order": 12,
+      "width": 1.4,
+      "extremal_logu_cutoff": -105,
+      "observable": "E_F",
+      "relative_tolerance": 0.001,
+      "k": 3.705242640477603e-09,
+      "theta": 3.7052262586860856e-09,
+      "k_scan_bracket": [
+        3.1622776601683795e-09,
+        1e-08
+      ],
+      "fractional_error_at_root": 0.0010000000010244037
+    },
+    {
+      "order": 12,
+      "width": 1.4,
+      "extremal_logu_cutoff": -105,
+      "observable": "U",
+      "relative_tolerance": 0.01,
+      "k": 4.398260255590284e-08,
+      "theta": 4.398220586604451e-08,
+      "k_scan_bracket": [
+        3.162277660168379e-08,
+        1e-07
+      ],
+      "fractional_error_at_root": 0.009999999999988907
+    },
+    {
+      "order": 12,
+      "width": 1.4,
+      "extremal_logu_cutoff": -105,
+      "observable": "U",
+      "relative_tolerance": 0.001,
+      "k": 1.6467109212727031e-09,
+      "theta": 1.6467051469678316e-09,
+      "k_scan_bracket": [
+        1e-09,
+        3.1622776601683795e-09
+      ],
+      "fractional_error_at_root": 0.00100000000002054
+    },
+    {
+      "order": 16,
+      "width": 0.86,
+      "extremal_logu_cutoff": -118,
+      "observable": "E_S",
+      "relative_tolerance": 0.01,
+      "k": 4.620464657458375e-08,
+      "theta": 4.6204223803559394e-08,
+      "k_scan_bracket": [
+        3.162277660168379e-08,
+        1e-07
+      ],
+      "fractional_error_at_root": 0.009999999999276588
+    },
+    {
+      "order": 16,
+      "width": 0.86,
+      "extremal_logu_cutoff": -118,
+      "observable": "E_S",
+      "relative_tolerance": 0.001,
+      "k": 2.0007799077756357e-09,
+      "theta": 2.0007724905704527e-09,
+      "k_scan_bracket": [
+        1e-09,
+        3.1622776601683795e-09
+      ],
+      "fractional_error_at_root": 0.001000000003689605
+    },
+    {
+      "order": 16,
+      "width": 0.86,
+      "extremal_logu_cutoff": -118,
+      "observable": "E_F",
+      "relative_tolerance": 0.01,
+      "k": 8.572815689795846e-08,
+      "theta": 8.572721621989057e-08,
+      "k_scan_bracket": [
+        3.162277660168379e-08,
+        1e-07
+      ],
+      "fractional_error_at_root": 0.010000000038835388
+    },
+    {
+      "order": 16,
+      "width": 0.86,
+      "extremal_logu_cutoff": -118,
+      "observable": "E_F",
+      "relative_tolerance": 0.001,
+      "k": 3.7052426294976837e-09,
+      "theta": 3.7052262477062287e-09,
+      "k_scan_bracket": [
+        3.1622776601683795e-09,
+        1e-08
+      ],
+      "fractional_error_at_root": 0.001000000001030843
+    },
+    {
+      "order": 16,
+      "width": 0.86,
+      "extremal_logu_cutoff": -118,
+      "observable": "U",
+      "relative_tolerance": 0.01,
+      "k": 4.3982602556135274e-08,
+      "theta": 4.398220586627694e-08,
+      "k_scan_bracket": [
+        3.162277660168379e-08,
+        1e-07
+      ],
+      "fractional_error_at_root": 0.009999999999979803
+    },
+    {
+      "order": 16,
+      "width": 0.86,
+      "extremal_logu_cutoff": -118,
+      "observable": "U",
+      "relative_tolerance": 0.001,
+      "k": 1.6467109212320148e-09,
+      "theta": 1.6467051469271437e-09,
+      "k_scan_bracket": [
+        1e-09,
+        3.1622776601683795e-09
+      ],
+      "fractional_error_at_root": 0.0009999999999923403
+    }
+  ],
+  "scan_log10k": [
+    -12,
+    -4
+  ],
+  "scan_interval_dex": 0.5,
+  "runtime_s": 12.937537500023609
+}

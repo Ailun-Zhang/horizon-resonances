@@ -1,0 +1,941 @@
+{
+ "all_passed": true,
+ "checks": [
+  {
+   "quantity": "Table 3 row bicubic (+ number of representatives)",
+   "manuscript": "App. E, Table 3",
+   "computed": "(63, 9, 35, 62, 0, 117, 185)",
+   "quoted": "(63, 9, 35, 62, 0, 117, 185)",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "quantity": "bicubic: 300 charge vectors x 8 starts, 65 digits",
+   "manuscript": "App. E.2",
+   "computed": "(300, 8, 65)",
+   "quoted": "(300, 8, 65)",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "quantity": "Table 3 row degree18 (+ number of representatives)",
+   "manuscript": "App. E, Table 3",
+   "computed": "(0, 42, 38, 17, 0, 102, 309)",
+   "quoted": "(0, 42, 38, 17, 0, 102, 309)",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "quantity": "degree18: 300 charge vectors x 8 starts, 65 digits",
+   "manuscript": "App. E.2",
+   "computed": "(300, 8, 65)",
+   "quoted": "(300, 8, 65)",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "quantity": "Table 3 row degree8 (+ number of representatives)",
+   "manuscript": "App. E, Table 3",
+   "computed": "(150, 0, 0, 40, 18, 92, 208)",
+   "quoted": "(150, 0, 0, 40, 18, 92, 208)",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "quantity": "degree8: 300 charge vectors x 8 starts, 65 digits",
+   "manuscript": "App. E.2",
+   "computed": "(300, 8, 65)",
+   "quoted": "(300, 8, 65)",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "quantity": "Table 3 row degree12 (+ number of representatives)",
+   "manuscript": "App. E, Table 3",
+   "computed": "(161, 0, 0, 31, 16, 92, 208)",
+   "quoted": "(161, 0, 0, 31, 16, 92, 208)",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "quantity": "degree12: 300 charge vectors x 8 starts, 65 digits",
+   "manuscript": "App. E.2",
+   "computed": "(300, 8, 65)",
+   "quoted": "(300, 8, 65)",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "quantity": "max relative metric-gradient residual",
+   "manuscript": "search record (not printed)",
+   "computed": "9.9e-53",
+   "quoted": "<= 1e-52",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "quantity": "retained initial attempts",
+   "manuscript": "search record (not printed)",
+   "computed": "9600",
+   "quoted": "9600",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "quantity": "bicubic: min c_min",
+   "manuscript": "App. E.2; Sec. 5 (2e-4)",
+   "computed": "0.000234345",
+   "quoted": "0.000234345",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "quantity": "bicubic: max c_min",
+   "manuscript": "App. E.2; Sec. 5 (0.985)",
+   "computed": "0.985402",
+   "quoted": "0.985402",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "quantity": "bicubic: median c_min",
+   "manuscript": "App. E.2",
+   "computed": "0.401310",
+   "quoted": "0.401310",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "quantity": "degree18: min c_min",
+   "manuscript": "App. E.2; Sec. 5 (2e-4)",
+   "computed": "0.000282937",
+   "quoted": "0.000282937",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "quantity": "degree18: max c_min",
+   "manuscript": "App. E.2; Sec. 5 (0.985)",
+   "computed": "0.984636",
+   "quoted": "0.984636",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "quantity": "degree18: median c_min",
+   "manuscript": "App. E.2",
+   "computed": "0.678285",
+   "quoted": "0.678285",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "quantity": "strict unaligned minima",
+   "manuscript": "Sec. 5; App. E.2",
+   "computed": "73",
+   "quoted": "73",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "quantity": "|c-1| of the unit exponent at the 73 minima",
+   "manuscript": "record (App. E.2 states the unit exponent)",
+   "computed": "6.08e-54",
+   "quoted": "<= 7e-54",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "quantity": "each minimum: three noninteger exponents and 0<c_min<1",
+   "manuscript": "App. E.2; Sec. 4 theorem",
+   "computed": "True",
+   "quoted": "True",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "quantity": "integer-dilated stationary representatives",
+   "manuscript": "App. E.2 (910)",
+   "computed": "910",
+   "quoted": "910",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "quantity": "all dilated representatives have y_a >= 3 and D >= 30",
+   "manuscript": "App. E.2",
+   "computed": "True",
+   "quoted": "True",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "quantity": "strict unaligned minima in the dilated inventory",
+   "manuscript": "App. E.2",
+   "computed": "73",
+   "quoted": "73",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "quantity": "largest undilated volume of the 73 minima (rounded)",
+   "manuscript": "App. E.2 (volumes up to 6.6)",
+   "computed": "6.6",
+   "quoted": "6.6",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "quantity": "median undilated min_a y_a",
+   "manuscript": "App. E.2 (0.27)",
+   "computed": "0.27",
+   "quoted": "0.27",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "quantity": "dilation factors L",
+   "manuscript": "App. E.2 (3 <= L <= 167)",
+   "computed": "3-167",
+   "quoted": "3-167",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "quantity": "dilated min_a y_a >= 3.0",
+   "manuscript": "App. E.2",
+   "computed": "3.005",
+   "quoted": ">= 3.0",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "quantity": "dilated D: minimum",
+   "manuscript": "App. E.2 (98)",
+   "computed": "98.",
+   "quoted": "98",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "quantity": "dilated D: maximum",
+   "manuscript": "App. E.2 (1.2e4)",
+   "computed": "1.2e+4",
+   "quoted": "1.2e4",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "quantity": "dilated D: median",
+   "manuscript": "App. E.2 (630)",
+   "computed": "6.3e+2",
+   "quoted": "630",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "quantity": "B-U: coordinates (charges x L=10)",
+   "manuscript": "App. E.2",
+   "computed": "['5.007982', '-5.608327', '4.911028', '3.425326']",
+   "quoted": "['5.007982', '-5.608327', '4.911028', '3.425326']",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "quantity": "B-U: D",
+   "manuscript": "App. E.2",
+   "computed": "210.349614",
+   "quoted": "210.349614",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "quantity": "B-U: Q^2",
+   "manuscript": "App. E.2",
+   "computed": "19012.696630",
+   "quoted": "19012.696630",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "quantity": "B-U: exponent spectrum",
+   "manuscript": "App. E.2, eqs. (E.2)-(E.3); Sec. 5 (B-U to 6 decimals)",
+   "computed": "['0.2367652142954', '0.5325677191524', '1.0', '1.761248061965']",
+   "quoted": "['0.236765214295', '0.532567719152', '1', '1.761248061965']",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "quantity": "18-U: coordinates (charges x L=6)",
+   "manuscript": "App. E.2",
+   "computed": "['-1.779866', '6.652279', '3.594352', '4.129435']",
+   "quoted": "['-1.779866', '6.652279', '3.594352', '4.129435']",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "quantity": "18-U: D",
+   "manuscript": "App. E.2",
+   "computed": "180.325500",
+   "quoted": "180.325500",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "quantity": "18-U: Q^2",
+   "manuscript": "App. E.2",
+   "computed": "30590.152479",
+   "quoted": "30590.152479",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "quantity": "18-U: exponent spectrum",
+   "manuscript": "App. E.2, eqs. (E.2)-(E.3); Sec. 5 (B-U to 6 decimals)",
+   "computed": "['0.1870464548191', '1.0', '1.370175592003', '3.076195687953']",
+   "quoted": "['0.187046454819', '1', '1.370175592003', '3.076195687953']",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "quantity": "B-U spectrum to six decimals",
+   "manuscript": "Sec. 5",
+   "computed": "['0.236765', '0.532568', '1.000000', '1.761248']",
+   "quoted": "['0.236765', '0.532568', '1.000000', '1.761248']",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "quantity": "B-A and 18-A: Q^2, D and spectrum {0,1,1,2}",
+   "manuscript": "App. E.2",
+   "computed": "[(384, 192, [0, 2, 2, 6]), (175500, 175.5, [0, 2, 2, 6])]",
+   "quoted": "(384,192), (175500,175.5)",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "quantity": "B-A: kappa/V* = 1/3 (eqs. (E.6), (E.8))",
+   "manuscript": "App. E.2-E.3",
+   "computed": "0.333333333333",
+   "quoted": "1/3",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "quantity": "18-A: kappa/V*",
+   "manuscript": "App. E.2",
+   "computed": "0.246402",
+   "quoted": "0.246402",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "quantity": "18-A charge chart check p0 = a v(3+v^2)/(1-v^2) with a = 6, v = 2",
+   "manuscript": "App. E.3",
+   "computed": "-28.0",
+   "quoted": "-28",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "quantity": "aligned non-BPS Z!=0 points with spectrum {0,1,1,2}",
+   "manuscript": "Sec. 5; Table 3 caption",
+   "computed": "114",
+   "quoted": "114",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "quantity": "unaligned points (none with that spectrum)",
+   "manuscript": "Sec. 5; Table 3 caption",
+   "computed": "(301, 0)",
+   "quoted": "(301, 0)",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "quantity": "st^2-type control points with that spectrum, not aligned in the cubic frame",
+   "manuscript": "Table 3 caption",
+   "computed": "311",
+   "quoted": "311",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "quantity": "bicubic exterior: fitted decay exponent",
+   "manuscript": "Table 4; Sec. 5",
+   "computed": "0.2367655",
+   "quoted": "0.2367655",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "quantity": "bicubic exterior: regression standard error",
+   "manuscript": "App. E.5",
+   "computed": "5.7e-9",
+   "quoted": "5.7e-9",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "quantity": "bicubic exterior: tidal slope",
+   "manuscript": "App. E.5",
+   "computed": "-1.526469",
+   "quoted": "-1.526469",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "quantity": "bicubic: 2c-2 from the attractor spectrum",
+   "manuscript": "App. E.5",
+   "computed": "-1.526470",
+   "quoted": "-1.526470",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "quantity": "bicubic exterior: domain in s",
+   "manuscript": "Table 4",
+   "computed": "(-18.0, 65.0)",
+   "quoted": "(-18.0, 65.0)",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "quantity": "bicubic exterior: constraint residual",
+   "manuscript": "Table 4 (< 6e-13)",
+   "computed": "5.8e-13",
+   "quoted": "<= 6e-13",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "quantity": "bicubic exterior: equation residual",
+   "manuscript": "Table 4 (3.0e-10)",
+   "computed": "3.0e-10",
+   "quoted": "3.0e-10",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "quantity": "bicubic exterior: asymptotic moduli (undilated frame)",
+   "manuscript": "App. E.5",
+   "computed": "['0.512', '-0.563', '0.492', '0.362']",
+   "quoted": "['0.512', '-0.563', '0.492', '0.362']",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "quantity": "degree18 exterior: fitted decay exponent",
+   "manuscript": "Table 4; Sec. 5",
+   "computed": "0.1870445",
+   "quoted": "0.1870445",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "quantity": "degree18 exterior: regression standard error",
+   "manuscript": "App. E.5",
+   "computed": "3.3e-8",
+   "quoted": "3.3e-8",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "quantity": "degree18 exterior: tidal slope",
+   "manuscript": "App. E.5",
+   "computed": "-1.625913",
+   "quoted": "-1.625913",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "quantity": "degree18: 2c-2 from the attractor spectrum",
+   "manuscript": "App. E.5",
+   "computed": "-1.625907",
+   "quoted": "-1.625907",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "quantity": "degree18 exterior: domain in s",
+   "manuscript": "Table 4",
+   "computed": "(-18.0, 65.0)",
+   "quoted": "(-18.0, 65.0)",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "quantity": "degree18 exterior: constraint residual",
+   "manuscript": "Table 4 (< 6e-13)",
+   "computed": "5.93e-13",
+   "quoted": "<= 6e-13",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "quantity": "degree18 exterior: equation residual",
+   "manuscript": "Table 4 (3.0e-10)",
+   "computed": "3.0e-10",
+   "quoted": "3.0e-10",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "quantity": "degree18 exterior: asymptotic moduli (undilated frame)",
+   "manuscript": "App. E.5",
+   "computed": "['-0.291', '1.124', '0.563', '0.717']",
+   "quoted": "['-0.291', '1.124', '0.563', '0.717']",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "quantity": "bicubic: window systematic |c[40,55]-c[35,48]|",
+   "manuscript": "Table 4 (+-8e-7)",
+   "computed": "7.64e-7",
+   "quoted": "<= 8e-7",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "quantity": "bicubic: attractor exponent lies inside the quoted band",
+   "manuscript": "Table 4",
+   "computed": "-2.86e-7",
+   "quoted": "|.| <= 8e-7",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "quantity": "bicubic: Sec. 5 value 0.236766 +- 1e-6 contains fit and attractor exponent",
+   "manuscript": "Sec. 5",
+   "computed": "0.236765",
+   "quoted": "0.236766",
+   "passed": true,
+   "note": "fitted value to six decimals is 0.236765 (Sec. 5 rounds the 7-decimal Table 4 value)"
+  },
+  {
+   "quantity": "degree18: window systematic |c[40,55]-c[35,48]|",
+   "manuscript": "Table 4 (+-4e-6)",
+   "computed": "3.73e-6",
+   "quoted": "<= 4e-6",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "quantity": "degree18: attractor exponent lies inside the quoted band",
+   "manuscript": "Table 4",
+   "computed": "1.95e-6",
+   "quoted": "|.| <= 4e-6",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "quantity": "degree18: Sec. 5 value 0.187045 +- 4e-6 contains fit and attractor exponent",
+   "manuscript": "Sec. 5",
+   "computed": "0.187045",
+   "quoted": "0.187045",
+   "passed": true,
+   "note": "fitted value to six decimals is 0.187045"
+  },
+  {
+   "quantity": "B-A: decay power on [400,900]",
+   "manuscript": "Table 4; App. E.5",
+   "computed": "0.5014",
+   "quoted": "0.5014",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "quantity": "B-A: decay power on [100,400]",
+   "manuscript": "App. E.5",
+   "computed": "0.5038",
+   "quoted": "0.5038",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "quantity": "B-A: regression error on [400,900]",
+   "manuscript": "record (not printed)",
+   "computed": "2.1e-6",
+   "quoted": "2.1e-6",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "quantity": "B-A: r^2 s^3 (-R''/R) at s=900",
+   "manuscript": "App. E.5 (0.17538 -> 3/16)",
+   "computed": "0.17538",
+   "quoted": "0.17538",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "quantity": "B-A: constraint residual (absolute)",
+   "manuscript": "Table 4",
+   "computed": "2.29e-14",
+   "quoted": "2.29e-14",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "quantity": "B-A: equation residual",
+   "manuscript": "Table 4 (< 1.0e-11)",
+   "computed": "9.98e-12",
+   "quoted": "<= 1.0e-11",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "quantity": "B-A: domain in s",
+   "manuscript": "Table 4",
+   "computed": "(-16.0, 1000.0)",
+   "quoted": "(-16.0, 1000.0)",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "quantity": "B-A: two finest solutions differ by",
+   "manuscript": "App. E.5 (< 8e-11)",
+   "computed": "7.55e-11",
+   "quoted": "<= 8e-11",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "quantity": "B-A: comparison points through s = 400",
+   "manuscript": "App. E.5",
+   "computed": "(20002, 400)",
+   "quoted": "(20002, 400)",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "quantity": "B-A: singular values of the moduli map",
+   "manuscript": "App. E.5",
+   "computed": "['0.91019', '0.49979', '0.48304', '0.23665']",
+   "quoted": "['0.91019', '0.49979', '0.48304', '0.23665']",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "quantity": "B-A: asymptotic moduli (x 4 to the quoted frame)",
+   "manuscript": "App. E.5",
+   "computed": "['1.20', '-0.96', '4.40', '4.32']",
+   "quoted": "['1.20', '-0.96', '4.40', '4.32']",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "quantity": "epsilon_alpha' (bicubic, chi=-162)",
+   "manuscript": "App. E.6",
+   "computed": "-0.392527818480",
+   "quoted": "-0.392527818480",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "quantity": "epsilon_alpha' (degree 18, chi=-540)",
+   "manuscript": "App. E.6",
+   "computed": "-1.308426061598",
+   "quoted": "-1.308426061598",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "quantity": "Table 5: all ten corrected spectra (six decimals)",
+   "manuscript": "App. E.6, Table 5; Sec. 5 (c0 = 0.0058 at D=100)",
+   "computed": "0 mismatching rows",
+   "quoted": "0",
+   "passed": true,
+   "note": "[]"
+  },
+  {
+   "quantity": "bicubic D=30 and degree-18 D=100 D0-D4 spectra agree to 12 digits",
+   "manuscript": "Table 5 caption",
+   "computed": "True",
+   "quoted": "True",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "quantity": "D0-D4 zero exponents at classical D=10",
+   "manuscript": "App. E.6",
+   "computed": "['0.048183', '0.114216']",
+   "quoted": "['0.048183', '0.114216']",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "quantity": "largest spectral shifts, B-U and 18-U families at D=100",
+   "manuscript": "App. E.6 (0.00580, 0.02330); Sec. 5 (0.006, 0.023)",
+   "computed": "['0.00580', '0.02330']",
+   "quoted": "['0.00580', '0.02330']",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "quantity": "18-U ray at classical D=10: fold fraction",
+   "manuscript": "App. E.6",
+   "computed": "0.409604188683",
+   "quoted": "0.409604188683",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "quantity": "displaced degree-18 minimum at classical D=100: point, volume, spectrum",
+   "manuscript": "App. E.6; Sec. 5 (0.041)",
+   "computed": "(['0.345162', '-0.985718', '2.807301', '3.695468'], '96.04', ['0.040598', '0.978107', '1.047994', '2.054022'])",
+   "quoted": "(0.345162,-0.985718;2.807301,3.695468), 96.04, (0.040598,...)",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "quantity": "survivors at D>=100 and D>=1000",
+   "manuscript": "App. E.6; Sec. 5 (72/73; 73/73)",
+   "computed": "{('bicubic', 100): (35, 35), ('bicubic', 1000): (35, 35), ('degree18', 100): (37, 38), ('degree18', 1000): (38, 38)}",
+   "quoted": "bicubic 35/35, 35/35; degree18 37/38, 38/38",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "quantity": "folds / unresolved continuations",
+   "manuscript": "App. E.6",
+   "computed": "0",
+   "quoted": "0",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "quantity": "max |shift of c_min|, bicubic, D>=100",
+   "manuscript": "App. E.6 (0.0053)",
+   "computed": "0.0053",
+   "quoted": "0.0053",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "quantity": "max |shift of c_min|, degree 18, D>=100",
+   "manuscript": "App. E.6 (0.060); Sec. 5 (< 0.06)",
+   "computed": "0.060",
+   "quoted": "0.060",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "quantity": "median |shift of c_min|, bicubic, D>=100",
+   "manuscript": "App. E.6 (0.0021)",
+   "computed": "0.0021",
+   "quoted": "0.0021",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "quantity": "median |shift of c_min|, degree 18, D>=100",
+   "manuscript": "App. E.6 (0.0084)",
+   "computed": "0.0084",
+   "quoted": "0.0084",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "quantity": "max |shift of c_min|, bicubic, D>=1000",
+   "manuscript": "App. E.6 (below 0.00056)",
+   "computed": "0.000553",
+   "quoted": "<= 0.00056",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "quantity": "max |shift of c_min|, degree 18, D>=1000",
+   "manuscript": "App. E.6 (below 0.0087); Sec. 5 (0.009)",
+   "computed": "0.00865",
+   "quoted": "<= 0.0087",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "quantity": "exception: classical c_min",
+   "manuscript": "App. E.6 (2.8e-4); Sec. 5 (3e-4)",
+   "computed": "0.00028",
+   "quoted": "2.8e-4",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "quantity": "exception: stability exchange at 53% of the correction",
+   "manuscript": "App. E.6",
+   "computed": "0.5345",
+   "quoted": "0.53",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "quantity": "B-U: c2.y/(6Q^2)",
+   "manuscript": "App. E.6; Sec. 5",
+   "computed": "0.0026",
+   "quoted": "2.6e-3",
+   "passed": true,
+   "note": "c2.J from the literature"
+  },
+  {
+   "quantity": "B-U: |epsilon_alpha'|/D",
+   "manuscript": "App. E.6; Sec. 5",
+   "computed": "0.0019",
+   "quoted": "1.9e-3",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "quantity": "18-U: c2.y/(6Q^2)",
+   "manuscript": "App. E.6; Sec. 5",
+   "computed": "0.0028",
+   "quoted": "2.8e-3",
+   "passed": true,
+   "note": "c2.J from the literature"
+  },
+  {
+   "quantity": "18-U: |epsilon_alpha'|/D",
+   "manuscript": "App. E.6; Sec. 5",
+   "computed": "0.0073",
+   "quoted": "7.3e-3",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "quantity": "B-A: c2.y/(6Q^2)",
+   "manuscript": "App. E.6; Sec. 5",
+   "computed": "0.125",
+   "quoted": "0.125",
+   "passed": true,
+   "note": "c2.J from the literature"
+  },
+  {
+   "quantity": "B-A: |epsilon_alpha'|/D",
+   "manuscript": "App. E.6; Sec. 5",
+   "computed": "0.0020",
+   "quoted": "2.0e-3",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "quantity": "18-A: c2.y/(6Q^2)",
+   "manuscript": "App. E.6; Sec. 5",
+   "computed": "0.00050",
+   "quoted": "5.0e-4",
+   "passed": true,
+   "note": "c2.J from the literature"
+  },
+  {
+   "quantity": "18-A: |epsilon_alpha'|/D",
+   "manuscript": "App. E.6; Sec. 5",
+   "computed": "0.0075",
+   "quoted": "7.5e-3",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "quantity": "largest instanton weight n_beta exp(-2 pi beta.y) at the representatives",
+   "manuscript": "App. E.6 (below 4e-6)",
+   "computed": "3.52e-6",
+   "quoted": "<= 4e-6",
+   "passed": true,
+   "note": "genus-zero GV invariants from the literature"
+  },
+  {
+   "quantity": "CY minima converted to the two-modulus family",
+   "manuscript": "App. D.5",
+   "computed": "73",
+   "quoted": "73",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "quantity": "family equations satisfied to",
+   "manuscript": "record (App. D.5: to numerical precision)",
+   "computed": "7.12e-53",
+   "quoted": "<= 8e-53",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "quantity": "eigenvalues agree with eq. (D.59) to",
+   "manuscript": "record (App. D.5: to numerical precision)",
+   "computed": "6.14e-53",
+   "quoted": "<= 7e-53",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "quantity": "constructed family points",
+   "manuscript": "App. D.5",
+   "computed": "112",
+   "quoted": "112",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "quantity": "constructed points: gradient residual",
+   "manuscript": "record (App. D.5: critical)",
+   "computed": "9.25e-86",
+   "quoted": "<= 1e-85",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "quantity": "strict unaligned minima of random cubics, n=3 and n=4",
+   "manuscript": "App. D.5 (832); Sec. 1",
+   "computed": "{3: 444, 4: 388}",
+   "quoted": "444 + 388 = 832",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "quantity": "all 832 refined at 70 digits with h_min < 2",
+   "manuscript": "App. D.5 (h_min < 2; digits in the record)",
+   "computed": "True",
+   "quoted": "True",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "quantity": "second implementation quotes 0.2367652143",
+   "manuscript": "App. E.5",
+   "computed": "True",
+   "quoted": "True",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "quantity": "second implementation quotes 5e-10",
+   "manuscript": "App. E.5",
+   "computed": "True",
+   "quoted": "True",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "quantity": "second implementation quotes 1.52646957",
+   "manuscript": "App. E.5 (printed rounded: -1.5264696)",
+   "computed": "True",
+   "quoted": "True",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "quantity": "second implementation quotes 1.2e-6",
+   "manuscript": "App. E.5",
+   "computed": "True",
+   "quoted": "True",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "quantity": "second implementation quotes 0.532567719152",
+   "manuscript": "App. E.5",
+   "computed": "True",
+   "quoted": "True",
+   "passed": true,
+   "note": ""
+  }
+ ]
+}

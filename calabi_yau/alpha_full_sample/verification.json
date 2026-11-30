@@ -1,0 +1,43 @@
+{
+  "status": "PASS",
+  "source_hashes_unchanged": {
+    "cy_core.py": true,
+    "correction_survey.py": true,
+    "alpha_fold.py": true,
+    "data/bicubic_certified.json": true,
+    "data/bicubic_alpha.json": true,
+    "data/degree18_certified.json": true,
+    "data/degree18_alpha.json": true,
+    "data/degree18_alpha_fold.json": true
+  },
+  "checks": {
+    "bicubic": {
+      "cases": 70,
+      "result_events": 70,
+      "superseded_events": 0,
+      "nodes": 3570,
+      "initial_attempt_nodes": 3570,
+      "source_members": 35,
+      "max_residual": "3.104826244847416392067689566315106086979833348640242274324542351110815e-57",
+      "max_exponent_identity_residual": "2.895610218941544978182224052613334513765654812170711961991037136641015e-69",
+      "max_shift_rounding_residual": "5.020000000005991789970428324829924621430600851708516631763258961945926e-70",
+      "rejected_attempts": 0
+    },
+    "degree18": {
+      "cases": 76,
+      "result_events": 77,
+      "superseded_events": 1,
+      "nodes": 3886,
+      "initial_attempt_nodes": 3870,
+      "source_members": 38,
+      "max_residual": "9.893635393573422089594383636607402684730365601460971437499937833782666e-56",
+      "max_exponent_identity_residual": "8.539927594407021615289769976520772729374164210482813698527431417837682e-69",
+      "max_shift_rounding_residual": "4.962999999999457767107145788466149804203721352509696427851172946792604e-70",
+      "rejected_attempts": 34
+    }
+  },
+  "total_cases": 146,
+  "total_nodes": 7456,
+  "coverage": "Every selected input at both thresholds; every accepted continuation node",
+  "interpretation": "High-precision numerical continuation; not an interval proof between nodes"
+}

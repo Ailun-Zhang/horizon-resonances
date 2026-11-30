@@ -1,0 +1,19 @@
+{
+  "kernel": "Wolfram Language 15.0.0 for Microsoft Windows (64-bit)",
+  "assumptions": ["c and t real", "0 < c < 1/2", "t > 1, real type-3 LegendreP",
+                  "0 < k < u < 1 and positive scalar metric in constraint check"],
+  "WronskianDerivativeResidual": 0,
+  "scalarPrototypeConstraintPropagationResidual": 0,
+  "stableADMMassDifferenceResidual": 0,
+  "legendreNumerics": {
+    "workingPrecision": 90,
+    "evaluationPoint": "10^20",
+    "columns": ["c", "alpha", "beta/alpha", "relative reflected-coefficient residual"],
+    "rows": [
+      ["0.187046454819", "0.91917377532545497928", "0.18263793575352986295", "-2.0171702126230351e-13"],
+      ["0.236765214295", "0.90917392741138851979", "0.24045893627809727749", "-2.1093100949974844e-11"],
+      ["0.125", "0.93719035308338841766", "0.12009054336114534981", "-6.0718075400313712e-16"]
+    ],
+    "gammaKernelRelativeResiduals": "zero to about 89 decimal digits at these three c"
+  }
+}

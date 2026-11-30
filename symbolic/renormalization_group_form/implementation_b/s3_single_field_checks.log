@@ -1,0 +1,8 @@
+(A) K^(3): odd coefficients k^1..k^7: [0, 0, 0, -8*eta3/945]
+    coefficient of beta^9 log(beta) y^4 : -16*eta3**2/11025 | paper Eq. (C.5): -16 eta3^2/11025 : True
+(B) half-integer exponents, Riccati recursion
+    c = 1/2: a_c = lambda/2 = 1/8  (paper: 1/8) True
+    c = 3/2: a_c = lambda/2 = 9/128  (paper: 9/128) True
+    c = 5/2: a_c = lambda/2 = 225/8192  (paper: 225/8192) True
+    c = 1/2 from the resonant forcing: (c/4)|X|^2 -> a = c/4 = 1/8
+ALL OK

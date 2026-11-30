@@ -1,0 +1,1 @@
+ClearAll[aa0,poly3]; poly3=Factor[(cp/(xx-2))/.p->Sqrt[3(1+aa0)/(4(1-2aa0))]]; {Collect[poly3,xx,Factor],Factor[poly3/.xx->0],Factor[poly3/.xx->2],Factor[Coefficient[poly3,xx,2]],Factor[Coefficient[poly3,xx,1]]}

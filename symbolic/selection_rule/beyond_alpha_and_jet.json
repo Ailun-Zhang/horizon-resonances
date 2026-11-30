@@ -1,0 +1,59 @@
+{
+  "alpha_constant": {
+    "H0": [
+      [
+        "2*(3*u**4 - 2*u**2*v**2 + 3*v**4)/(u**2 + v**2)**2",
+        "8*u*v*(u - v)*(u + v)/(u**2 + v**2)**2"
+      ],
+      [
+        "8*u*v*(u - v)*(u + v)/(u**2 + v**2)**2",
+        "2*(u**4 + 10*u**2*v**2 + v**4)/(u**2 + v**2)**2"
+      ]
+    ],
+    "point_derivative": [
+      "-u*v*(15*u**6 + 37*u**4*v**2 + 5*u**2*v**4 + 15*v**6)/(6*(u**2 + v**2)**4)",
+      "(9*u**8 + 15*u**6*v**2 - 17*u**4*v**4 - 3*u**2*v**6 - 12*v**8)/(6*(u**2 + v**2)**4)"
+    ],
+    "hslow_derivative": "15*(u - v)*(u + v)/(2*(u**2 + v**2))",
+    "hfast_derivative": "-15*(3*u**2 + v**2)/(2*(u**2 + v**2))",
+    "assumptions": "u,v real, u^2+v^2>0, epsilon small; charges fixed; attractor displacement included",
+    "no_first_order_fast_resonance": true,
+    "exact_assertions_passed": true
+  },
+  "general_prepotential_fifth_jet": {
+    "f": "-t^3+i*beta*(t-i)^5/120",
+    "charges": {
+      "q0": 1,
+      "p1": 1
+    },
+    "point": "t=i",
+    "Q2": "2",
+    "g": "3/4",
+    "gradient": [
+      "0",
+      "0"
+    ],
+    "Hessian": [
+      [
+        "18",
+        "0"
+      ],
+      [
+        "0",
+        "6"
+      ]
+    ],
+    "metric_first_derivatives": [
+      "0",
+      "-3/2"
+    ],
+    "Txyy": "-beta/2",
+    "Gamma": "-sqrt(3)*beta/90",
+    "Tttt": "beta/4 - 3*I/2",
+    "Tttbar": "3*I/2",
+    "C": "3/4",
+    "DC": "0",
+    "D2C": "-i*beta/8",
+    "exact_assertions_passed": true
+  }
+}

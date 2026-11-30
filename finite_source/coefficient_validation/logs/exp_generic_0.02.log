@@ -1,0 +1,123 @@
+exp_generic_0.02 0 n 148 s 7.0
+exp_generic_0.02 1 n 144 s 5.7
+exp_generic_0.02 2 n 144 s 5.3
+exp_generic_0.02 3 n 144 s 5.7
+exp_generic_0.02 4 n 144 s 5.4
+exp_generic_0.02 5 n 140 s 5.5
+exp_generic_0.02 6 n 140 s 5.0
+exp_generic_0.02 7 n 140 s 5.2
+exp_generic_0.02 8 n 140 s 5.3
+exp_generic_0.02 9 n 140 s 5.1
+exp_generic_0.02 10 n 136 s 4.8
+exp_generic_0.02 11 n 136 s 4.6
+exp_generic_0.02 12 n 136 s 4.6
+exp_generic_0.02 13 n 136 s 4.9
+exp_generic_0.02 14 n 132 s 4.3
+exp_generic_0.02 15 n 132 s 3.8
+exp_generic_0.02 16 n 132 s 4.1
+exp_generic_0.02 17 n 132 s 4.2
+exp_generic_0.02 18 n 128 s 3.7
+exp_generic_0.02 19 n 128 s 3.9
+exp_generic_0.02 20 n 128 s 4.0
+exp_generic_0.02 21 n 128 s 4.0
+exp_generic_0.02 22 n 124 s 3.8
+exp_generic_0.02 23 n 124 s 3.7
+exp_generic_0.02 24 n 124 s 3.7
+exp_generic_0.02 25 n 124 s 3.5
+exp_generic_0.02 26 n 124 s 3.7
+exp_generic_0.02 27 n 120 s 3.7
+exp_generic_0.02 28 n 120 s 3.2
+exp_generic_0.02 29 n 120 s 3.5
+exp_generic_0.02 30 n 120 s 3.7
+exp_generic_0.02 31 n 116 s 2.9
+exp_generic_0.02 32 n 116 s 3.0
+exp_generic_0.02 33 n 116 s 3.2
+exp_generic_0.02 34 n 116 s 3.1
+exp_generic_0.02 35 n 112 s 2.9
+exp_generic_0.02 36 n 112 s 3.0
+exp_generic_0.02 37 n 112 s 2.5
+exp_generic_0.02 38 n 112 s 2.7
+exp_generic_0.02 39 n 112 s 2.8
+exp_generic_0.02 40 n 112 s 3.0
+exp_generic_0.02 41 n 112 s 2.7
+exp_generic_0.02 42 n 112 s 2.6
+exp_generic_0.02 43 n 112 s 2.5
+exp_generic_0.02 44 n 112 s 2.9
+exp_generic_0.02 45 n 112 s 2.8
+exp_generic_0.02 46 n 112 s 3.0
+exp_generic_0.02 47 n 112 s 3.0
+{
+  "key": "exp_generic_0.02",
+  "refinement": {
+    "dn": 32,
+    "dps": 110,
+    "newton_tol": "1e-75"
+  },
+  "points": 48,
+  "fitted_points": 42,
+  "max_dF_fitted": "7.168877951811432636396343e-55",
+  "max_dS_fitted": "9.908690438348788355137780e-55",
+  "max_dtheta_fitted": "0",
+  "C_F_production": "-1.35282619723043361198353062597893016279759250471018737511329e-8",
+  "C_F_high": "-1.35282619723043371383777238676519519339381575463466366202283e-8",
+  "abs_change_C_F": "1.018542417607862650305962e-24",
+  "rel_change_C_F": "7.528996848915760460906478e-17",
+  "L1_gain_F": "2.519761100714425753819183e+31",
+  "propagated_bound_C_F": "1.806385979874375352722255e-23",
+  "C_S_production": "-1.35282619738627600495084588806998978707106388827075114902522e-8",
+  "C_S_high": "-1.35282619738627600495173720749222729902059104968288991479260e-8",
+  "abs_change_C_S": "8.913194222375119495271614e-30",
+  "rel_change_C_S": "6.588573047739488607831944e-22",
+  "L1_gain_S": "2.301358028521868605982630e+26",
+  "propagated_bound_C_S": "2.280344429243185761134374e-28",
+  "C_predicted": "-1.352826198318299626940923364834557158202527804150883674569403840526182787510669397552353124902656720214715100e-8",
+  "rel_discrepancy_high_vs_pred": "8.041431445188441827927351e-10",
+  "abs_C_F_high": "1.352826197230433713837772e-8",
+  "retried_indices": [],
+  "max_constraint_hi": "1.476745394819824062496217e-70",
+  "max_firstlaw_hi": "5.508693577867905920299243e-67",
+  "fits": {
+    "production_F": {
+      "C": "-1.35282619723043361198353062597893016279759250471018737511329e-8",
+      "L1_gain": "2.519761100714425753819183e+31",
+      "points": 42,
+      "columns": 37
+    },
+    "production_S": {
+      "C": "-1.35282619738627600495084588806998978707106388827075114902522e-8",
+      "L1_gain": "2.301358028521868605982630e+26",
+      "points": 42,
+      "columns": 36
+    },
+    "high_F": {
+      "C": "-1.35282619723043371383777238676519519339381575463466366202283e-8",
+      "L1_gain": "2.519761100714425753819183e+31",
+      "points": 42,
+      "columns": 37
+    },
+    "high_S": {
+      "C": "-1.35282619738627600495173720749222729902059104968288991479260e-8",
+      "L1_gain": "2.301358028521868605982630e+26",
+      "points": 42,
+      "columns": 36
+    },
+    "high_fixed_theta_F": {
+      "C": "-1.35282619723043371383777238676519519339381575463466366202283e-8",
+      "L1_gain": "2.519761100714425753819183e+31",
+      "points": 42,
+      "columns": 37
+    },
+    "high_fixed_theta_S": {
+      "C": "-1.35282619738627600495173720749222729902059104968288991479260e-8",
+      "L1_gain": "2.301358028521868605982630e+26",
+      "points": 42,
+      "columns": 36
+    }
+  },
+  "fixed_theta_change_C_F": "1.018542417607862650305962e-24",
+  "temperature_grid_effect_C_F": "0",
+  "fixed_theta_bound_holds_F": true,
+  "fixed_theta_change_C_S": "8.913194222375119495271614e-30",
+  "temperature_grid_effect_C_S": "0",
+  "fixed_theta_bound_holds_S": true
+}

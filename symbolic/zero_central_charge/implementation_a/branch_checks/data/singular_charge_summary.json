@@ -1,0 +1,22 @@
+{
+  "3": {
+    "cubics": 6,
+    "charges": 72,
+    "starts": 144,
+    "hits": 143,
+    "hit_charges": 72,
+    "strict_hits": 143,
+    "saddle_hits": 0,
+    "gamma_applicable": 0
+  },
+  "4": {
+    "cubics": 6,
+    "charges": 72,
+    "starts": 144,
+    "hits": 113,
+    "hit_charges": 62,
+    "strict_hits": 113,
+    "saddle_hits": 0,
+    "gamma_applicable": 0
+  }
+}

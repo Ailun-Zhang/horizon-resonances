@@ -1,0 +1,13 @@
+{
+  "attempts_done": 500,
+  "counts": {
+    "converged": 426,
+    "unaligned_strict": 387,
+    "number_h_below_2_1": 327,
+    "number_h_below_2_2": 37,
+    "line_search_stalled": 74,
+    "number_h_below_2_4": 23,
+    "saddle": 39
+  },
+  "elapsed": 2.2812812328338623
+}

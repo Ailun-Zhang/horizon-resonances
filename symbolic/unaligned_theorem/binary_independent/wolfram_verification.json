@@ -1,0 +1,19 @@
+{
+  "backend": "Wolfram Language 15.0 (local kernel), one isolated session",
+  "inputs": "Sequential files 01_geometry.wl through 14_radial_eigenvector_crosscheck.wl",
+  "assumptions": "All named shape and phase variables real; a in (-1,1/2); u^2+v^2=1; rho>0; generic a excludes 0 and -1/2",
+  "checks": {
+    "metric": "diag(3/4,1/2)",
+    "covariant_yukawa_derivative": "Only DC2222=i(4-27b^2)/8",
+    "generic_characteristic": "(h-2)P(h)",
+    "three_decisive_identity_residuals": [0,0,0],
+    "schur_trace_reduce": "positive for all -1<a<1/2",
+    "degenerate_characteristic": "h(h-2)^2(h-6)",
+    "degenerate_minimal_polynomial_identity": true,
+    "charge_inverse_residuals": [0,0,0],
+    "direct_potential_gradient": [0,0,0,0],
+    "direct_potential_V": "121/36",
+    "direct_potential_characteristic_residual": 0,
+    "direct_radial_eigenvector_residual": [0,0,0,0]
+  }
+}

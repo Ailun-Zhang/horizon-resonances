@@ -1,0 +1,413 @@
+{
+ "all_passed": true,
+ "checks": [
+  {
+   "quantity": "number of boundary sources",
+   "manuscript": "Sec. 3; App. H",
+   "computed": "22",
+   "quoted": "22",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "quantity": "temperatures per source",
+   "manuscript": "Sec. 3; App. H",
+   "computed": "[48]",
+   "quoted": "48",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "quantity": "accepted thermal points",
+   "manuscript": "App. H",
+   "computed": "1056",
+   "quoted": "1056",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "quantity": "temperature range",
+   "manuscript": "Sec. 3; App. H",
+   "computed": "[0.00100, 0.100]",
+   "quoted": "[1e-3, 1e-1]",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "quantity": "working precision (decimal digits)",
+   "manuscript": "Sec. 3; App. H",
+   "computed": "[80]",
+   "quoted": "80",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "quantity": "collocation intervals",
+   "manuscript": "App. H",
+   "computed": "80-208",
+   "quoted": "80-208",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "quantity": "max constraint residual",
+   "manuscript": "App. H",
+   "computed": "9.77E-51",
+   "quoted": "9.77e-51",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "quantity": "max first-law residual |dF/dk+S/(2pi) dtheta/dk|",
+   "manuscript": "App. H, eq. (H.6)",
+   "computed": "1.23E-47",
+   "quoted": "1.23e-47",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "quantity": "nonzero / protected predictions",
+   "manuscript": "Sec. 3; App. H",
+   "computed": "19/3",
+   "quoted": "19/3",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "quantity": "primary fit: temperatures in [0.001, 0.06]",
+   "manuscript": "App. H; Table 6 caption",
+   "computed": "['42']",
+   "quoted": "42",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "quantity": "primary F basis functions",
+   "manuscript": "App. H",
+   "computed": "['37']",
+   "quoted": "37",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "quantity": "L1 regression gain, primary F fit",
+   "manuscript": "App. H (about 1e31; 2.52e31)",
+   "computed": "2.52E+31",
+   "quoted": "2.52e31",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "quantity": "L1 regression gain, primary S fit (C units)",
+   "manuscript": "App. H",
+   "computed": "2.30E+26",
+   "quoted": "2.30e26",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "quantity": "largest L1 gain over all retained/stress fits",
+   "manuscript": "App. H",
+   "computed": "2.21E+37",
+   "quoted": "2.21e37",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "quantity": "max |C_F/C_pred-1| (19 nonzero sources)",
+   "manuscript": "App. H",
+   "computed": "1.26E-8",
+   "quoted": "1.26e-8",
+   "passed": true,
+   "note": "delayed_diagonal_0.05"
+  },
+  {
+   "quantity": "max |C_F/C_pred-1|, two digits",
+   "manuscript": "Sec. 3; Fig. 2(b)",
+   "computed": "1.3E-8",
+   "quoted": "1.3e-8",
+   "passed": true,
+   "note": "delayed_diagonal_0.05"
+  },
+  {
+   "quantity": "max |C_S/C_pred-1|",
+   "manuscript": "App. H",
+   "computed": "1.87E-8",
+   "quoted": "1.87e-8",
+   "passed": true,
+   "note": "delayed_diagonal_0.05"
+  },
+  {
+   "quantity": "max |C_S/C_pred-1|, two digits",
+   "manuscript": "Sec. 3",
+   "computed": "1.9E-8",
+   "quoted": "1.9e-8",
+   "passed": true,
+   "note": "delayed_diagonal_0.05"
+  },
+  {
+   "quantity": "max |C_F-C_S|/|C_pred|",
+   "manuscript": "App. H",
+   "computed": "6.05E-9",
+   "quoted": "6.05e-9",
+   "passed": true,
+   "note": "delayed_diagonal_0.05"
+  },
+  {
+   "quantity": "largest relative envelope (%)",
+   "manuscript": "App. H",
+   "computed": "4.11",
+   "quoted": "4.11",
+   "passed": true,
+   "note": "delayed_diagonal_0.05"
+  },
+  {
+   "quantity": "largest relative envelope, rounded (%)",
+   "manuscript": "Sec. 3; Fig. 2(b)",
+   "computed": "4",
+   "quoted": "4",
+   "passed": true,
+   "note": "delayed_diagonal_0.05"
+  },
+  {
+   "quantity": "envelope of every other nonzero source (%)",
+   "manuscript": "Sec. 3",
+   "computed": "0.326",
+   "quoted": "<= 0.4",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "quantity": "protected model bound max(|C_F|, envelope)",
+   "manuscript": "App. H",
+   "computed": "2.84E-9",
+   "quoted": "2.84e-9",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "quantity": "protected model bound",
+   "manuscript": "Sec. 3 (within 3e-9)",
+   "computed": "2.84E-9",
+   "quoted": "<= 3e-9",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "quantity": "Table 6: all 22 rows x 4 columns at printed precision",
+   "manuscript": "App. H, Table 6",
+   "computed": "0 mismatching cells",
+   "quoted": "0",
+   "passed": true,
+   "note": "[]"
+  },
+  {
+   "quantity": "axis: first epsilon with quartic truncation error > 1%",
+   "manuscript": "App. H",
+   "computed": "0.12",
+   "quoted": "0.12",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "quantity": "axis quartic truncation at 0.3 (%)",
+   "manuscript": "App. H",
+   "computed": "12.36",
+   "quoted": "12.36",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "quantity": "axis with sixth-order term at 0.3 (%)",
+   "manuscript": "App. H",
+   "computed": "0.707",
+   "quoted": "0.707",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "quantity": "generic quartic truncation at 0.02 (%)",
+   "manuscript": "App. H",
+   "computed": "3.35",
+   "quoted": "3.35",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "quantity": "generic quartic truncation at 0.3 (%)",
+   "manuscript": "App. H",
+   "computed": "52.36",
+   "quoted": "52.36",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "quantity": "fixed-order expression misses by more than 50% at 0.3",
+   "manuscript": "Sec. 3; Fig. 2(b)",
+   "computed": "52.36",
+   "quoted": "> 50",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "quantity": "delayed leading sixth-order coefficient",
+   "manuscript": "App. H (-0.2304 eps^6)",
+   "computed": "-0.2304",
+   "quoted": "-0.2304",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "quantity": "delayed truncation at 0.05 (%)",
+   "manuscript": "App. H",
+   "computed": "8.58",
+   "quoted": "8.58",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "quantity": "delayed truncation at 0.3 (%)",
+   "manuscript": "App. H",
+   "computed": "31.26",
+   "quoted": "31.26",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "quantity": "restricted-fit leading log^2 coefficient, axis 0.3",
+   "manuscript": "App. H",
+   "computed": "-1.36E-11",
+   "quoted": "-1.36e-11",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "quantity": "A_Ea(0.3), 38 digits",
+   "manuscript": "App. H, eq. (H.5)",
+   "computed": "0.31005940695317581180678244915206412311",
+   "quoted": "0.31005940695317581180678244915206412311",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "quantity": "order-100 vs order-140 series difference in A",
+   "manuscript": "App. H",
+   "computed": "1.38E-64",
+   "quoted": "1.38e-64",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "quantity": "refined series",
+   "manuscript": "App. H",
+   "computed": "['delayed_diagonal_0.05', 'delayed_diagonal_0.3', 'exp_axis_0.3', 'exp_generic_0.02', 't3_axis_0.3']",
+   "quoted": "D 0.05, D 0.3, Ea 0.3, Eg 0.02, P 0.3",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "quantity": "max |Delta F| over fitted temperatures",
+   "manuscript": "App. H (at most 2.5e-52)",
+   "computed": "2.50E-52",
+   "quoted": "<= 2.5e-52",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "quantity": "max |Delta S| over fitted temperatures",
+   "manuscript": "App. H (at most 3.8e-52)",
+   "computed": "3.74E-52",
+   "quoted": "<= 3.8e-52",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "quantity": "||w||_1 for C_F",
+   "manuscript": "App. H",
+   "computed": "2.52E+31",
+   "quoted": "2.52e31",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "quantity": "||w||_1 for C_S",
+   "manuscript": "App. H",
+   "computed": "2.30E+26",
+   "quoted": "2.30e26",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "quantity": "propagated bound on |Delta C_F|",
+   "manuscript": "App. H (6.3e-21)",
+   "computed": "6.3E-21",
+   "quoted": "6.3e-21",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "quantity": "propagated bound / |C_pred|",
+   "manuscript": "App. H and Sec. 3 (1.4e-15)",
+   "computed": "1.34E-15",
+   "quoted": "<= 1.4e-15",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "quantity": "actual relative change of C_F (nonzero predictions)",
+   "manuscript": "App. H (7.6e-17); Sec. 3 (<1e-16)",
+   "computed": "7.53E-17",
+   "quoted": "<= 7.6e-17",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "quantity": "protected coefficient change",
+   "manuscript": "App. H (3e-25)",
+   "computed": "3E-25",
+   "quoted": "3e-25",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "quantity": "refined central discrepancy reproduces maximum",
+   "manuscript": "App. H",
+   "computed": "1.26E-8",
+   "quoted": "1.26e-8",
+   "passed": true,
+   "note": "delayed_diagonal_0.05"
+  },
+  {
+   "quantity": "early-log coefficients / low-order analytic scale",
+   "manuscript": "App. H (7.1e-15)",
+   "computed": "7.09E-15",
+   "quoted": "<= 7.1e-15",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "quantity": "early-log coefficients / C_F (F units)",
+   "manuscript": "App. H (2e-9)",
+   "computed": "1.94E-9",
+   "quoted": "<= 2e-9",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "quantity": "max relative change of C_F with early logs",
+   "manuscript": "App. H (at most 8.3e-6)",
+   "computed": "0.00000822",
+   "quoted": "<= 8.3e-6",
+   "passed": true,
+   "note": ""
+  },
+  {
+   "quantity": "sources in the early-log refits",
+   "manuscript": "App. H",
+   "computed": "22",
+   "quoted": "22",
+   "passed": true,
+   "note": ""
+  }
+ ]
+}

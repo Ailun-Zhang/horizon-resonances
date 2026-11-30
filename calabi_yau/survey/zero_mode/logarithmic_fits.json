@@ -1,0 +1,43 @@
+{
+  "fits": {
+    "100-400": {
+      "log_f_constant": -0.1155058095015656,
+      "decay_power": 0.5037865179141122,
+      "s_shift": 25.765360897289188,
+      "fit_standard_errors": [
+        7.367063548746477e-05,
+        1.1341662221049581e-05,
+        0.005207674439763241
+      ],
+      "expected_decay_power": 0.5,
+      "max_abs_log_residual": 8.0494273485332e-05
+    },
+    "200-600": {
+      "log_f_constant": -0.12526990587426476,
+      "decay_power": 0.5023346982847482,
+      "s_shift": 24.900318634073376,
+      "fit_standard_errors": [
+        3.526572716135222e-05,
+        5.0649830740859315e-06,
+        0.003779270376800923
+      ],
+      "expected_decay_power": 0.5,
+      "max_abs_log_residual": 2.768708975464662e-05
+    },
+    "400-900": {
+      "log_f_constant": -0.13201826735257316,
+      "decay_power": 0.5013982630051885,
+      "s_shift": 23.984491578675865,
+      "fit_standard_errors": [
+        1.540212928893485e-05,
+        2.0646072001061497e-06,
+        0.0025770772349881445
+      ],
+      "expected_decay_power": 0.5,
+      "max_abs_log_residual": 6.862970145959935e-06
+    }
+  },
+  "warning": "Fit errors describe regression residuals in deterministic numerical samples; changing the fitting window measures finite-s model error. They are not statistical confidence intervals.",
+  "tidal_scaled_at_s900": 0.175375766362903,
+  "tidal_scaled_limit": 0.1875
+}

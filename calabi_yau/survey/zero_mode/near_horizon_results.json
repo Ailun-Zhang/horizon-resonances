@@ -1,0 +1,76 @@
+[
+  {
+    "status": 0,
+    "message": "The algorithm converged to the desired accuracy.",
+    "nodes": 1217,
+    "tol": 1e-08,
+    "s_end": 500.0,
+    "constraint_max_abs": 6.8304251144013506e-12,
+    "bvp_max_rms_residual": 9.842993552252265e-09,
+    "fits": {
+      "20-100": {
+        "inverse_phi_squared_slope": 1.3021848793838926,
+        "stderr": 0.00024156992733689002,
+        "intercept": 23.80612932386147,
+        "slope_theory": 1.3333333333333333,
+        "relative_difference": -0.023361340462080493
+      },
+      "100-300": {
+        "inverse_phi_squared_slope": 1.3221044078072444,
+        "stderr": 4.999991708606273e-05,
+        "intercept": 21.772139629876847,
+        "slope_theory": 1.3333333333333333,
+        "relative_difference": -0.008421694144566727
+      },
+      "200-400": {
+        "inverse_phi_squared_slope": 1.3258130833520216,
+        "stderr": 2.2240296703659692e-05,
+        "intercept": 20.850423818879165,
+        "slope_theory": 1.3333333333333333,
+        "relative_difference": -0.0056401874859837164
+      }
+    },
+    "drift_expected": 0.6666666666666666,
+    "drift_s100": 0.6568083784454593,
+    "drift_s300": 0.6629824417636914,
+    "drift_s400": 0.6638634832456191,
+    "note": "Full second-order equations solved in a symmetry-invariant scalar sector; finite s interval, no spatial infinity claim."
+  },
+  {
+    "status": 0,
+    "message": "The algorithm converged to the desired accuracy.",
+    "nodes": 1379,
+    "tol": 1e-10,
+    "s_end": 500.0,
+    "constraint_max_abs": 1.7130741269966165e-13,
+    "bvp_max_rms_residual": 9.981670560505775e-11,
+    "fits": {
+      "20-100": {
+        "inverse_phi_squared_slope": 1.3021848794235502,
+        "stderr": 0.00024156992455184618,
+        "intercept": 23.806129333647192,
+        "slope_theory": 1.3333333333333333,
+        "relative_difference": -0.023361340432337285
+      },
+      "100-300": {
+        "inverse_phi_squared_slope": 1.322104407807793,
+        "stderr": 4.9999917076368174e-05,
+        "intercept": 21.772139642635352,
+        "slope_theory": 1.3333333333333333,
+        "relative_difference": -0.008421694144155167
+      },
+      "200-400": {
+        "inverse_phi_squared_slope": 1.3258130833522555,
+        "stderr": 2.2240296626788515e-05,
+        "intercept": 20.85042383171549,
+        "slope_theory": 1.3333333333333333,
+        "relative_difference": -0.005640187485808412
+      }
+    },
+    "drift_expected": 0.6666666666666666,
+    "drift_s100": 0.6568083784462736,
+    "drift_s300": 0.6629824417637823,
+    "drift_s400": 0.6638634832456809,
+    "note": "Full second-order equations solved in a symmetry-invariant scalar sector; finite s interval, no spatial infinity claim."
+  }
+]

@@ -1,0 +1,259 @@
+{
+  "checks": [
+    {
+      "name": "bicubic_every_root_physical",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "bicubic_stationarity",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "bicubic_no_failed_refinements",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "bicubic_all_starts_retained",
+      "passed": true,
+      "detail": 2400
+    },
+    {
+      "name": "bicubic_all_charges_represented",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "bicubic_quartic_matches_independent_exact_formula",
+      "passed": true,
+      "detail": "1.6566144872109769488996181484688887027606718483953922927043041682e-61"
+    },
+    {
+      "name": "bicubic_unaligned_stability",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "bicubic_unaligned_noninteger",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "bicubic_full_exterior_equations",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "bicubic_full_exterior_constraint",
+      "passed": true,
+      "detail": 5.79597122240378e-13
+    },
+    {
+      "name": "bicubic_full_exterior_physical",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "bicubic_slow_fit_matches_hessian",
+      "passed": true,
+      "detail": {
+        "window": [
+          40,
+          55
+        ],
+        "c_fit": 0.23676548171947395,
+        "c_OLS_stderr": 5.674626708236859e-09,
+        "tidal_power": -1.5264686669312155,
+        "tidal_OLS_stderr": 1.904025863268794e-08,
+        "amplitude_range": [
+          5.1942353759429147e-08,
+          1.7880591898951486e-06
+        ]
+      }
+    },
+    {
+      "name": "bicubic_tidal_power",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "degree18_every_root_physical",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "degree18_stationarity",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "degree18_no_failed_refinements",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "degree18_all_starts_retained",
+      "passed": true,
+      "detail": 2400
+    },
+    {
+      "name": "degree18_all_charges_represented",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "degree18_quartic_matches_independent_exact_formula",
+      "passed": true,
+      "detail": "2.4527076694332896716101310783633391195582006893380515275879783106e-59"
+    },
+    {
+      "name": "degree18_unaligned_stability",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "degree18_unaligned_noninteger",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "degree18_full_exterior_equations",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "degree18_full_exterior_constraint",
+      "passed": true,
+      "detail": 5.928068902957509e-13
+    },
+    {
+      "name": "degree18_full_exterior_physical",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "degree18_slow_fit_matches_hessian",
+      "passed": true,
+      "detail": {
+        "window": [
+          40,
+          55
+        ],
+        "c_fit": 0.1870445280959445,
+        "c_OLS_stderr": 3.26943073064795e-08,
+        "tidal_power": -1.6259133854415924,
+        "tidal_OLS_stderr": 1.068000096523842e-07,
+        "amplitude_range": [
+          9.021073418119241e-07,
+          1.4769803539525888e-05
+        ]
+      }
+    },
+    {
+      "name": "degree18_tidal_power",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "degree8_every_root_physical",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "degree8_stationarity",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "degree8_no_failed_refinements",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "degree8_all_starts_retained",
+      "passed": true,
+      "detail": 2400
+    },
+    {
+      "name": "degree8_all_charges_represented",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "degree8_symmetric_nonBPS_integer_spectra",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "degree12_every_root_physical",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "degree12_stationarity",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "degree12_no_failed_refinements",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "degree12_all_starts_retained",
+      "passed": true,
+      "detail": 2400
+    },
+    {
+      "name": "degree12_all_charges_represented",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "degree12_symmetric_nonBPS_integer_spectra",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "large_volume_inventory_count",
+      "passed": true,
+      "detail": 910
+    },
+    {
+      "name": "all_large_volume_representatives",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "large_volume_charges_integral",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "corrected_fold_physical",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "corrected_fold_stationary",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "fold_before_physical_epsilon",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "statistics_count_matches_inventory",
+      "passed": true,
+      "detail": null
+    }
+  ],
+  "total": 45,
+  "passed": 45,
+  "failed": [],
+  "scope": "Algebraic identities, physical-domain acceptance, saved search coverage, cross-method spectra, and finite-domain ODE consistency. Not a complete charge-space classification or proof of exact global solutions."
+}

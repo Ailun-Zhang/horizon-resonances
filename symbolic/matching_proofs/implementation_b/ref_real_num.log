@@ -1,0 +1,24 @@
+PASS Laplace integral = P_d(t) (type-3 Legendre), 7 degrees x 3 points   7.75e-26
+PASS t^-d P_d -> 1/N_d: |N_d P_d t^-d - 1| / (t^-min(2,2d+1) (1+log t)) = O(1) at t=1e8   0.122
+PASS Wronskian (t^2-1)(P Q'-P' Q) = -1 for standard type-3 P,Q   2.58e-26
+PASS Q_d of the proof (P int_t^inf ds/((s^2-1)P^2)) = standard Q_d   2.58e-26
+PASS Q_d ~ N_d t^(-d-1)/(2d+1)   9.84e-13
+PASS Q_d horizon singularity -1/2 log(t-1)   (-0.4999999928 + 0.0j)
+PASS half-integer d=0.5: log coefficient kappa=0.125 vs numeric   0.124999994141
+PASS half-integer d=1.5: log coefficient kappa=0.03515625 vs numeric   0.0351562474695
+PASS half-integer d=2.5: log coefficient kappa=0.0091552734375 vs numeric   0.00915527255736
+PASS kappa(d=1/2) = 1/8 (paper: (1/8) t^-3/2 log t in N P_1/2)
+PASS integer d: growing series terminates and equals P_d (d=1..6), no log
+PASS d=1/3: P_d minus growing ladder scales as t^(-d-1)   1.3338437
+== Green estimate (Eq. (G.34g)); order of integration exchanged, kernel Q_d/P_d
+PASS kernel form of Eq. (B.5) = direct double integral (d=1)   -0.153363776627
+PASS d=0.6, a=1.2 (a>-d-1): sup |y|/bound stays bounded as k->0   ['0.62085', '0.6516', '0.65354']
+PASS d=0.6, a=0.3 (a>-d-1): sup |y|/bound stays bounded as k->0   ['1.4064', '1.7689', '1.86']
+PASS d=0.6, a=-1.2 (a>-d-1): sup |y|/bound stays bounded as k->0   ['0.96905', '1.2149', '1.3197']
+PASS d=0.3, a=0.6 (a>-d-1): sup |y|/bound stays bounded as k->0   ['1.4432', '1.8204', '1.9151']
+PASS d=1.7, a=0.6 (a>-d-1): sup |y|/bound stays bounded as k->0   ['0.28424', '0.28556', '0.28557']
+PASS d=0.5, a=0.5 (a>-d-1): sup |y|/bound stays bounded as k->0   ['0.45252', '0.49889', '0.51642']
+PASS d=1, a=-2 (excluded threshold): y(0.5) grows linearly in log(1/k)   ['(-4.8386594 + 0.0j)', '(-10.21009 + 0.0j)', '(-15.582788 + 0.0j)']
+PASS extremal limit of the Green inverse at fixed u   ['9.7124e-7', '1.1538e-10']
+
+21/21 passed

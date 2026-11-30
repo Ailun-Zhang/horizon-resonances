@@ -1,0 +1,18 @@
+== symbolic
+PASS horizon recursion 2(n+1)^2 y_{n+1} = f_n + {d(d+1)-n(n+1)} y_n, n=0..6
+PASS L_d b^d = d d_theta(sin theta b^(d-1))/sinh x  (2 numeric points, 30 digits)   (0.e-164, 0.e-165)
+PASS same identity, exact, divided by d b^(d-2)
+PASS L_d t^rho
+PASS growing-ladder denominator (rho=d): -2n(2d+1-2n): zero iff 2d+1=2n
+PASS decaying-ladder denominator (rho=-d-1): 2n(2d+1+2n) never zero
+PASS L_d(q log t) = (L_d q) log t + 2(t^2-1)q'/t + (1+t^-2) q
+PASS leading coefficient of L_d(t^sigma log t) non-log part = 2 sigma + 1
+PASS diagonal scalar operator (d_l+nu-d)(d_l+nu+d+1)
+PASS Euler metric operator (d_l+nu)(d_l+nu-1)
+PASS Eq. (G.34d), p=0..4
+PASS sharpness example d=1,a=-2: J(s)=log(s/k)
+PASS extremal inverse (u^a-u^d)/((a-d)(a+d+1))
+PASS coincident inverse u^d log u/(2d+1)
+PASS k theta0'/theta0 = (1-2k)/(1-k^2) -> 1
+PASS horizon identity 2k g g' = g^2-v  <=>  2gam-2k gam' = (v-1)-gam^2+2k gam gam'
+16/16 passed

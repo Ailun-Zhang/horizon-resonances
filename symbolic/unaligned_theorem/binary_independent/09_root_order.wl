@@ -1,0 +1,1 @@
+{Factor[det0/.uu->1+1/(2aa0)],Factor[poly3/.uu->1+1/(2aa0)],Reduce[det0>0 && -1/2<aa0<0 && -1<=uu<=1 && 1+2aa0(1-uu)<=0,{aa0,uu},Reals],Reduce[det0>0 && -1<aa0<-1/2 && -1<=uu<=1 && 1+2aa0(1-uu)<=0,{aa0,uu},Reals]}

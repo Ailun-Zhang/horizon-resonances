@@ -1,0 +1,36 @@
+{
+  "date": "2026-11-03",
+  "method": "Independent Decimal positivity check of all accepted y coordinates; the source-verified classical metric is positive throughout these physical cones",
+  "counts": [
+    {
+      "model": "bicubic",
+      "accepted_count": 185,
+      "outside_positive_quadrant_indices": [],
+      "sha256": "f66a661432579d79448f67fdfce6f0cb49f80eb70a68eab0834ca24c7b2dcc7c"
+    },
+    {
+      "model": "degree18",
+      "accepted_count": 309,
+      "outside_positive_quadrant_indices": [],
+      "sha256": "224850846e41e5acc1528f656bb61af36f6db734fab81cd7e1774a42c77a2469"
+    },
+    {
+      "model": "degree8",
+      "accepted_count": 208,
+      "outside_positive_quadrant_indices": [],
+      "sha256": "e316b39f484e17e18e8001666ece3b2813d700327a81f767d118f215ad9e05ce"
+    },
+    {
+      "model": "degree12",
+      "accepted_count": 208,
+      "outside_positive_quadrant_indices": [],
+      "sha256": "f3c606bd666bf10a4ab38f3a1059bc4b94edcd0db7273248ec14304739698205"
+    }
+  ],
+  "large_volume_csv_rows": 910,
+  "large_volume_csv_sha256": "3ddefe79213380e1ccd06207ec11091222cd49f266683ccd3437eb4c74ed1154",
+  "large_volume_violations": [],
+  "minimum_rescaled_y": "3.0000578755207578691411749188342154962423418157749729547724942445",
+  "minimum_rescaled_volume": "47.045447878139422866150374008293344768357164776174795279285484149",
+  "integer_charge_check": "all six charges in every rescaled CSV row are integral"
+}
