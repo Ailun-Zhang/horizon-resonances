@@ -12,7 +12,7 @@ The paper shows that integer near-horizon exponents do not make an extremal hori
 
 This repository holds what the computed results rest on: scripts, input parameters, final data and run logs, together with independent re-implementations of the key results. Appendix I of the paper describes it. Section, equation, table and figure numbers refer to the arXiv version of the paper.
 
-The code for the companion Letter, *Nonlinear Tides Break the Smoothness of Extremal Reissner-Nordström Horizons* (A. Zhang, in preparation), will be released with the Letter in a separate repository.
+The code for the companion Letter, *Horizon Resonances Give Black Holes Cubic Love Numbers* (A. Zhang, in preparation), will be released with the Letter in a separate repository.
 
 ## What is here
 
