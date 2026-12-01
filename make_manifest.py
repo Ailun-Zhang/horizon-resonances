@@ -4,25 +4,44 @@ Usage:
   python -I make_manifest.py           write MANIFEST.sha256 (format of `sha256sum`: "<hash>  <path>")
   python -I make_manifest.py --check   verify the files against MANIFEST.sha256 and report missing or extra files
 
-The manifest excludes only itself, Git metadata (.git/) and Python bytecode caches (__pycache__/, *.pyc) that
-running scripts may create.
-Equivalent check with coreutils, from this folder:  sha256sum -c MANIFEST.sha256
+The manifest lists the files of the repository. It leaves out itself, Git metadata (.git/) and the local files that
+.gitignore lists: virtual environments, caches, LaTeX build files, and files of operating systems and editors. A
+folder that holds a pyvenv.cfg is a virtual environment whatever its name. The check therefore passes with a .venv/
+in this folder, as created by the Quick start of the README; any other file that is not listed is reported as extra.
+Equivalent check of the listed files with coreutils, from this folder:  sha256sum -c MANIFEST.sha256
 """
+import fnmatch
 import hashlib
+import os
 import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
 MANIFEST = ROOT / "MANIFEST.sha256"
 
+# The patterns of .gitignore, plus .git itself. Keep the two files in step.
+SKIP_DIRS = (".git", "__pycache__", ".pycache", ".venv", "venv", "env", ".ipynb_checkpoints", "*.egg-info",
+             ".mplconfig", ".tmp", "$RECYCLE.BIN", ".vscode", ".idea")
+SKIP_FILES = ("*.py[cod]",
+              "*.aux", "*.bbl", "*.bcf", "*.blg", "*.fdb_latexmk", "*.fls", "*.lof", "*.lot", "*.nav", "*.out",
+              "*.run.xml", "*.snm", "*.synctex.gz", "*.synctex(busy)", "*.toc", "*.vrb", "*.xdv",
+              ".DS_Store", "._*", "Thumbs.db", "ehthumbs.db", "desktop.ini", "*~", "*.swp")
+
+
+def matches(name, patterns):
+    return any(fnmatch.fnmatchcase(name, pattern) for pattern in patterns)
+
 
 def files():
-    for p in sorted(ROOT.rglob("*"), key=lambda q: q.relative_to(ROOT).as_posix()):
-        rel = p.relative_to(ROOT).as_posix()
-        if (not p.is_file() or p == MANIFEST or "__pycache__" in p.parts or p.suffix == ".pyc"
-                or ".git" in p.relative_to(ROOT).parts):
-            continue
-        yield rel, p
+    found = []
+    for folder, dirs, names in os.walk(ROOT):
+        folder = Path(folder)
+        dirs[:] = [d for d in dirs if not matches(d, SKIP_DIRS) and not (folder / d / "pyvenv.cfg").is_file()]
+        for name in names:
+            p = folder / name
+            if p.is_file() and p != MANIFEST and not matches(name, SKIP_FILES):
+                found.append((p.relative_to(ROOT).as_posix(), p))
+    return sorted(found)
 
 
 def digest(p):

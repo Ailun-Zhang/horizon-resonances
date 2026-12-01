@@ -217,3 +217,15 @@ CSV and JSON files in `supplementary_checks/` equal the stored ones apart from r
 | S23 | `supplementary_checks/integral_d0d4` | `python -I precision_check.py` | 22 | 0 |
 | S24 | `supplementary_checks/integral_d0d4` | `python -I temperature_windows.py` | 15 | 0 |
 | S25 | `symbolic/appendix_checks` | `wolframscript -file parent_checks.wl` | 5 | 0 |
+
+## 7. Manifest check in a working folder (2026-12-01)
+
+`make_manifest.py` leaves out the local files that `.gitignore` lists: virtual environments, caches, LaTeX build files, and files of operating systems and editors. Before this date the check reported 450 files of the `.venv/` that the Quick start creates as extra and ended with exit code 1. The states below were set up in fresh clones, each followed by `python -I make_manifest.py --check`.
+
+| ID | State of the folder | Result | Exit code |
+|---|---|---|---:|
+| M1 | fresh clone | 950 listed, 0 changed, 0 missing, 0 extra | 0 |
+| M2 | after `python -m venv .venv` | 950 listed, 0 changed, 0 missing, 0 extra | 0 |
+| M3 | M2 plus a second environment `myenv/`, `__pycache__/`, `.DS_Store`, `.vscode/`, `.ipynb_checkpoints/` and a LaTeX `.aux` file | 950 listed, 0 changed, 0 missing, 0 extra | 0 |
+| M4 | M3 plus a stray `notes.txt`, one listed file edited and one deleted | 950 listed, 1 changed, 1 missing, 1 extra | 1 |
+| M5 | fresh clone after the remaining commands of the Quick start | 950 listed, 3 changed, 0 missing, 0 extra: the three redrawn PDFs in `figures/out/`, which differ from the released files only in the creation date (7 to 9 bytes each) | 1 |

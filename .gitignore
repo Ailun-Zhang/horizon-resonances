@@ -1,3 +1,4 @@
+# make_manifest.py leaves out the same patterns; keep the two files in step.
 # Python caches and environments
 __pycache__/
 *.py[cod]

@@ -46,7 +46,7 @@ cd calabi_yau    && python -I derived_numbers.py && cd ..   # 117 numbers of Sec
 cd figures && python -I figA_spectra.py && python -I figC_finite_source.py && python -I figB_cy_landscape.py && cd ..
 ```
 
-The two `derived_numbers.py` scripts compare 168 numbers quoted in the paper with the stored data in under a second, and the figure scripts redraw Figs. 1–3 in a few seconds. Run each command from the folder shown. Scripts that recompute data overwrite the stored outputs next to the code, so use a fresh clone when you want to compare with the released files.
+The two `derived_numbers.py` scripts compare 168 numbers quoted in the paper with the stored data in under a second, and the figure scripts redraw Figs. 1–3 in a few seconds. Run each command from the folder shown. The manifest check skips the virtual environment and the other local files that `.gitignore` lists, so it can be repeated at any time. Scripts that recompute data overwrite the stored outputs next to the code: the redrawn PDFs, for example, differ from the released ones in their creation date, and the check then lists them as changed. `git restore .` or a fresh clone brings the released files back.
 
 ## Reproducing a specific result
 
