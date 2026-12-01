@@ -6,7 +6,7 @@ Code and data for the paper
 >
 > Alan Zhang (Department of Physics and Astronomy, McMaster University, and Perimeter Institute for Theoretical Physics) and Ye Zhou (Institute of Systems and Physical Biology, Shenzhen Bay Laboratory)
 >
-> arXiv: *number to be assigned*
+> [arXiv:2611.39093](https://arxiv.org/abs/2611.39093)
 
 The paper shows that integer near-horizon exponents do not make an extremal horizon smooth. A resonance between modes of exponents one and two forces a logarithm at the horizon and leaves a universal T⁵ log T term in the near-extremal free energy. In 𝒩 = 2 supergravity a selection rule removes the resonance on the aligned non-BPS branch; every other non-degenerate stable non-BPS attractor with nonzero central charge has an exponent between zero and one, and in two-modulus Calabi–Yau compactifications the corresponding extremal horizons are singular for generic asymptotic moduli.
 
@@ -73,10 +73,9 @@ If you use the code or data, please cite the paper and this repository; [`CITATI
   author        = {Zhang, Alan and Zhou, Ye},
   title         = {Horizon resonances, near-extremal thermodynamics and singular non-{BPS} black holes in {Calabi--Yau} compactifications},
   year          = {2026},
-  eprint        = {XXXX.XXXXX},
+  eprint        = {2611.39093},
   archivePrefix = {arXiv},
-  primaryClass  = {hep-th},
-  note          = {arXiv number to be added}
+  primaryClass  = {hep-th}
 }
 
 @software{ZhangZhou2026HorizonResonancesCode,

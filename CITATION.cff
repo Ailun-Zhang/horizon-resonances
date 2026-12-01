@@ -39,6 +39,9 @@ preferred-citation:
     - family-names: Zhou
       given-names: Ye
   year: 2026
-  # identifiers:
-  #   - type: other
-  #     value: "arXiv:XXXX.XXXXX"   (placeholder: add the arXiv identifier once assigned)
+  doi: "10.48550/arXiv.2611.39093"
+  url: "https://arxiv.org/abs/2611.39093"
+  identifiers:
+    - type: other
+      value: "arXiv:2611.39093"
+      description: "arXiv identifier"
